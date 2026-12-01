@@ -259,23 +259,23 @@ html[lang=en] .editorial-hero h1{font-family:Georgia,'Times New Roman',serif;fon
 
 
 /* Long desktop translations share the width between the logo and controls. */
-.legacy-site .desktop-site-nav {
+.legacy-site>header nav.desktop-site-nav[aria-label] {
   flex:1 1 0;
   min-inline-size:0;
   gap:4px;
   margin-inline:16px;
   justify-content:center;
 }
-.legacy-site .desktop-site-nav>* {
+.legacy-site>header nav.desktop-site-nav[aria-label]>* {
   flex:0 1 auto;
   min-inline-size:0;
 }
-.legacy-site .desktop-site-nav>a,
-.legacy-site .desktop-site-nav>div>button {
+.legacy-site>header nav.desktop-site-nav[aria-label]>a,
+.legacy-site>header nav.desktop-site-nav[aria-label]>div>button {
   padding-inline:8px;
   font-size:.85rem;
   line-height:1.45;
   white-space:normal;
 }
-.legacy-site .desktop-site-nav button>span { min-inline-size:0; }
-.legacy-site .desktop-site-nav button>svg { flex:none; }
+.legacy-site>header nav.desktop-site-nav[aria-label] button>span { min-inline-size:0; }
+.legacy-site>header nav.desktop-site-nav[aria-label] button>svg { flex:none; }

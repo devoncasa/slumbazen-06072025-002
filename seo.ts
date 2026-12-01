@@ -24,7 +24,7 @@ export function pageSEO(path:string,lang:string){
  const description=titlePrefix+(p?productDescription(p,lang).meta:localized?.description||`${title}. ${text}`);
  const canonical=`${siteOrigin}/${lang}/${path?path+'/':''}`;const image=siteOrigin+(p?.imageUrl|| '/assets/'+(article>=0?['editorial/care.webp','editorial/textile.webp','editorial/towels.webp'][article]:imagePaths[i]||'editorial/quiet-bedroom.webp'));
  const schema:any=p?productSchema(p,lang,siteOrigin):{'@type':article>=0?'Article':'WebPage',name:title,url:canonical,inLanguage:languageTag(lang),description,'@id':canonical+'#page'};
- if(article>=0)Object.assign(schema,{headline:title,image,datePublished:'2026-10-25',author:{'@type':'Organization',name:'SlumbaZEN','@id':siteOrigin+'/#organization'}});
+ if(article>=0)Object.assign(schema,{headline:title,image,author:{'@type':'Organization',name:'SlumbaZEN','@id':siteOrigin+'/#organization'}});
  const crumbs=[{name:c.nav[0],item:siteOrigin+'/'+lang+'/'}];if(listingPage>1)crumbs.push({name:c.titles[2],item:siteOrigin+'/'+lang+'/gallery/'});if(p)crumbs.push({name:c.titles[2],item:siteOrigin+'/'+lang+'/gallery/'});if(article>=0)crumbs.push({name:c.titles[13],item:siteOrigin+'/'+lang+'/blog/'});if(path)crumbs.push({name:title,item:canonical});
 
  const organization={'@type':'Organization','@id':siteOrigin+'/#organization',name:'SlumbaZEN',url:siteOrigin,logo:siteOrigin+'/assets/logo.png',address:{'@type':'PostalAddress',streetAddress:'919/1 JTC Building, B1-BB038, Silom 19, Silom Road',addressLocality:'Bangrak',addressRegion:'Bangkok',postalCode:'10500',addressCountry:'TH'},contactPoint:{'@type':'ContactPoint',telephone:'+66818519922',contactType:'customer service'}};

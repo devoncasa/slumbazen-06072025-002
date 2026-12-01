@@ -268,7 +268,7 @@ html[lang=en] .editorial-hero h1{font-family:Georgia,'Times New Roman',serif;fon
 }
 .legacy-site>header nav.desktop-site-nav[aria-label]>* {
   flex:0 1 auto;
-  min-inline-size:0;
+  min-inline-size:min-content;
 }
 .legacy-site>header nav.desktop-site-nav[aria-label]>a,
 .legacy-site>header nav.desktop-site-nav[aria-label]>div>button {
@@ -276,6 +276,8 @@ html[lang=en] .editorial-hero h1{font-family:Georgia,'Times New Roman',serif;fon
   font-size:.85rem;
   line-height:1.45;
   white-space:normal;
+  overflow-wrap:normal;
+  word-break:normal;
 }
 .legacy-site>header nav.desktop-site-nav[aria-label] button>span { min-inline-size:0; }
 .legacy-site>header nav.desktop-site-nav[aria-label] button>svg { flex:none; }

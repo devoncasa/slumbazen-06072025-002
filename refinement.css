@@ -292,3 +292,6 @@ html:lang(ja) .legacy-site{font-family:'Noto Sans JP',sans-serif}html:lang(ko) .
 
 .pagination a[aria-disabled="true"]{opacity:.45;cursor:default}
 .material-sources a{text-decoration:underline;overflow-wrap:anywhere}
+
+/* Footer sections remain peers in the document outline in every locale. */
+.legacy-site footer h2{font-size:1rem!important;line-height:1.5}

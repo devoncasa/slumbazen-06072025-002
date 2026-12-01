@@ -38,7 +38,7 @@ const Footer: React.FC = () => {
 
           {/* Column 2: Explore */}
           <div className="md:col-span-1 lg:col-span-3 text-center lg:text-start">
-            <h4 className="text-base font-semibold text-brand-primary uppercase tracking-wider mb-5">{t('footer.exploreTitle', {defaultValue: "Explore"})}</h4>
+            <h2 className="text-base font-semibold text-brand-primary uppercase tracking-wider mb-5">{t('footer.exploreTitle', {defaultValue: "Explore"})}</h2>
             <ul className="space-y-3">
               <li><Link to={`${langPrefix}/collections`} className="text-sm text-neutral-700 hover:text-brand-primary transition-colors">{t('footer.sitemapLinks.collections')}</Link></li>
               <li><Link to={`${langPrefix}/gallery`} className="text-sm text-neutral-700 hover:text-brand-primary transition-colors">{t('footer.sitemapLinks.gallery')}</Link></li>
@@ -49,7 +49,7 @@ const Footer: React.FC = () => {
           
           {/* Column 3: Contact Us */}
           <div className="md:col-span-1 lg:col-span-4 text-center lg:text-start">
-            <h4 className="text-base font-semibold text-brand-primary uppercase tracking-wider mb-5">{t('footer.contactUs')}</h4>
+            <h2 className="text-base font-semibold text-brand-primary uppercase tracking-wider mb-5">{t('footer.contactUs')}</h2>
             <ul className="space-y-4">
               <li className="flex items-center justify-center lg:justify-start">
                 <a href={phoneHref} className="text-sm text-neutral-700 hover:text-brand-primary transition-colors" style={{display:'inline-flex',alignItems:'center',gap:12,minHeight:44}}>

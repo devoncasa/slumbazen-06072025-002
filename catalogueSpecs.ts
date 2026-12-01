@@ -1,7 +1,8 @@
+import {registerDictionaryLocales,localeDictionary} from './localeResources';
 import {products,rawProductData} from './products';
 import type {Product} from './data/galleryData';
 import {copy} from './content';
-export const formatTHB=(amount:number,lang:string)=>`฿${new Intl.NumberFormat(({th:'th-TH',en:'en-GB',zh:'zh-CN',ar:'ar',hi:'hi-IN'} as Record<string,string>)[lang]||'th-TH',{maximumFractionDigits:0}).format(amount)}`;
+export const formatTHB=(amount:number,lang:string)=>`฿${new Intl.NumberFormat(({th:'th-TH',en:'en-GB',zh:'zh-CN',ar:'ar',hi:'hi-IN',nl:'nl-NL',fr:'fr-FR',lo:'lo-LA',vi:'vi-VN',de:'de-DE',ja:'ja-JP',ko:'ko-KR',id:'id-ID',ms:'ms-MY',es:'es-ES','zh-hant':'zh-Hant'} as Record<string,string>)[lang]||'th-TH',{minimumFractionDigits:2,maximumFractionDigits:2}).format(amount)}`;
 export const specWords:Record<string,Record<string,string>>={
 th:{specs:'รายละเอียดสินค้า',recommendation:'คำแนะนำสำหรับรุ่นนี้',width:'กว้าง',length:'ยาว',nominal:'ความกว้างที่นอนตามขนาดเรียก',fit:'ความหนาที่นอนที่ระบุ',size:'ขนาดที่ระบุในแค็ตตาล็อก',thread:'จำนวนเส้นด้าย',threadPending:'สอบถามจำนวนเส้นด้ายต่อนิ้วและวิธีนับจากสเปกผู้ผลิตก่อนสั่งซื้อ',weight:'น้ำหนักที่ระบุ',weightPending:'ยืนยันก่อนสั่งซื้อว่าน้ำหนักนี้เป็นน้ำหนักต่อโหล 12 ผืนหรือหน่วยอื่น ไม่ใช่ค่า GSM',confirm:'สอบถามเพื่อยืนยัน',inch:'นิ้ว',cm:'ซม.',lb:'ปอนด์',care:'การดูแล',careText:'ใช้วิธีซัก อุณหภูมิ และการทำให้แห้งตามป้ายของสินค้ารุ่นนั้น ตรวจสอบข้อกำหนดก่อนนำเข้าสู่ระบบซักโรงแรม',contents:'รายการและจำนวนชิ้น',pack:'หน้านี้อธิบายประเภทสินค้า โปรดยืนยันจำนวนชิ้นต่อแพ็กและรายการทั้งหมดในใบเสนอราคา',questions:'คำถามก่อนเลือกสินค้า',qSize:'สินค้านี้มีขนาดเท่าไร?',qCount:'จำนวนเส้นด้ายหรือหน่วยน้ำหนักยืนยันแล้วหรือยัง?',qSet:'ราคานี้รวมอะไรและสั่งซื้ออย่างไร?',pillow:'ตรวจสอบรูปแบบปากปลอกและขนาดหมอนก่อนเลือก',bolster:'ตรวจสอบว่าขนาดเป็นการวัดผ้าแบนหรือรอบวง ไม่ควรถือเป็นเส้นผ่านศูนย์กลาง',related:'เปรียบเทียบสินค้าที่เกี่ยวข้อง',viewImage:'ดูภาพขยาย',close:'ปิดภาพ',guide:'ในหน้านี้',top:'กลับด้านบน',recent:'สินค้าที่ดูล่าสุด'},
 en:{specs:'Product specifications',recommendation:'A note for this item',width:'Width',length:'Length',nominal:'Nominal mattress width',fit:'Specified mattress depth',size:'Listed catalogue dimensions',thread:'Thread count',threadPending:'Ask for the supplier’s count per inch and counting method before ordering.',weight:'Listed weight',weightPending:'Confirm whether this weight is per dozen (12 towels) or another unit before ordering. It is not GSM.',confirm:'Please confirm',inch:'in',cm:'cm',lb:'lb',care:'Care requirements',careText:'Follow the care label for the particular item’s wash process, temperature and drying method. Check compatibility before introducing it to a hotel laundry system.',contents:'Contents and sales quantity',pack:'This page describes a product type. Confirm the sales-pack quantity and every included piece in the quotation.',questions:'Questions before choosing',qSize:'What size is this item?',qCount:'Is the thread-count or towel-weight basis confirmed?',qSet:'What is included, and how do I order?',pillow:'Check the closure style and pillow measurements before selecting.',bolster:'Confirm whether measurements refer to flat fabric or circumference; do not treat them as a diameter.',related:'Compare related items',viewImage:'Enlarge photograph',close:'Close photograph',guide:'On this page',top:'Back to top',recent:'Recently viewed'},
@@ -9,7 +10,7 @@ zh:{specs:'产品规格',recommendation:'本款选购建议',width:'宽度',leng
 ar:{specs:'مواصفات المنتج',recommendation:'نصيحة خاصة بهذا الصنف',width:'العرض',length:'الطول',nominal:'العرض الاسمي للمرتبة',fit:'عمق المرتبة المحدد',size:'المقاسات المدرجة في الكتالوج',thread:'عدد الخيوط',threadPending:'اطلب من المورّد تأكيد عدد الخيوط لكل بوصة وطريقة العد قبل الطلب.',weight:'الوزن المدرج',weightPending:'أكد قبل الطلب ما إذا كان الوزن لكل دزينة من 12 منشفة أو لوحدة أخرى؛ فهو ليس وزن المتر المربع GSM.',confirm:'يرجى التأكيد',inch:'بوصة',cm:'سم',lb:'رطل',care:'متطلبات العناية',careText:'اتبع بطاقة الصنف بشأن برنامج الغسيل والحرارة والتجفيف، وتحقق من ملاءمته قبل إدخاله إلى نظام غسيل الفندق.',contents:'المحتويات وكمية البيع',pack:'تصف هذه الصفحة نوع المنتج. أكد عدد القطع في العبوة وكل المحتويات في عرض السعر.',questions:'أسئلة قبل الاختيار',qSize:'ما مقاس هذا الصنف؟',qCount:'هل أساس عدد الخيوط أو وزن المناشف مؤكد؟',qSet:'ما المحتويات وكيف أطلب؟',pillow:'تحقق من نوع الإغلاق ومقاسات الوسادة قبل الاختيار.',bolster:'أكد إن كانت المقاسات للنسيج المفرود أم للمحيط، ولا تعتبرها قطراً.',related:'قارن أصنافاً ذات صلة',viewImage:'تكبير الصورة',close:'إغلاق الصورة',guide:'في هذه الصفحة',top:'العودة إلى الأعلى',recent:'شوهدت مؤخراً'},
 hi:{specs:'उत्पाद की विशेषताएँ',recommendation:'इस वस्तु के लिए सुझाव',width:'चौड़ाई',length:'लंबाई',nominal:'गद्दे की नाममात्र चौड़ाई',fit:'दर्शाई गई गद्दे की गहराई',size:'कैटलॉग में दर्ज माप',thread:'थ्रेड काउंट',threadPending:'ऑर्डर से पहले आपूर्तिकर्ता से प्रति इंच धागों की संख्या और गिनती की विधि की पुष्टि करें।',weight:'दर्ज वजन',weightPending:'ऑर्डर से पहले पुष्टि करें कि वजन बारह तौलियों की दर्जन इकाई के लिए है या किसी और इकाई के लिए। यह GSM नहीं है।',confirm:'कृपया पुष्टि करें',inch:'इंच',cm:'सेमी',lb:'पाउंड',care:'देखभाल की ज़रूरतें',careText:'संबंधित वस्तु के लेबल के अनुसार धुलाई, तापमान और सुखाने का तरीका अपनाएँ। होटल की धुलाई व्यवस्था में इस्तेमाल से पहले अनुकूलता जाँचें।',contents:'शामिल वस्तुएँ और बिक्री की मात्रा',pack:'यह पृष्ठ उत्पाद के प्रकार का विवरण देता है। कोटेशन में पैक की मात्रा और सभी शामिल वस्तुओं की पुष्टि करें।',questions:'चुनने से पहले सवाल',qSize:'इस वस्तु का आकार क्या है?',qCount:'क्या थ्रेड काउंट या तौलिये के वजन का आधार पुष्ट है?',qSet:'क्या शामिल है और ऑर्डर कैसे करें?',pillow:'चुनने से पहले तकिये का माप और कवर बंद होने का तरीका जाँचें।',bolster:'पुष्टि करें कि माप सपाट कपड़े का है या परिधि का; इसे व्यास न मानें।',related:'संबंधित वस्तुओं की तुलना',viewImage:'तस्वीर बड़ी करें',close:'तस्वीर बंद करें',guide:'इस पृष्ठ पर',top:'ऊपर जाएँ',recent:'हाल में देखे गए'}
 };
-export function threadCountLabel(p:Product,lang:string){const units:Record<string,string>={th:'เส้นด้ายต่อตารางนิ้ว',en:'threads per square inch',zh:'根纱线／平方英寸',ar:'خيط لكل بوصة مربعة',hi:'धागे प्रति वर्ग इंच'};return p.threadCount?`${new Intl.NumberFormat(lang).format(p.threadCount)} ${units[lang]}`:specWords[lang].confirm;}
+export function threadCountLabel(p:Product,lang:string){const units:Record<string,string>={th:'เส้นด้ายต่อตารางนิ้ว',en:'threads per square inch',zh:'根纱线／平方英寸',ar:'خيط لكل بوصة مربعة',hi:'धागे प्रति वर्ग इंच',nl:'draden per vierkante inch',fr:'fils par pouce carré',lo:'ເສັ້ນດ້າຍຕໍ່ຕາລາງນິ້ວ',vi:'sợi/inch vuông',de:'Fäden pro Quadratzoll',ja:'本／平方インチ',ko:'올/제곱인치',id:'benang per inci persegi',ms:'benang setiap inci persegi',es:'hilos por pulgada cuadrada','zh-hant':'根紗線／平方英吋'};return p.threadCount?`${new Intl.NumberFormat(lang).format(p.threadCount)} ${units[lang]}`:specWords[lang].confirm;}
 function productRecommendation(p:Product,lang:string,size:string,index:number,f:ReturnType<typeof productFacts>){
  const tips:Record<string,Record<string,string>>={
   fittedSheet:{th:`เริ่มจากวัดกว้าง ยาว และความหนาที่นอนรวมท็อปเปอร์ แล้วเทียบกับความหนาที่นอน ${f.fit} นิ้วที่ระบุสำหรับผ้าปูรุ่นนี้`,en:`Measure mattress width, length and topper depth, then check whether this ${f.fit}-inch pocket will fit`,zh:`先测量床垫宽度、长度及垫层厚度，再确认本款 ${f.fit} 英寸深度是否合适`,ar:`قِس عرض المرتبة وطولها وسمك الطبقة العلوية ثم تحقق من ملاءمة عمق هذا الصنف ${f.fit} بوصة`,hi:`गद्दे की चौड़ाई, लंबाई और टॉपर सहित गहराई मापें; फिर इस वस्तु की ${f.fit}-इंच गहराई से मिलान जाँचें`},
@@ -57,6 +58,64 @@ export function nominalMattressWidthLabel(value:number,lang:string){const dimens
 export function productSizeLabel(p:Product,lang:string){const f=productFacts(p);return f.dimensions?f.dimensions.map(n=>new Intl.NumberFormat(lang).format(n)).join(' × ')+' '+specWords[lang].inch:p.size[lang as 'en'];}
 export function productDescription(p:Product,lang:string){
  const c=copy[lang]||copy.en;const w=specWords[lang]||specWords.en;const f=productFacts(p);const size=productSizeLabel(p,lang);const index=products.findIndex(x=>x.id===p.id);
+ const templates=localeDictionary(lang)._site?.productTemplates;
+ if(templates){
+  const values:Record<string,string>={type:p.productType[lang as 'en'],size,pattern:p.pattern[lang as 'en'],material:p.fabricType[lang as 'en'],sku:p.id};
+  const fill=(text:string)=>text.replace(/\{\{(\w+)\}\}/g,(_match,key)=>values[key]||'');
+  const count=p.threadCount?' '+threadCountLabel(p,lang)+'.':'';
+  return {description:fill(templates.description)+count,meta:fill(templates.meta)+count,selection:(templates.tips[p.productType.key]||w.pillow)+' '+fill(templates.reference),facts:[values.type,values.material,values.pattern,size,p.threadCount?threadCountLabel(p,lang):''].filter(Boolean).join(' · ')};
+ }
+ if(lang==='lo'||lang==='vi'){
+  const type=p.productType[lang],material=p.fabricType[lang],pattern=p.pattern[lang];
+  const tips=lang==='lo'?{
+   fittedSheet:'ວັດຄວາມກວ້າງ ຍາວ ແລະ ໜາລວມທັອບເປີ ແລ້ວຢືນຢັນຄວາມພໍດີ.',
+   flatSheet:'ທຽບຂະໜາດຜ້າກັບເສື່ອນອນ ແລະ ເຜື່ອຊາຍສຳລັບສອດໃຕ້ເສື່ອນອນ.',
+   duvetCover:'ທຽບຂະໜາດໄສ້ຜ້ານວມ ແລະ ສອບຖາມແບບປາກປອກ. ບໍ່ລວມໄສ້ຜ້ານວມ.',
+   pillowCase:'ກວດຂະໜາດໝອນ ແລະ ຢືນຢັນວ່າຂະໜາດທີສາມໃນແຄັດຕາລັອກລະບຸສ່ວນໃດ.',
+   bolsterCase:'ຢືນຢັນວ່າເປັນຂະໜາດວາງຮາບ ຫຼື ຮອບວົງ. ບໍ່ຄວນຖືເປັນເສັ້ນຜ່າສູນກາງ.',
+   towel:'ຢືນຢັນນ້ຳໜັກຕໍ່ໂຫຼ ແລະ ໜ່ວຍຂາຍ. ປອນຕໍ່ໂຫຼບໍ່ແມ່ນ GSM.'
+  }:{
+   fittedSheet:'Đo chiều rộng, dài và tổng độ dày đệm gồm topper, rồi yêu cầu xác nhận độ vừa vặn.',
+   flatSheet:'Đối chiếu kích thước với đệm, chừa phần vải để giắt dưới đệm.',
+   duvetCover:'Đối chiếu với ruột chăn và hỏi kiểu đóng vỏ. Không bao gồm ruột chăn.',
+   pillowCase:'Kiểm tra kích thước ruột gối và hỏi số đo thứ ba trong danh mục mô tả phần nào.',
+   bolsterCase:'Xác nhận số đo trải phẳng hay chu vi. Không coi đó là đường kính.',
+   towel:'Xác nhận trọng lượng mỗi tá và đơn vị bán. Lb mỗi tá không phải GSM.'
+  };
+  const facts=[type,material,pattern,size,p.threadCount?threadCountLabel(p,lang):''].filter(Boolean).join(' · ');
+  const description=lang==='lo'?`${type} ຂະໜາດ ${size}, ${pattern}, ກຸ່ມ ${material}. ລະຫັດ ${p.id}.`:`${type} ${size}, ${pattern.toLowerCase()}, thuộc nhóm ${material}. Mã ${p.id}.`;
+  const selection=(tips[p.productType.key as keyof typeof tips]||w.pillow)+' '+(lang==='lo'?`ກະລຸນາລະບຸ ${p.id} ເມື່ອສອບຖາມ.`:`Ghi mã ${p.id} khi gửi yêu cầu.`);
+  return {description:description+(p.threadCount?' '+threadCountLabel(p,lang)+'.':''),selection,facts,meta:lang==='lo'
+    ? `${type} ${size} · ${material} · ${pattern}. ${p.threadCount?threadCountLabel(p,lang)+'. ':''}ເບິ່ງສະເປັກ ແລະ ຂໍລາຄາສຳລັບ ${p.id}.`
+    : `${type} ${size} · ${material} · ${pattern.toLowerCase()}. ${p.threadCount?threadCountLabel(p,lang)+'. ':''}Xem thông số và nhận báo giá cho ${p.id}.`};
+ }
+ if(lang==='nl'||lang==='fr'){
+  const type=p.productType[lang], material=p.fabricType[lang], pattern=p.pattern[lang];
+  const facts=[type,material,pattern,size,p.threadCount?threadCountLabel(p,lang):''].filter(Boolean).join(' · ');
+  const tips=lang==='nl'?{
+   fittedSheet:'Meet de breedte, lengte en totale dikte van uw matras, inclusief topper. Laat de uiteindelijke pasvorm bevestigen.',
+   flatSheet:'Vergelijk de lakenmaten met uw matras en houd rekening met instopruimte.',
+   duvetCover:'Vergelijk met de maten van uw dekbed en vraag naar de sluiting. Het dekbed zelf is niet inbegrepen.',
+   pillowCase:'Controleer uw kussenmaten en vraag wat de derde catalogusmaat beschrijft.',
+   bolsterCase:'Bevestig of de opgegeven maat plat gemeten is of een omtrek aangeeft. Ga niet uit van een diameter.',
+   towel:'Bevestig het gewicht per dozijn en de verkoopeenheid. Lb per dozijn is geen GSM.'
+  }:{
+   fittedSheet:'Mesurez largeur, longueur et épaisseur totale du matelas, surmatelas compris. Faites confirmer la compatibilité.',
+   flatSheet:'Comparez les dimensions du drap avec le matelas et prévoyez une marge pour border le lit.',
+   duvetCover:'Vérifiez les dimensions de votre couette et la fermeture. Le garnissage n’est pas inclus.',
+   pillowCase:'Vérifiez les dimensions de votre oreiller et faites préciser la troisième mesure du catalogue.',
+   bolsterCase:'Confirmez si les dimensions sont mesurées à plat ou correspondent à une circonférence. Ne les prenez pas pour un diamètre.',
+   towel:'Confirmez le poids par douzaine et l’unité de vente. Les lb par douzaine ne sont pas un grammage en g/m².'
+  };
+  const description=lang==='nl'
+   ? `${type} ${size}, ${pattern.toLowerCase()}, uit de materiaalgroep ${material}. Artikelcode ${p.id}.`
+   : `${type} ${size}, aspect ${pattern.toLowerCase()}, dans la gamme ${material}. Référence ${p.id}.`;
+  const selection=(tips[p.productType.key as keyof typeof tips]||w.pillow)+' '+(lang==='nl'?`Vermeld ${p.id} bij uw aanvraag.`:`Indiquez la référence ${p.id} dans votre demande.`);
+  return {description:description+(p.threadCount?' '+threadCountLabel(p,lang)+'.':''),selection,facts,meta:lang==='nl'
+   ? `${type} ${size} · ${material} · ${pattern.toLowerCase()}. ${p.threadCount?threadCountLabel(p,lang)+'. ':''}Bekijk de specificaties en vraag een offerte voor ${p.id}.`
+   : `${type} ${size} · ${material} · ${pattern.toLowerCase()}. ${p.threadCount?threadCountLabel(p,lang)+'. ':''}Caractéristiques et devis pour ${p.id}.`};
+ }
+
  const facts=`${p.productType[lang as 'en']} · ${p.fabricType[lang as 'en']} · ${p.pattern[lang as 'en']} · ${size}${p.threadCount?' · '+threadCountLabel(p,lang):''}`;
  const introductions:Record<string,string[]>={
  th:[`รุ่น ${p.id} เป็น${p.productType.th}ในกลุ่ม${p.fabricType.th} ${p.pattern.th} ขนาด ${size}`,`สำหรับรุ่น ${p.id} จุดเริ่มต้นในการเลือกคือ${p.productType.th} ${p.pattern.th} กลุ่ม${p.fabricType.th} และขนาด ${size}`,`หากกำลังเปรียบเทียบ${p.productType.th} รุ่น ${p.id} ระบุกลุ่ม${p.fabricType.th} ${p.pattern.th} และขนาด ${size}`,`ตรวจสอบรุ่น ${p.id} จากรายละเอียด${p.productType.th} ${p.fabricType.th} ${p.pattern.th} ขนาด ${size}`],
@@ -121,3 +180,6 @@ export function productSpecificationRows(p:Product,lang:string):[string,string][
   [v.note,note]
  ];
 }
+
+registerDictionaryLocales(specWords,'spec');
+registerDictionaryLocales(catalogueWords,'catalogue');

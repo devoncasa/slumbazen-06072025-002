@@ -1,0 +1,1323 @@
+{
+  "nav": {
+    "home": "Home",
+    "bedding": "Beddengoed en meer",
+    "towels": "Hotelhanddoeken",
+    "learn": "Productinformatie",
+    "shopItems": {
+      "collections": "Alle collecties",
+      "gallery": "Alle producten",
+      "whiteSheets": "Witte lakens",
+      "premiumColors": "Kleuren op aanvraag",
+      "beddingSets": "Stel uw beddengoed samen"
+    },
+    "learnItems": {
+      "materials": "Stoffengids",
+      "whatIsTencel": "Wat is TENCEL™?",
+      "sizes": "Maten en afmetingen",
+      "blog": "Journal"
+    },
+    "hotelB2B": "Voor hotels en zakelijke klanten",
+    "shippingWarranty": "Verzending en garantie",
+    "contact": "Contact",
+    "openMenu": "Hoofdmenu openen",
+    "closeMenu": "Menu sluiten",
+    "mainNavigation": "Hoofdnavigatie",
+    "mobileNavigation": "Menu",
+    "languageSwitcher": "Taal kiezen",
+    "blog": "Het beddengoedjournal",
+    "collections": "Collecties",
+    "languageError": "De taal kon niet laden. Probeer opnieuw of open de link in een nieuw tabblad."
+  },
+  "footer": {
+    "companyName": "Slumba ZEN",
+    "companyNameRich": "Slumba ZEN",
+    "contactUs": "Contact",
+    "allRightsReserved": "Alle rechten voorbehouden",
+    "sitemapLinks": {
+      "collections": "Collecties",
+      "materials": "Materialen",
+      "hotels": "Voor hotels en bedrijven",
+      "gallery": "Catalogus",
+      "delivery": "Verzending en garantie",
+      "contact": "Contact"
+    },
+    "exploreTitle": "Ontdekken",
+    "aboutUsSnippet": "Textiel voor een rustige slaapkamer en een gastvrij verblijf. Bekijk de catalogus en vraag ons naar de details die voor u van belang zijn.",
+    "followOnFacebook": "Volg ons op Facebook",
+    "followOnInstagram": "Volg ons op Instagram",
+    "followOnTikTok": "Volg ons op TikTok",
+    "followOnYouTube": "Volg ons op YouTube",
+    "followOnTwitter": "Volg ons op X",
+    "followOnLinkedIn": "Volg ons op LinkedIn",
+    "followOnPinterest": "Volg ons op Pinterest"
+  },
+  "galleryPage": {
+    "title": "Productcatalogus",
+    "description": "Ontdek stoffen, kleuren en stylingideeën. Vergelijk daarna de afmetingen en specificaties van de artikelen die u aanspreken.",
+    "filterTitle": "Vind wat bij u past",
+    "filterProductType": "Productsoort",
+    "filterFabric": "Stofsoort",
+    "filterSize": "Maat",
+    "filterTC": "Draaddichtheid",
+    "filterPrice": "Prijsklasse (THB)",
+    "productTypes": {
+      "all": "Alle productsoorten",
+      "fittedSheet": "Hoeslaken",
+      "flatSheet": "Laken",
+      "duvetCover": "Dekbedovertrek",
+      "pillowCase": "Kussensloop",
+      "bolsterCase": "Rolkussensloop",
+      "beddingSet": "Beddengoedset",
+      "towel": "Handdoek",
+      "title": "Productsoort"
+    },
+    "fabricTypes": {
+      "all": "Alle stoffen",
+      "softTex": "Soft-Tex",
+      "cotton100": "100% katoen",
+      "cottonAntiDust": "Katoen",
+      "cvc50": "CVC 50/50",
+      "cvc60": "CVC 60/40",
+      "cottonTowel": "Katoenen handdoek",
+      "title": "Materiaal"
+    },
+    "sizes": {
+      "all": "Alle maten",
+      "s35_10": "3,5 ft (matrasdikte 10 inch)",
+      "q50_10": "5 ft (matrasdikte 10 inch)",
+      "k60_12": "6 ft (matrasdikte 12 inch)",
+      "flat_s35": "72 × 110 inch (voor 3,5 ft)",
+      "flat_q50": "90 × 110 inch (voor 5 ft)",
+      "flat_k60": "110 × 110 inch (voor 6 ft)",
+      "duvet_s35": "70 × 90 inch (voor 3,5 ft)",
+      "duvet_q50": "90 × 90 inch (voor 5 ft)",
+      "duvet_k60": "100 × 90 inch (voor 6 ft)",
+      "pillow_std": "Standaard kussensloop",
+      "bolster_14x44": "14 × 44 inch",
+      "bolster_27x40": "27 × 40 inch",
+      "towel_std": "27 × 54 inch",
+      "towel_large": "30 × 60 inch",
+      "title": "Maat"
+    },
+    "tcRanges": {
+      "all": "Alle draaddichtheden",
+      "low": "400",
+      "medium": "500",
+      "high": "600+",
+      "title": "Draaddichtheid"
+    },
+    "resultsInfoPaginated": "{{count}} van {{total}} artikelen (pagina {{currentPage}} van {{totalPages}})",
+    "noResults": {
+      "title": "Geen passende artikelen",
+      "description": "Pas uw filters aan.",
+      "button": "Filters wissen"
+    },
+    "noProductsFound": "Geen producten gevonden",
+    "noProductsSuggestion": "Probeer andere zoekfilters.",
+    "clearFilters": "Filters wissen",
+    "prevPage": "Vorige",
+    "nextPage": "Volgende",
+    "paginationLabel": "Resultaatpagina’s",
+    "paginationNav": "Pagina {{currentPage}} van {{totalPages}}",
+    "filtersTitle": "Filters",
+    "resetFilters": "Filters wissen",
+    "resultsFound": "{{count}} artikelen",
+    "priceRange": {
+      "title": "Prijs"
+    }
+  },
+  "beddingSetCard": {
+    "specFabric": "Stof",
+    "specTC": "Dichtheid",
+    "specWeight": "Gewicht",
+    "specSize": "Maat",
+    "productType": "Soort",
+    "specPattern": "Dessin",
+    "contactToOrder": "Neem contact op om te bestellen",
+    "showMore": "Meer lezen",
+    "showLess": "Minder tonen"
+  },
+  "product": {
+    "tcUnitFormat": "{{count}} draden per vierkante inch",
+    "weightUnitFormat": "{{count}} lb per dozijn",
+    "per_dozen": "dozijn"
+  },
+  "deliveryWarrantyPage": {
+    "mainTitle": "Verzending, garantie en retouren",
+    "shippingPolicyTitle": "📦 Verzending",
+    "domesticShippingTitle": "🚚 Verzending binnen Thailand",
+    "domesticTimeTitle": "Levertijd",
+    "domesticTimeDesc": "Laat de verwachte levertijd in de offerte bevestigen voor uw artikelen, aantallen en bestemming.",
+    "domesticServicesTitle": "Vervoer",
+    "domesticServicesDesc": "Controleer vóór bestelling welke vervoerder en betaalmethode worden gebruikt.",
+    "domesticFreeShippingTitle": "Gratis verzending",
+    "domesticFreeShippingDesc": "Vraag vóór betaling naar de verzendkosten en eventuele voorwaarden voor gratis verzending.",
+    "domesticPackagingTitle": "Verpakking",
+    "domesticPackagingDesc": "Laat bevestigen welke verpakking geschikt is voor uw artikelen en bestemming. De sfeerfoto’s tonen geen daadwerkelijke winkelverpakking.",
+    "internationalShippingTitle": "✈️ Internationale verzending",
+    "internationalCountriesTitle": "Bestemmingslanden",
+    "internationalCountriesDesc": "Geef land, plaats en postcode door, zodat we de bezorgmogelijkheden en beperkingen kunnen controleren.",
+    "internationalCompaniesTitle": "Vervoerders",
+    "internationalCompaniesDesc": "Laat de vervoerder, tracking en verantwoordelijkheid voor invoerformaliteiten in de offerte vastleggen.",
+    "internationalCostTitle": "Verzendkosten",
+    "internationalCostDesc": "Vraag vóór betaling om een gespecificeerd totaal van artikelen, vervoer, belastingen en overige kosten.",
+    "internationalDocsTitle": "Verzenddocumenten",
+    "internationalDocsDesc": "Vermeld welke documenten nodig zijn en geef de importeursgegevens door. Dan kunnen we de beschikbare documenten bevestigen.",
+    "warrantyPolicyTitle": "✅ Garantie en retouren",
+    "returnExchangePolicyTitle": "Ruilen en retourneren",
+    "returnPeriodTitle": "Termijn voor een retour- of ruilverzoek",
+    "returnPeriodDesc": "Controleer de meldtermijn voor uw bestelling in de offerte of schriftelijke voorwaarden.",
+    "returnConditionsTitle": "Voorwaarden voor ruilen en retourneren",
+    "returnCondition1": "Leg de staat van het artikel bij ontvangst vast.",
+    "returnCondition2": "Overleg voordat u het artikel wast of gebruikt terwijl uw melding wordt beoordeeld.",
+    "returnCondition3": "Bewaar verpakking, labels en bestelgegevens voor de beoordeling.",
+    "returnReasonTitle": "Aandachtspunt",
+    "returnReasonDesc": "Meld het probleem met uw bestelreferentie en foto’s, zodat we de toepasselijke voorwaarden kunnen controleren.",
+    "returnProcessTitle": "Een retour of omruiling aanvragen",
+    "returnProcessStep1": "Neem contact op met ons team, beschrijf het probleem en voeg duidelijke productfoto’s toe.",
+    "returnProcessStep2": "Wacht op de beoordeling en de reactie van ons team.",
+    "returnProcessStep3": "Laat de beoordeling, retourkosten, terugbetalingswijze en termijn schriftelijk bevestigen.",
+    "careInstructionsTitle": "🧼 Was- en onderhoudsadvies",
+    "careWashTitle": "Wassen",
+    "careWashDesc": "Gebruik het wasprogramma en de temperatuur op het waslabel.",
+    "careBleachTitle": "Bleekmiddel",
+    "careBleachDesc": "Gebruik alleen bleekmiddel als het waslabel dit toestaat. Meng zelf geen schoonmaakmiddelen.",
+    "careDryTitle": "Drogen",
+    "careDryDesc": "Droog volgens het waslabel en berg textiel pas op als het helemaal droog is.",
+    "careIronTitle": "Strijken",
+    "careIronDesc": "Controleer het strijksymbool en de geschikte temperatuur voor de stofsamenstelling.",
+    "moreQuestionsTitle": "📲 Nog vragen?",
+    "moreQuestionsDesc": "Bel +66 81 851 9922 om uw bestelling te bespreken.",
+    "commitmentText": "🌟 Wij besteden aandacht aan de kwaliteit van uw beddengoed en de service na aankoop."
+  },
+  "contactPage": {
+    "mainTitle": "Contact met Slumba ZEN",
+    "subtitle": "Een productvraag, een zakelijke offerte of een bezoek plannen? Ons team helpt u graag verder.",
+    "detailsTitle": "Contactgegevens en locatie",
+    "legalNameEntity": "Slumba ZEN",
+    "addressLabel": "Adres",
+    "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Silom District, Bangrak, Bangkok 10500 THAILAND",
+    "structuredAddress": {
+      "streetAddress": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road",
+      "addressLocality": "Bangrak",
+      "addressRegion": "Bangkok",
+      "postalCode": "10500",
+      "addressCountry": "TH"
+    },
+    "phoneWhatsAppLabel": "Telefoon / WhatsApp",
+    "phone1": "+66 81 851 9922",
+    "lineLabel": "LINE-ID",
+    "lineId": "kris.bkk",
+    "emailLabel": "E-mail",
+    "emailValue": "info@slumbazen.com",
+    "hoursLabel": "Openingstijden",
+    "hoursValue": "Maandag t/m zaterdag 08.00–21.00 uur · zondag 09.00–18.00 uur",
+    "mapTitle": "Hier vindt u ons",
+    "mapAriaLabel": "Bekijk onze locatie op Google Maps",
+    "callLabel": "Bellen"
+  },
+  "homePage": {
+    "missionQuote": "Beddengoed en handdoeken voor thuis en hotels",
+    "missionExplanation": "Bekijk hoeslakens, kussenslopen, dekbedovertrekken en handdoeken op maat en specificatie. Vergelijk artikelen en vraag SlumbaZEN om een offerte.",
+    "hero": {
+      "title": "Beddengoed voor een ontspannen verblijf",
+      "subtitle": "Textiel voor een rustige slaapkamer en een gastvrij verblijf. Bekijk de catalogus en vraag ons naar de details die voor u van belang zijn.",
+      "ctaButton": "Alle collecties bekijken"
+    },
+    "visualShowcase": {
+      "alt1": "Wit beddengoed netjes opgemaakt op een bed",
+      "alt2": "Grijs beddengoed in een moderne slaapkamer",
+      "alt3": "Detail van beige lakens met zichtbare stofstructuur",
+      "alt4": "Moderne slaapkamer met blauw beddengoed",
+      "alt5": "Opgemaakt bed met een zachte plaid",
+      "alt6": "Minimalistische slaapkamer in witte en grijze tinten",
+      "alt7": "Detail van een bed met verschillende lagen textiel",
+      "alt8": "Wit beddengoed in een lichte slaapkamer",
+      "alt9": "Detail van de structuur van beddengoed",
+      "alt10": "Opgemaakt bed met zachte kussens"
+    },
+    "brandStory": {
+      "mainTitle": "De kunst van ontspannen, gewoon thuis",
+      "intro_p1": "Slumba ZEN is ontstaan vanuit een eenvoudig idee. Goed slapen verdient aandacht. Met een naam die slaap en rust samenbrengt, helpen we u een rustige plek in uw eigen slaapkamer te creëren.",
+      "intro_p2": "Begin met de juiste maat en het gewenste dessin. Bekijk witte lakens, effen of gestreept, losse artikelen en handdoeken. Stuur ons daarna uw wensen voor een gerichte offerte.",
+      "quality_title": "Kwaliteit begint bij de vezel",
+      "quality_intro": "Katoen is een vezel. Effen en gestreept beschrijven het uiterlijk van een stof. CVC is een mengweefsel waarvan de verhouding katoen en polyester per artikel moet worden bevestigd. Soft-Tex is een catalogusnaam en zegt op zichzelf niets over de samenstelling. Vergelijk leveranciersspecificaties en, waar beschikbaar, een stofstaal.",
+      "quality_point1": "Beoordeel zachtheid en ademend vermogen met een stofstaal.",
+      "quality_point2": "Stem het onderhoud af op de stof en het gebruik.",
+      "quality_point3": "Controleer maat, afwerking en productgegevens vóór bestelling."
+    },
+    "whyUs": {
+      "mainTitle": "★ Waarom Slumba ZEN?",
+      "subTitle": "Textiel voor een rustige slaapkamer en een gastvrij verblijf. Bekijk de catalogus en vraag ons naar de details die voor u van belang zijn.",
+      "item1": {
+        "title": "1. Katoen begrijpen",
+        "description": "Katoen is een vezel. Effen en gestreept beschrijven het uiterlijk van een stof. CVC is een mengweefsel waarvan de verhouding katoen en polyester per artikel moet worden bevestigd. Soft-Tex is een catalogusnaam en zegt op zichzelf niets over de samenstelling. Vergelijk leveranciersspecificaties en, waar beschikbaar, een stofstaal.",
+        "linkText": "Meer over katoen",
+        "image": {
+          "title": "Katoen begrijpen",
+          "alt": "Wit hotelbeddengoed met een matte katoenachtige afwerking, schuin vanaf het voeteneinde gezien",
+          "description": "Wit hotelbeddengoed met een matte katoenachtige afwerking, schuin vanaf het voeteneinde gezien. Illustratieve hotelscène. Bevestig vezelsamenstelling, constructie en prestaties aan de hand van de productspecificatie."
+        }
+      },
+      "item2": {
+        "title": "2. TENCEL™ Lyocell en zachtheid",
+        "description": "TENCEL™ is een merk van Lenzing voor cellulosevezels, waaronder Lyocell en Modal. De vezelnaam vertelt niet wat de samenstelling, weving of het onderhoud van een eindproduct is. Vraag om productspecificaties. Algemene vezelinformatie bevestigt geen SlumbaZEN-artikel of certificering.",
+        "linkText": "Wat is TENCEL™?",
+        "image": {
+          "title": "TENCEL™ Lyocell en zachtheid",
+          "alt": "Licht beddengoed valt in zachte plooien op een hotelbed naast een helder raam",
+          "description": "Licht beddengoed valt in zachte plooien op een hotelbed naast een helder raam. Illustratieve hotelscène. Bevestig vezelsamenstelling, constructie en prestaties aan de hand van de productspecificatie."
+        }
+      },
+      "item3": {
+        "title": "3. Soft-Tex en CVC vergelijken",
+        "description": "Katoen is een vezel. Effen en gestreept beschrijven het uiterlijk van een stof. CVC is een mengweefsel waarvan de verhouding katoen en polyester per artikel moet worden bevestigd. Soft-Tex is een catalogusnaam en zegt op zichzelf niets over de samenstelling. Vergelijk leveranciersspecificaties en, waar beschikbaar, een stofstaal.",
+        "linkText": "Meer over Soft-Tex en CVC",
+        "image": {
+          "title": "Soft-Tex en CVC vergelijken",
+          "alt": "Effen wit laken gevouwen op fijn gestreept beddengoed in een warm verlichte hotelkamer",
+          "description": "Effen wit laken gevouwen op fijn gestreept beddengoed in een warm verlichte hotelkamer. Illustratieve hotelscène. Bevestig vezelsamenstelling, constructie en prestaties aan de hand van de productspecificatie."
+        }
+      },
+      "item4": {
+        "title": "4. Duidelijke specificaties",
+        "description": "Draaddichtheid combineert de telling van ketting- en inslagdraden over een vastgelegde lengte. Vergelijk alleen dezelfde eenheid en telmethode. Vraag naar de oorspronkelijke specificatie van de leverancier.",
+        "linkText": "Stofkwaliteit beoordelen",
+        "image": {
+          "title": "Duidelijke specificaties",
+          "alt": "Kamermedewerker controleert de zoom en stiksels van een witte kussensloop naast het bed",
+          "description": "Kamermedewerker controleert de zoom en stiksels van een witte kussensloop naast het bed. Illustratieve hotelscène. Bevestig vezelsamenstelling, constructie en prestaties aan de hand van de productspecificatie."
+        }
+      },
+      "ctaButton": "Alle stofinformatie bekijken",
+      "imageCaption": "Illustratieve hotelscène"
+    },
+    "problems": {
+      "mainTitle": "Kies voor comfort én dagelijks gebruik",
+      "item1": {
+        "problem": "Ruwe stof die irriteert",
+        "solution": "Voel een stofstaal en controleer de samenstelling van het artikel."
+      },
+      "item2": {
+        "problem": "Warme, benauwde nachten",
+        "solution": "Beoordeel vezel, weving, stofgewicht en slaapkamerklimaat samen."
+      },
+      "item3": {
+        "problem": "Lakens die losschieten",
+        "solution": "Meet breedte, lengte en totale matrasdikte, inclusief topper. Vergelijk alle drie met het hoeslaken. De catalogus vermeldt onder meer 10 en 12 inch matrasdikte. Een pasvorm voor 14 inch geldt niet voor alle artikelen. Meet kussens, rolkussens en dekbedden afzonderlijk."
+      },
+      "item4": {
+        "problem": "Kleuren die snel vervagen",
+        "solution": "Controleer de beschikbare kleuren en het waslabel vóór bestelling."
+      }
+    },
+    "discoverWorld": {
+      "mainTitle": "Ontdek Slumba ZEN",
+      "item1": {
+        "title": "Onze stoffen",
+        "description": "Leer meer over katoen, TENCEL™ en andere stoffen.",
+        "buttonText": "Stofinformatie bekijken"
+      },
+      "item2": {
+        "title": "Inspiratiegalerij",
+        "description": "Bekijk sfeerbeelden en catalogusgegevens.",
+        "buttonText": "Galerij bekijken"
+      },
+      "item3": {
+        "title": "Voor zakelijke klanten",
+        "description": "Beddengoed voor hotels en zakelijke projecten.",
+        "buttonText": "Zakelijke mogelijkheden bekijken"
+      },
+      "item4": {
+        "title": "Contact",
+        "description": "Stuur uw wensen en de referenties van de artikelen die u overweegt.",
+        "buttonText": "Een vraag stellen"
+      }
+    },
+    "consultation": {
+      "title": "Bespreek uw beddengoedwensen",
+      "description": "Vermeld het type accommodatie, aantal kamers, aantallen per artikel, bedmaten, gewenste stof en bestemming. Kies een offerte- of staalaanvraag. Beschikbaarheid, minimumaantallen, staalvoorwaarden en levertijd worden afzonderlijk bevestigd.",
+      "ctaButton1": "Offerte aanvragen",
+      "ctaButton2": "Producten bekijken"
+    }
+  },
+  "collectionsPage": {
+    "mainTitle": "Kies een productcategorie",
+    "mainDescription": "Bekijk wit beddengoed, losse artikelen, combinaties en badtextiel. Kies een categorie voor details en offerteaanvragen.",
+    "categoryWhite": {
+      "title": "Witte bedlakens",
+      "description": "Tijdloos wit zorgt voor een frisse, rustige uitstraling die bij vrijwel iedere slaapkamer past.",
+      "buttonText": "Witte lakens bekijken"
+    },
+    "categoryColors": {
+      "title": "Kleuren op aanvraag",
+      "description": "De huidige catalogus bevat witte artikelen. Geef de gewenste kleur, maat en hoeveelheid door. We controleren welke mogelijkheden er zijn. Een aanvraag bevestigt geen voorraad of productie op bestelling.",
+      "buttonText": "Aanvraag voorbereiden"
+    },
+    "categorySets": {
+      "title": "Stel uw beddengoed samen",
+      "description": "Kies de benodigde artikelen afzonderlijk, zoals een hoeslaken, kussenslopen en eventueel een dekbedovertrek. Laat inhoud, maten, aantallen en totaalprijs vóór bestelling schriftelijk bevestigen. Een dekbedovertrek bevat geen dekbed.",
+      "buttonText": "Details bekijken"
+    },
+    "cta": {
+      "title": "Hulp nodig bij uw stofkeuze?",
+      "description": "Vergelijk de eigenschappen van de stoffen voordat u kiest.",
+      "button": "Naar de stoffengids"
+    }
+  },
+  "materialsPage": {
+    "mainTitle": "Stoffengids voor beddengoed",
+    "mainDescription": "Leer vezelsoort, dessin en draaddichtheid onderscheiden. Ontdek katoen, CVC en de catalogusnaam Soft-Tex en bekijk welke specificaties u moet opvragen.",
+    "qualityVsPrice": {
+      "title": "Vergelijk stoffen op controleerbare gegevens",
+      "p1": "Katoen is een vezel. Effen en gestreept beschrijven het uiterlijk van een stof. CVC is een mengweefsel waarvan de verhouding katoen en polyester per artikel moet worden bevestigd. Soft-Tex is een catalogusnaam en zegt op zichzelf niets over de samenstelling. Vergelijk leveranciersspecificaties en, waar beschikbaar, een stofstaal.",
+      "p2": "Draaddichtheid combineert de telling van ketting- en inslagdraden over een vastgelegde lengte. Vergelijk alleen dezelfde eenheid en telmethode. Vraag naar de oorspronkelijke specificatie van de leverancier.",
+      "p3": "Vergelijk geen tellingen met verschillende eenheden of telmethoden. Vraag eerst de oorspronkelijke leveranciersspecificatie op.",
+      "p4": "Een certificering moet met documenten voor het betreffende artikel worden onderbouwd. Algemene vezelinformatie certificeert geen SlumbaZEN-product.",
+      "p5": "Meet breedte, lengte en totale matrasdikte, inclusief topper. Vergelijk alle drie met het hoeslaken. De catalogus vermeldt onder meer 10 en 12 inch matrasdikte. Een pasvorm voor 14 inch geldt niet voor alle artikelen. Meet kussens, rolkussens en dekbedden afzonderlijk.",
+      "p6": "Weeg prijs, gebruik, waskosten en vervanging tegen elkaar af."
+    },
+    "cotton": {
+      "title": "Katoen en stofkwaliteit",
+      "intro": "Katoen is een natuurlijke vezel. De kwaliteit van de stof hangt ook af van garen, weving en afwerking. Controleer de samenstelling en constructie per artikel.",
+      "advantagesTitle": "Waarop letten bij katoen?",
+      "advantage1": "Vergelijk het ademend vermogen aan de hand van een stofstaal en houd rekening met de vezelmix, weving en omstandigheden in de kamer.",
+      "advantage2": "Controleer de vezelsamenstelling en ga niet alleen af op een handelsnaam.",
+      "advantage3": "Controleer de krimptolerantie en het waslabel.",
+      "advantage4": "Voel aan een staal om de textuur en het comfort te kiezen die u prettig vindt.",
+      "cta": "Katoenen artikelen bekijken"
+    },
+    "softTex": {
+      "title": "Soft-Tex — gevoel en onderhoud vergelijken",
+      "description": "Katoen is een vezel. Effen en gestreept beschrijven het uiterlijk van een stof. CVC is een mengweefsel waarvan de verhouding katoen en polyester per artikel moet worden bevestigd. Soft-Tex is een catalogusnaam en zegt op zichzelf niets over de samenstelling. Vergelijk leveranciersspecificaties en, waar beschikbaar, een stofstaal.",
+      "advantagesTitle": "Wat u aan een Soft-Tex-staal kunt beoordelen",
+      "advantage1": "Beoordeel de gewenste zachtheid met een staal.",
+      "advantage2": "Vraag naar de was- en strijkvoorschriften van het artikel.",
+      "advantage3": "Test het drooggedrag in uw eigen wasproces.",
+      "advantage4": "Vergelijk aanschaf, onderhoud en vervanging samen."
+    },
+    "cvc": {
+      "title": "CVC voor dagelijks gebruik",
+      "description": "Katoen is een vezel. Effen en gestreept beschrijven het uiterlijk van een stof. CVC is een mengweefsel waarvan de verhouding katoen en polyester per artikel moet worden bevestigd. Soft-Tex is een catalogusnaam en zegt op zichzelf niets over de samenstelling. Vergelijk leveranciersspecificaties en, waar beschikbaar, een stofstaal.",
+      "advantagesTitle": "Wat controleren bij CVC?",
+      "advantage1": "Laat de mengverhouding van het artikel bevestigen.",
+      "advantage2": "Vergelijk kreukvorming, wassen en drogen met een staal.",
+      "advantage3": "Controleer het waslabel en de informatie over kleurechtheid.",
+      "advantage4": "Beoordeel geschiktheid voor vaak wassen en uw vervangingsbudget."
+    },
+    "tencel": {
+      "title": "TENCEL™ Lyocell — gevoel en valling",
+      "description": "TENCEL™ is een merk van Lenzing voor cellulosevezels, waaronder Lyocell en Modal. De vezelnaam vertelt niet wat de samenstelling, weving of het onderhoud van een eindproduct is. Vraag om productspecificaties. Algemene vezelinformatie bevestigt geen SlumbaZEN-artikel of certificering.",
+      "advantage1": "Vergelijk gladheid, zachtheid en valling aan de hand van een staal van de afgewerkte stof.",
+      "advantage2": "Beoordeel ademend vermogen en vochtcomfort samen met de vezelmix, weving en omstandigheden in de kamer.",
+      "advantage3": "Vraag om tests voordat u uitgaat van antibacteriële eigenschappen.",
+      "advantage4": "Huidcomfort verschilt. Beoordeel eerst een staal.",
+      "cta": "TENCEL™ begrijpen"
+    },
+    "misconceptions": {
+      "title": "Veelgestelde vragen over beddengoed",
+      "item1": {
+        "title": "Is een hogere draaddichtheid altijd beter?",
+        "content": "Nee. Naast draaddichtheid tellen ook de vezel, het garen, de weving en de afwerking mee.",
+        "point1": "Vezellengte en vezelkwaliteit zijn van belang, maar de aanduiding langstapelig katoen alleen garandeert geen kwaliteit van de afgewerkte stof.",
+        "point2": "Draaddichtheid combineert de telling van ketting- en inslagdraden over een vastgelegde lengte. Vergelijk alleen dezelfde eenheid en telmethode. Vraag naar de oorspronkelijke specificatie van de leverancier."
+      },
+      "item2": {
+        "title": "Is TENCEL™ hetzelfde als kunstzijde?",
+        "content": "TENCEL™ is een merk van Lenzing voor cellulosevezels, waaronder Lyocell en Modal. De vezelnaam vertelt niet wat de samenstelling, weving of het onderhoud van een eindproduct is. Vraag om productspecificaties. Algemene vezelinformatie bevestigt geen SlumbaZEN-artikel of certificering."
+      },
+      "item3": {
+        "title": "Zijn witte lakens lastig te onderhouden?",
+        "content": "Wit heeft verschillende praktische voordelen.",
+        "point1": "Vlekken zijn op wit beter zichtbaar. De kleur alleen garandeert geen hygiëne. Ook wassen en bewaren zijn belangrijk.",
+        "point2": "Gebruik bleekmiddel alleen volgens het waslabel en leveranciersadvies."
+      }
+    },
+    "shopTips": {
+      "title": "Advies voor het kiezen van beddengoed",
+      "tip1": {
+        "segment1": "Beoordeel een stof niet alleen op de foto of de draaddichtheid. Bij twijfel kunt u",
+        "link": "ons team raadplegen",
+        "segment2": " en vragen naar samenstelling en dikte, zeker bij grotere bestellingen."
+      },
+      "tip2": "Vergelijk vezelkwaliteit en stofconstructie en beoordeel een staal na het wassen op pilling, losse pluisjes en comfort. Vraag waar beschikbaar om relevante producttests.",
+      "tip3": "Satijnbinding heeft vaak een glad, licht glanzend oppervlak; perkal voelt vaak wat knisperender aan. Vergelijk de afgewerkte stof, inclusief vezelmix en afwerking, om het gewenste gevoel te kiezen.",
+      "tip4": "Vraag hoe getwijnde garens worden geteld, omdat telmethoden verschillende aantallen kunnen opleveren. Beoordeel vezelkwaliteit, weving en gevoel samen met de draaddichtheid.",
+      "tip5": "Stem de hoekhoogte van het hoeslaken af op de totale matrasdikte, inclusief topper."
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "item1": {
+        "q": "Waarop letten bij lakens voor hotels?",
+        "a": "Let op herhaald wassen, vaste maten, opslag en vervangingskosten. Controleer de prestaties met stalen en productspecificaties."
+      },
+      "item2": {
+        "q": "Welk katoen is geschikt voor hotels?",
+        "a": "Ga uit van de afgewerkte stof, een staal, het waslabel en uw wasproces. Herkomst of de aanduiding gekamd garen bewijst op zichzelf geen slijtvastheid. Vraag om tests van het betreffende artikel."
+      },
+      "item3": {
+        "q": "Bestaat strijkvrij beddengoed?",
+        "a": "Kreukvorming hangt af van samenstelling, weving en afwerking. Vraag naar de onderhoudsvoorschriften van het artikel."
+      },
+      "item4": {
+        "q": "Hoe onderhoud ik verschillende soorten beddengoed?",
+        "a": "Volg altijd het waslabel voor temperatuur, centrifugeren en drogen. Vraag advies voor de specifieke stof en gebruik bleekmiddel alleen als dit is toegestaan."
+      }
+    }
+  },
+  "whatIsTencelPage": {
+    "mainTitle": "TENCEL™ begrijpen",
+    "mainDescription": "TENCEL™ is een merk van Lenzing voor cellulosevezels, waaronder Lyocell en Modal. De vezelnaam vertelt niet wat de samenstelling, weving of het onderhoud van een eindproduct is. Vraag om productspecificaties. Algemene vezelinformatie bevestigt geen SlumbaZEN-artikel of certificering.",
+    "introSection": {
+      "title": "Wat is TENCEL™?"
+    },
+    "whatIsIt": {
+      "intro": "TENCEL™ is een merk van het Oostenrijkse Lenzing AG voor onder meer Lyocell- en Modalvezels.",
+      "point1": "Deze cellulosevezels worden uit houtpulp gemaakt. Controleer het vezeltype en de documentatie van de fabrikant.",
+      "point2": "Lenzing beschrijft de productie van TENCEL™ Lyocell als een gesloten kringloop. Dat bewijst niet de herkomst of certificering van ieder eindproduct.",
+      "point3": "Samenstelling, weving en afwerking bepalen mede het eindresultaat. Controleer de gegevens van het artikel."
+    },
+    "featuresTitle": "Eigenschappen om te beoordelen",
+    "features": {
+      "item1": {
+        "title": "Oppervlaktegevoel en valling",
+        "description": "Voel aan een staal van de afgewerkte stof om gladheid, zachtheid en valling te beoordelen. Vergelijk hoe de stof op uw huid aanvoelt voordat u kiest."
+      },
+      "item2": {
+        "title": "Ademend vermogen en comfort",
+        "description": "Cellulosevezels nemen vocht op. Het comfort hangt ook af van samenstelling, weving en het slaapkamerklimaat."
+      },
+      "item3": {
+        "title": "Onderhoud en hygiëne",
+        "description": "Ga zonder producttests niet uit van antibacteriële of anti-huisstofmijteigenschappen. Volg het waslabel voor wassen en opbergen."
+      },
+      "item4": {
+        "title": "Beoordeel het huidcomfort met een staal",
+        "description": "Comfort verschilt per persoon en stof. Beoordeel een staal en controleer de samenstelling."
+      },
+      "item5": {
+        "title": "Kleur en onderhoud van de stof",
+        "description": "Controleer beschikbare kleuren, wasvoorschriften en kleurechtheid van het artikel. Leid die niet af uit de vezelnaam."
+      }
+    },
+    "care": {
+      "title": "TENCEL™-textiel onderhouden",
+      "intro": "Voor zorgvuldig onderhoud van uw textiel gelden de volgende aandachtspunten.",
+      "item1": "Volg de toegestane temperatuur en het wasprogramma. Vermijd onnodige wrijving.",
+      "item2": "Gebruik een geschikt wasmiddel en alleen bleekmiddel als het label dit toestaat.",
+      "item3": "Droog aan de lijn of in de droger volgens het label. Berg alles volledig droog op.",
+      "item4": "Controleer strijktemperatuur en methode per stofmengsel."
+    }
+  },
+  "hotelsPage": {
+    "mainTitle": "Beddengoed voor hotels en zakelijke projecten",
+    "mainDescription": "Vermeld het type accommodatie, aantal kamers, aantallen per artikel, bedmaten, gewenste stof en bestemming. Kies een offerte- of staalaanvraag. Beschikbaarheid, minimumaantallen, staalvoorwaarden en levertijd worden afzonderlijk bevestigd.",
+    "whyChooseUs": {
+      "title": "Plan het beddengoed voor uw accommodatie",
+      "slideshowAlt": "Sfeerbeelden van hotelkamers",
+      "card1": {
+        "title": "Gebruik en wasproces",
+        "content": "Beschrijf uw toepassing en wasproces om stoffen en onderhoud te vergelijken."
+      },
+      "card2": {
+        "title": "✓ Verschillende mogelijkheden",
+        "content": "Katoen is een vezel. Effen en gestreept beschrijven het uiterlijk van een stof. CVC is een mengweefsel waarvan de verhouding katoen en polyester per artikel moet worden bevestigd. Soft-Tex is een catalogusnaam en zegt op zichzelf niets over de samenstelling. Vergelijk leveranciersspecificaties en, waar beschikbaar, een stofstaal.",
+        "link": "Alle stoffen bekijken"
+      },
+      "card3": {
+        "title": "Een gespecificeerde offerte",
+        "content": "Laat artikelcode, aantal, prijseenheid, verzendkosten en belastingen vóór betaling bevestigen."
+      },
+      "card4": {
+        "title": "Projectmaten en wensen",
+        "content": "Geef gewenste maten, kleuren of borduring door om de mogelijkheden te laten controleren. Een aanvraag bevestigt nog geen dienstverlening of productiecapaciteit."
+      },
+      "card5": {
+        "title": "✓ Persoonlijk advies",
+        "content": "Vermeld het type accommodatie, aantal kamers, aantallen per artikel, bedmaten, gewenste stof en bestemming. Kies een offerte- of staalaanvraag. Beschikbaarheid, minimumaantallen, staalvoorwaarden en levertijd worden afzonderlijk bevestigd."
+      },
+      "card6": {
+        "title": "Vraag naar stofstalen",
+        "content": "Vraag vóór verzending naar beschikbaarheid, kosten en voorwaarden van stalen. Stalen zijn niet automatisch gratis.",
+        "button": "Stalen aanvragen voor uw bedrijf"
+      }
+    },
+    "expertAdvice": {
+      "title": "Beddengoed kiezen voor uw accommodatie",
+      "header1": "Type accommodatie",
+      "header2": "Uitgangspunt voor uw keuze",
+      "header3": "Waarom",
+      "row1": {
+        "useCase": "Boetiekhotels en kleinschalige hotels",
+        "recommendation": "Begin met katoen of CVC en vergelijk stalen",
+        "reason": "Vergelijk de stof met de inrichting en vraag hoe u losse artikelen later kunt bijbestellen."
+      },
+      "row2": {
+        "useCase": "Kusthotels en resorts",
+        "recommendation": "Vergelijk het stofgevoel en de droogvereisten",
+        "reason": "Bespreek uw werkelijke was- en droogproces en test een staal onder die omstandigheden voordat u kiest."
+      },
+      "row3": {
+        "useCase": "Stadshotels met 3 tot 4 sterren",
+        "recommendation": "Vergelijk effen en gestreept binnen uw budget",
+        "reason": "Noteer bedmaten en artikelen per kamer. Vergelijk offertes met dezelfde aantallen en verkoopeenheden."
+      },
+      "row4": {
+        "useCase": "Vijfsterrenhotels en VIP-kamers",
+        "recommendation": "Vergelijk gevoel, weving en onderhoud",
+        "reason": "Beoordeel een fysiek staal op oppervlak, gevoel en afwerking. Controleer of het onderhoud bij uw wasproces past."
+      },
+      "row5": {
+        "useCase": "Serviceappartementen en hoogwaardige verblijven",
+        "recommendation": "Let op vaak wassen en vervangingskosten",
+        "reason": "Bevestig vaste referenties, maten en verpakkingsaantallen, zodat nieuwe bestellingen bij uw bestaande textiel passen."
+      }
+    },
+    "cta": {
+      "title": "Hotel- en zakelijke aanvragen",
+      "description": "Vermeld het type accommodatie, aantal kamers, aantallen per artikel, bedmaten, gewenste stof en bestemming. Kies een offerte- of staalaanvraag. Beschikbaarheid, minimumaantallen, staalvoorwaarden en levertijd worden afzonderlijk bevestigd.",
+      "button1": "Zakelijke offerte aanvragen",
+      "button2": "Bel ons op +66 81 851 9922"
+    }
+  },
+  "whiteSheetsPage": {
+    "mainTitle": "Witte lakens voor een tijdloze slaapkamer",
+    "mainDescription": "Bekijk witte hoeslakens en lakens met maten, stoffen en catalogusprijzen. Meet uw matras inclusief topper voordat u een artikel kiest.",
+    "featuredTitle": "Witte lakens voor uw slaapkamer",
+    "benefitsTitle": "Waarom witte lakens?",
+    "benefit1": "Tijdloos wit past bij uiteenlopende slaapkamerstijlen.",
+    "benefit2": "Wit geeft een frisse en lichte uitstraling die uitnodigt tot ontspannen.",
+    "benefit3": "Een rustige uitstraling met aandacht voor de afwerking.",
+    "benefit4": "Combineer wit eenvoudig met andere kleuren en accessoires.",
+    "viewAllInGallery": "Alle witte lakens bekijken",
+    "ctaTitle": "Vind uw witte beddengoed bij Slumba ZEN",
+    "ctaButtonContact": "Vraag ons advies",
+    "ctaButtonCollections": "Alle collecties bekijken"
+  },
+  "premiumColorsPage": {
+    "mainTitle": "Kleuren op aanvraag",
+    "mainDescription": "De huidige catalogus bevat witte artikelen. Geef de gewenste kleur, maat en hoeveelheid door. We controleren welke mogelijkheden er zijn. Een aanvraag bevestigt geen voorraad of productie op bestelling.",
+    "featuredTitle": "Kleuren voor uw slaapkamer",
+    "benefitsTitle": "Kleurideeën voor uw beddengoed",
+    "benefit1": "Kies een kleur die past bij de sfeer die u zoekt.",
+    "benefit2": "Donkere tinten geven een geborgen gevoel. Lichte kleuren maken een kamer optisch luchtiger.",
+    "benefit3": "Stem beddengoed af op gordijnen, vloerkleden en andere accessoires.",
+    "benefit4": "Kies kleuren die bij uw eigen smaak passen.",
+    "viewAllInGallery": "De catalogus bekijken",
+    "ctaTitle": "Een kleur die bij u past",
+    "ctaButtonContact": "Vraag naar andere kleuren",
+    "ctaButtonCollections": "Alle collecties bekijken"
+  },
+  "beddingSetsPage": {
+    "mainTitle": "Stel uw beddengoed samen",
+    "mainDescription": "Begin met een passend laken en kies de benodigde kussenslopen en het dekbedovertrek. Laat de aantallen per artikel in de offerte vastleggen.",
+    "featuredTitle": "Ideeën voor uw beddengoedcombinatie",
+    "benefitsTitle": "Stel uw beddengoed samen",
+    "benefit1": "Geef het aantal per artikel op voordat de prijs wordt bevestigd.",
+    "benefit2": "Controleer stof, kleur en dessin van iedere losse component.",
+    "benefit3": "Vergelijk de totaalprijs van de bevestigde inhoud. Korting en garantie gelden niet automatisch.",
+    "componentsTitle": "Kies de artikelen en bevestig de inhoud van de offerte",
+    "component1": "Hoeslaken — kies maat en hoekhoogte",
+    "component2": "Kussenslopen — bevestig maat en aantal",
+    "component4": "Dekbedovertrek — apart aanvragen, zonder dekbed",
+    "viewAllInGallery": "Alle beddengoedcombinaties bekijken",
+    "ctaTitle": "Vind de combinatie die bij u past",
+    "ctaDescription": "Kies de benodigde artikelen afzonderlijk, zoals een hoeslaken, kussenslopen en eventueel een dekbedovertrek. Laat inhoud, maten, aantallen en totaalprijs vóór bestelling schriftelijk bevestigen. Een dekbedovertrek bevat geen dekbed.",
+    "ctaButtonContact": "Vraag ons advies",
+    "ctaButtonCollections": "Alle collecties bekijken"
+  },
+  "sizesPage": {
+    "mainTitle": "Matengids voor beddengoed",
+    "mainDescription": "Meet uw bed en vergelijk de catalogusmaten. De Thaise maataanduidingen vragen om controle van de werkelijke afmetingen.",
+    "standardSizesTitle": "Catalogusmaten",
+    "sizeTable": {
+      "header1": "Soort",
+      "header2": "Maat",
+      "header3": "Afmetingen (inch/cm)",
+      "header4": "Details",
+      "footerNote": "Meet breedte, lengte en totale matrasdikte, inclusief topper. Vergelijk alle drie met het hoeslaken. De catalogus vermeldt onder meer 10 en 12 inch matrasdikte. Een pasvorm voor 14 inch geldt niet voor alle artikelen. Meet kussens, rolkussens en dekbedden afzonderlijk.",
+      "row1": {
+        "category": "Hoeslaken",
+        "size": "3,5 ft",
+        "dimensions": "42 inch breed · 10 inch matrasdikte",
+        "details": "Bevestig de lengte van het gekozen artikel"
+      },
+      "row2": {
+        "category": "Hoeslaken",
+        "size": "5 ft",
+        "dimensions": "60 inch breed · 10 inch matrasdikte",
+        "details": "Meet de matrasdikte inclusief topper"
+      },
+      "row3": {
+        "category": "Hoeslaken",
+        "size": "6 ft",
+        "dimensions": "72 inch breed · 12 inch matrasdikte",
+        "details": "Niet elk hoeslaken past op 14 inch matrasdikte"
+      },
+      "row4": {
+        "category": "Kussensloop",
+        "size": "Standaard",
+        "dimensions": "20 × 30 inch",
+        "details": "Controleer sluiting en kussenmaat"
+      },
+      "row5": {
+        "category": "Laken",
+        "size": "3,5 ft",
+        "dimensions": "72 × 110 inch",
+        "details": "Stofmaten, geen matrasmaten"
+      },
+      "row6": {
+        "category": "Rolkussensloop",
+        "size": "Afhankelijk van artikelcode",
+        "dimensions": "14 × 44 / 27 × 40 inch",
+        "details": "Bevestig plat gemeten breedte of omtrek, geen diameter"
+      },
+      "row7": {
+        "category": "Dekbedovertrek",
+        "size": "3,5 ft",
+        "dimensions": "70 × 90 inch",
+        "details": "Zonder automatisch inbegrepen dekbed"
+      },
+      "row8": {
+        "category": "Laken",
+        "size": "5 ft",
+        "dimensions": "90 × 110 inch",
+        "details": "Houd rekening met instopruimte"
+      },
+      "row9": {
+        "category": "Dekbedovertrek",
+        "size": "5 ft",
+        "dimensions": "90 × 90 inch",
+        "details": "Stem af op het gebruikte dekbed"
+      },
+      "row10": {
+        "category": "Dekbedovertrek",
+        "size": "6 ft",
+        "dimensions": "100 × 90 inch",
+        "details": "Controleer welke maat breedte en lengte is"
+      },
+      "row11": {
+        "category": "Laken",
+        "size": "6 ft",
+        "dimensions": "110 × 110 inch",
+        "details": "Stofmaten, geen matrasmaten"
+      },
+      "row12": {
+        "category": "Badhanddoek",
+        "size": "Afhankelijk van uitvoering",
+        "dimensions": "27 × 54 / 30 × 60 inch",
+        "details": "Bevestig gewicht per dozijn en prijseenheid"
+      }
+    },
+    "mattressDepth": {
+      "title": "Waarom is de matrasdikte belangrijk?",
+      "p1": "Een hoeslaken past pas goed als de hoekhoogte geschikt is voor de dikte van uw matras.",
+      "p2": "Meet breedte, lengte en totale matrasdikte, inclusief topper. Vergelijk alle drie met het hoeslaken. De catalogus vermeldt onder meer 10 en 12 inch matrasdikte. Een pasvorm voor 14 inch geldt niet voor alle artikelen. Meet kussens, rolkussens en dekbedden afzonderlijk.",
+      "example": "Een matras van 12 inch dik past bijvoorbeeld niet in een hoeslaken dat voor 10 inch is opgegeven."
+    },
+    "customSizes": {
+      "title": "Een afwijkende maat nodig?",
+      "description": "Stuur breedte, lengte en matrasdikte om passende opties te laten controleren. Een aanvraag bevestigt geen maatwerkproductie.",
+      "ctaButton": "Vraag naar een afwijkende maat"
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Beddengoed en handdoeken voor thuis en hotels",
+      "description": "Bekijk hoeslakens, kussenslopen, dekbedovertrekken en handdoeken op maat en specificatie. Vergelijk artikelen en vraag SlumbaZEN om een offerte.",
+      "keywords": "Beddengoed en handdoeken voor thuis en hotels"
+    },
+    "collections": {
+      "title": "Beddengoed kiezen per productsoort",
+      "description": "Bekijk witte lakens, losse artikelen voor uw beddengoedset en hotelhanddoeken. Bereid uw aanvraag voor met onze maten- en stoffengids.",
+      "keywords": "Beddengoed kiezen per productsoort"
+    },
+    "materials": {
+      "title": "Katoen, CVC en stoffen voor beddengoed",
+      "description": "Leer vezelsoort, dessin en draaddichtheid onderscheiden. Ontdek katoen, CVC en de catalogusnaam Soft-Tex en bekijk welke specificaties u moet opvragen.",
+      "keywords": "Katoen, CVC en stoffen voor beddengoed"
+    },
+    "hotels": {
+      "title": "Offerte voor hotelbeddengoed en handdoeken",
+      "description": "Vermeld kamers, bedmaten, artikelen, aantallen en bestemming. Stuur uw wensen naar SlumbaZEN voor een offerte of stalen.",
+      "keywords": "Offerte voor hotelbeddengoed en handdoeken"
+    },
+    "gallery": {
+      "title": "Catalogus voor beddengoed en handdoeken",
+      "description": "Zoek op artikelcode, materiaal of maat. Filter de catalogus, vergelijk maximaal drie artikelen en bereid uw aanvraag bij SlumbaZEN voor.",
+      "keywords": "Catalogus voor beddengoed en handdoeken"
+    },
+    "sizes": {
+      "title": "Matras meten en beddengoedmaten vergelijken",
+      "description": "Meet breedte, lengte en dikte inclusief topper. Controleer de hoekhoogte per hoeslaken en de maten van kussenslopen en dekbedovertrekken.",
+      "keywords": "Matras meten en beddengoedmaten vergelijken"
+    },
+    "whatIsTencel": {
+      "title": "TENCEL™ en afgewerkt beddengoed begrijpen",
+      "description": "Lees wat de vezelnaam TENCEL™ betekent. Controleer daarnaast samenstelling, weving en waslabel van het artikel voordat u bestelt.",
+      "keywords": "TENCEL™ en afgewerkt beddengoed begrijpen"
+    },
+    "deliveryWarranty": {
+      "title": "Verzending, retouren en onderhoud",
+      "description": "Controleer vóór betaling verzendkosten, levertijd en retourvoorwaarden. Bewaar de documenten voor vragen over uw bestelling.",
+      "keywords": "Verzending, retouren en onderhoud"
+    },
+    "contact": {
+      "title": "SlumbaZEN contacteren voor een offerte",
+      "description": "Geef artikelcodes, maten en aantallen door voor uw lakens en handdoeken. Bekijk onze contactgegevens en stem een bezoek vooraf af.",
+      "keywords": "SlumbaZEN contacteren voor een offerte"
+    },
+    "whiteSheets": {
+      "title": "Witte lakens, effen en gestreept",
+      "description": "Bekijk witte hoeslakens en lakens met maten, stoffen en catalogusprijzen. Meet uw matras inclusief topper voordat u een artikel kiest.",
+      "keywords": "Witte lakens, effen en gestreept"
+    },
+    "premiumColors": {
+      "title": "Vraag naar kleuren voor beddengoed",
+      "description": "De catalogus bevat witte artikelen. Stuur SlumbaZEN uw gewenste kleur, maten en aantallen om de mogelijkheden vóór de offerte te controleren.",
+      "keywords": "Vraag naar kleuren voor beddengoed"
+    },
+    "beddingSets": {
+      "title": "Lakens, kussenslopen en overtrekken combineren",
+      "description": "Kies losse artikelen en stem de maten af. Laat inhoud, aantallen en totaalprijs in de offerte bevestigen.",
+      "keywords": "Lakens, kussenslopen en overtrekken combineren"
+    },
+    "towels": {
+      "title": "Badhanddoeken en badmatten voor hotels",
+      "description": "Vergelijk maten en gewichten van badhanddoeken en badmatten. Lees wat u moet controleren en hoe u hoteltextiel wast en onderhoudt.",
+      "keywords": "Badhanddoeken en badmatten voor hotels"
+    },
+    "blog": {
+      "title": "Praktische gidsen voor lakens en hotelhanddoeken",
+      "description": "Lees over lakenonderhoud, katoen, draaddichtheid en handdoeken voor gastenkamers. Bekijk bijbehorende gidsen en catalogusartikelen.",
+      "keywords": "Praktische gidsen voor lakens en hotelhanddoeken"
+    },
+    "beddingFinder": {
+      "title": "Vind lakens op basis van uw matrasmaten",
+      "description": "Vul breedte, totale dikte en lengte van uw matras in. Kies stof en dessin en stuur uw maten mee voor controle door de winkel.",
+      "keywords": "Vind lakens op basis van uw matrasmaten"
+    },
+    "sheetCare": {
+      "title": "Hoe onderhoudt u uw lakens?",
+      "description": "Begin bij het waslabel. Sorteer uw was, kies wasmiddel en temperatuur zorgvuldig en berg textiel volledig droog op.",
+      "keywords": "Hoe onderhoudt u uw lakens?",
+      "headings": [
+        "Sorteer de was en lees het waslabel",
+        "Kies wasmiddel en temperatuur",
+        "Droog volledig vóór het opbergen"
+      ]
+    },
+    "cottonFabrics": {
+      "title": "Katoen, weving en draaddichtheid",
+      "description": "Leer vezels en weving onderscheiden en vergelijk telmethoden voor draaddichtheid. Let ook op maten, onderhoud en stalen bij uw keuze.",
+      "keywords": "Katoen, weving en draaddichtheid",
+      "headings": [
+        "Vezel en weving betekenen iets anders",
+        "Vergelijk eenheden en telmethoden",
+        "Controleer maten, onderhoud en stalen"
+      ]
+    },
+    "hospitalityTowels": {
+      "title": "Handdoeken kiezen voor gastenkamers",
+      "description": "Kies op maat, toepassing en wascapaciteit. Begrijp het verschil tussen lb per dozijn en GSM en bereid een gerichte offerteaanvraag voor.",
+      "keywords": "Handdoeken kiezen voor gastenkamers",
+      "headings": [
+        "Begin met maat en toepassing",
+        "Begrijp lb per dozijn en GSM",
+        "Bereid uw offerteaanvraag voor"
+      ]
+    }
+  },
+  "towelsPage": {
+    "mainTitle": "Hotelhanddoeken",
+    "mainDescription": "Vergelijk maten en gewichten van badhanddoeken en badmatten. Lees wat u moet controleren en hoe u hoteltextiel wast en onderhoudt.",
+    "suitability": "Geschikt voor",
+    "bathTowel": {
+      "name": "Badhanddoek voor hotels",
+      "description": "Kies badhanddoeken op afmetingen, gewicht, lusstructuur en wasproces. Laat samenstelling en gewicht van het artikel vóór bestelling bevestigen.",
+      "techTip": "Tip. Stem het handdoekgewicht af op de was- en droogcapaciteit van uw hotel.",
+      "variant1_name": "Standaardgewicht",
+      "variant1_spec": "27 × 54 inch, 12 lb — gewichtsbasis en afmetingen bevestigen",
+      "variant1_suitability": "Middenklassehotels met veel wisselingen",
+      "variant2_name": "Extra volume",
+      "variant2_spec": "27 × 54 inch, 14 lb — gewichtsbasis en afmetingen bevestigen",
+      "variant2_suitability": "Hotels die een zachter, voller gevoel zoeken",
+      "variant3_name": "Grotere uitvoering",
+      "variant3_spec": "30 × 60 inch, 16 lb — gewichtsbasis en afmetingen bevestigen",
+      "variant3_suitability": "Hotels met internationale gasten",
+      "variant4_name": "Volle uitvoering",
+      "variant4_spec": "30 × 60 inch, 18 lb — gewichtsbasis en afmetingen bevestigen",
+      "variant4_suitability": "Vergelijk volume met uw droogcapaciteit"
+    },
+    "bathMat": {
+      "name": "Badmat voor hotels",
+      "description": "Badmatten nemen water op na het douchen. Was ze apart van handdoeken. Een katoenen badmat is zonder onderbouwing niet automatisch antislip.",
+      "techTip": "Tip. Was badmatten apart van handdoeken voor een hygiënisch wasproces.",
+      "variant1_name": "Jacquard badmat",
+      "variant1_spec": "18 × 28 inch, 8 lb — gewichtsbasis en afmetingen bevestigen",
+      "variant1_suitability": "Uiteenlopende hotelcategorieën"
+    },
+    "firstWash": {
+      "title": "Eerste wasbeurt en gebruik van hotelhanddoeken",
+      "intro": "Een zorgvuldige eerste wasbeurt en passend onderhoud helpen uw handdoeken goed te gebruiken.",
+      "step1_title": "1. Wassen vóór het eerste gebruik",
+      "step1_reason": "Was vóór het eerste gebruik volgens het waslabel om losse pluisjes en productie- of opslagresten te verwijderen.",
+      "step1_practice_item1": "Gebruik de temperatuur die label en leverancier toestaan.",
+      "step1_practice_item2": "Vermijd wasverzachter bij de eerste was. Die kan de vezels omhullen en het absorptievermogen verminderen.",
+      "step1_practice_item3": "Doseer wasmiddel op waterhardheid en belading. Meng nooit azijn met bleekmiddel.",
+      "step2_title": "2. Apart van andere stoffen wassen",
+      "step2_item1": "Was handdoeken apart van kleding, beddengoed en artikelen met ritsen of knopen om wrijving en pluisvorming te beperken.",
+      "step2_item2": "Was niet samen met donkere stoffen die op witte handdoeken kunnen afgeven.",
+      "step3_title": "3. Vermijd agressieve middelen",
+      "step3_item1": "Kies een mild wasmiddel dat bij de katoenvezels en uw machine past.",
+      "step3_item2": "Gebruik bleekmiddel alleen als label en leverancier dit toestaan.",
+      "step4_title": "4. Zorgvuldig drogen",
+      "step4_item1": "Gebruik de droogmethode en temperatuur die het waslabel van dit artikel en de leverancier toestaan.",
+      "step4_item2": "Drogerballen kunnen de vezels helpen losmaken, mits geschikt voor het artikel en uw droger.",
+      "step5_title": "5. Onderhoud op langere termijn",
+      "step5_item1": "Plan het wassen volgens gebruik en de hygiëneprocedures van uw accommodatie.",
+      "step5_item2": "Vermijd langdurig drogen in een vochtige omgeving of felle zon om vezels en kleur te ontzien.",
+      "step6_title": "6. De wasmachine niet overladen",
+      "step6_item1": "Een te volle trommel spoelt onvoldoende. Wasmiddelresten kunnen handdoeken stug en minder absorberend maken. Houd de aanbevolen belading aan.",
+      "step7_title": "7. Vlekken controleren en voorbehandelen",
+      "step7_item1": "Controleer op make-up, olie en andere vlekken. Behandel ze met een geschikt middel vóór het wassen. Hitte kan vlekken fixeren.",
+      "step8_title": "8. Vouwen en opbergen",
+      "step8_item1": "Vouw handdoeken zodra ze volledig droog zijn. Bewaar ze droog en geventileerd. Vermijd plastic zakken waarin vocht kan achterblijven.",
+      "step9_title": "9. Voorraad laten rouleren",
+      "step9_item1": "Laat de voorraad regelmatig rouleren voor gelijkmatige slijtage in plaats van steeds dezelfde handdoeken te gebruiken.",
+      "step10_title": "10. Stugge of muffe handdoeken",
+      "step10_item1": "Controleer dosering, spoeling en droging. Overleg met de leverancier voordat u bijzondere middelen of behandelprogramma’s gebruikt.",
+      "conclusion": "Een passende eerste was helpt resten te verwijderen en maakt handdoeken klaar voor gebruik. Volg het waslabel en beoordeel het absorptievermogen na wassen en drogen."
+    },
+    "careInstructions": {
+      "title": "Handdoeken onderhouden",
+      "tip1": {
+        "title": "Wassen op de temperatuur van het waslabel",
+        "explanation": "Scheid kleuren en stofsoorten. Doseer wasmiddel op uw machine en waterhardheid."
+      },
+      "tip2": {
+        "title": "Wees voorzichtig met bleekmiddelen en optische witmakers",
+        "explanation": "Agressieve middelen kunnen katoenvezels aantasten. Gebruik een mild middel en volg de voorschriften van label en leverancier."
+      },
+      "tip3": {
+        "title": "Drogen volgens het waslabel van het artikel",
+        "explanation": "Controleer welke droogmethode en temperatuur zijn toegestaan. Laat handdoeken volledig drogen voordat u ze opbergt en bevestig de geschiktheid met de leverancier voordat u een hotelwasprogramma gebruikt."
+      },
+      "tip4": {
+        "title": "Wasverzachter kan de absorptie verminderen",
+        "explanation": "Wasverzachter kan de vezels omhullen. Volg fabrikantadvies en meng zelf geen middelen."
+      },
+      "tip5": {
+        "title": "Controleer de staat en plan vervanging",
+        "explanation": "Beoordeel blijvende vlekken, slijtage, schade en wasresultaten. Er is geen vaste vervangingstermijn voor ieder hotel."
+      }
+    }
+  },
+  "contactOrder": {
+    "title": "Productaanvraag",
+    "productName": "Productnaam",
+    "productId": "Artikelcode",
+    "price": "Prijs",
+    "specsTitle": "Specificaties",
+    "fabric": "Stof",
+    "density": "Dichtheid",
+    "weight": "Gewicht",
+    "size": "Maat",
+    "productImage": "Productafbeelding",
+    "noImage": "Geen afbeelding beschikbaar"
+  },
+  "blogPage": {
+    "mainTitle": "Journal",
+    "mainDescription": "Praktische adviezen over beddengoed en onderhoud voor thuis en hotels.",
+    "category": "Onderhoud van beddengoed",
+    "comingSoon": "Artikel volgt binnenkort",
+    "post1": {
+      "title": "Lakens wassen en zacht houden",
+      "summary": "Een praktische gids voor waslabel, wasmiddel, temperatuur en droging van uw beddengoed.",
+      "keywords": "lakens wassen, zacht beddengoed, wasvoorschriften"
+    },
+    "post2": {
+      "title": "Katoen en weving voor hotelbeddengoed",
+      "summary": "Leer vezel, weving en draaddichtheid onderscheiden en vraag naar controleerbare specificaties.",
+      "keywords": "katoen hotelbeddengoed, weving, draaddichtheid"
+    },
+    "post3": {
+      "title": "Handdoeken kiezen voor een B&B of boetiekhotel",
+      "summary": "Vergelijk maten, absorptie, onderhoud en vervangingskosten voor uw accommodatie.",
+      "keywords": "handdoeken B&B, hotelhanddoeken, badtextiel"
+    }
+  },
+  "selectionGuide": {
+    "fitTitle": "Past dit hoeslaken op uw matras?",
+    "fitIntro": "Meet breedte, lengte en dikte inclusief topper voordat u een laken vergelijkt.",
+    "width": "Breedte",
+    "length": "Lengte",
+    "depth": "Dikte inclusief topper",
+    "fitNote": "De maten 3,5, 5 en 6 ft geven de breedte aan. Controleer lengte en totale dikte apart.",
+    "fitAction": "Vind lakens op uw maten",
+    "diagram": "Schema met meetpunten voor matrasbreedte, lengte en dikte",
+    "setTitle": "Stel uw beddengoed samen",
+    "setIntro": "Begin met een passend laken en kies de benodigde kussenslopen en het dekbedovertrek. Laat de aantallen per artikel in de offerte vastleggen.",
+    "sheet": "Kies een hoeslaken",
+    "pillow": "Kies kussenslopen",
+    "duvet": "Kies een dekbedovertrek",
+    "sheetNote": "Stem af op matrasmaten en totale dikte inclusief topper.",
+    "pillowNote": "Meet ieder kussen en geef het benodigde aantal slopen op.",
+    "duvetNote": "Stem het overtrek af op uw dekbed. Overtrek en dekbed zijn losse artikelen.",
+    "browse": "Mogelijkheden bekijken",
+    "setAction": "Geef artikelen en aantallen door",
+    "setNote": "De tekeningen tonen productsoorten. Inhoud en prijs worden in een offerte bevestigd.",
+    "towelTitle": "Kies handdoeken voor uw gebruik",
+    "towelIntro": "Vergelijk uitgevouwen maten, gewicht en wasvereisten en beoordeel daarna een staal.",
+    "texture": "Detail van badstoflussen en zomen",
+    "textureNote": "Sfeerbeeld van badstof, geen foto van een specifieke artikelcode. Beoordeel een echt staal voordat u kiest.",
+    "towelAction": "Badhanddoeken en badmatten vergelijken",
+    "careAction": "Lees de gids voor de eerste wasbeurt",
+    "steps": "Kies uw beddengoedartikelen"
+  },
+  "_site": {
+    "copy": {
+      "nav": [
+        "Home",
+        "Collecties",
+        "Producten",
+        "Materialen",
+        "Maten",
+        "Hotels en bedrijven",
+        "Contact"
+      ],
+      "titles": [
+        "Rust begint bij uw beddengoed",
+        "Kies uw beddengoed",
+        "Beddengoedcatalogus",
+        "Witte lakens",
+        "Kleuren op aanvraag",
+        "Stel uw beddengoed samen",
+        "Handdoeken voor hotels",
+        "Een praktische stoffengids",
+        "TENCEL™ begrijpen",
+        "Meten voor de juiste pasvorm",
+        "Hotel- en zakelijke aanvragen",
+        "Verzending, retouren en onderhoud",
+        "Spreek met SlumbaZEN",
+        "Het beddengoedjournal"
+      ],
+      "intro": "Textiel voor een rustige slaapkamer en een gastvrij verblijf. Bekijk de catalogus en vraag ons naar de details die voor u van belang zijn.",
+      "shop": "De catalogus bekijken",
+      "enquire": "Aanvraag voorbereiden",
+      "copy": "Aanvraaggegevens kopiëren",
+      "copied": "Gekopieerd",
+      "email": "E-mailaanvraag openen",
+      "request": "Soort aanvraag",
+      "quote": "Offerte",
+      "sample": "Stalen aanvragen",
+      "quantity": "Aantal",
+      "requirements": "Maten, aantallen, gewenste stof, bestemming en planning",
+      "availability": "De bewaarde catalogusprijzen staan in THB. Laat actuele prijs, verkoopeenheid, beschikbaarheid en specificaties vóór bestelling bevestigen.",
+      "representative": "Gedeelde catalogusfoto. Bevestig het precieze artikel en de afwerking vóór bestelling.",
+      "illustration": "Sfeerfoto",
+      "all": "Alle",
+      "filter": "Producten filteren",
+      "reset": "Wissen",
+      "results": "artikelen",
+      "empty": "Geen passende artikelen. Probeer een ander filter.",
+      "type": "Productsoort",
+      "material": "Materiaal",
+      "size": "Maat",
+      "color": "Kleur",
+      "white": "Wit",
+      "plain": "Effen",
+      "striped": "Gestreept",
+      "price": "Prijs (THB)",
+      "details": "Details bekijken",
+      "back": "Terug naar de catalogus",
+      "next": "Volgende",
+      "previous": "Vorige",
+      "homeText": "Begin met de juiste maat en het gewenste dessin. Bekijk witte lakens, effen of gestreept, losse artikelen en handdoeken. Stuur ons daarna uw wensen voor een gerichte offerte.",
+      "colorText": "De huidige catalogus bevat witte artikelen. Geef de gewenste kleur, maat en hoeveelheid door. We controleren welke mogelijkheden er zijn. Een aanvraag bevestigt geen voorraad of productie op bestelling.",
+      "setText": "Kies de benodigde artikelen afzonderlijk, zoals een hoeslaken, kussenslopen en eventueel een dekbedovertrek. Laat inhoud, maten, aantallen en totaalprijs vóór bestelling schriftelijk bevestigen. Een dekbedovertrek bevat geen dekbed.",
+      "towelText": "Vergelijk handdoekmaten met het gebruik en uw wasproces. Lb per dozijn is het gewicht van twaalf handdoeken samen, geen GSM. Bevestig gewichtsbasis, aantal, prijseenheid en maten per artikel.",
+      "fabricText": "Katoen is een vezel. Effen en gestreept beschrijven het uiterlijk van een stof. CVC is een mengweefsel waarvan de verhouding katoen en polyester per artikel moet worden bevestigd. Soft-Tex is een catalogusnaam en zegt op zichzelf niets over de samenstelling. Vergelijk leveranciersspecificaties en, waar beschikbaar, een stofstaal.",
+      "threadText": "Draaddichtheid combineert de telling van ketting- en inslagdraden over een vastgelegde lengte. Vergelijk alleen dezelfde eenheid en telmethode. Vraag naar de oorspronkelijke specificatie van de leverancier.",
+      "tencelText": "TENCEL™ is een merk van Lenzing voor cellulosevezels, waaronder Lyocell en Modal. De vezelnaam vertelt niet wat de samenstelling, weving of het onderhoud van een eindproduct is. Vraag om productspecificaties. Algemene vezelinformatie bevestigt geen SlumbaZEN-artikel of certificering.",
+      "sizesText": "Meet breedte, lengte en totale matrasdikte, inclusief topper. Vergelijk alle drie met het hoeslaken. De catalogus vermeldt onder meer 10 en 12 inch matrasdikte. Een pasvorm voor 14 inch geldt niet voor alle artikelen. Meet kussens, rolkussens en dekbedden afzonderlijk.",
+      "width": "Breedte",
+      "length": "Lengte",
+      "depth": "Matrasdikte",
+      "b2bText": "Vermeld het type accommodatie, aantal kamers, aantallen per artikel, bedmaten, gewenste stof en bestemming. Kies een offerte- of staalaanvraag. Beschikbaarheid, minimumaantallen, staalvoorwaarden en levertijd worden afzonderlijk bevestigd.",
+      "policyText": "Vraag vóór betaling om een gespecificeerde offerte met verzendkosten, eventuele gratis verzending, levertijd, maatwerkvoorwaarden en garantie. Laat bij retouren voorwaarden, retourkosten en terugbetaling schriftelijk vastleggen. Bewaar de offerte en meld schade met bestelreferentie en foto’s.",
+      "contactText": "Gebruik de contactgegevens hieronder voor productvragen en offertes. Stem bezoek of afhalen vooraf af.",
+      "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Bangrak, Bangkok 10500, Thailand",
+      "map": "Zoek dit adres op Google Maps",
+      "phone": "Bellen",
+      "articles": [
+        "Hoe onderhoudt u uw lakens?",
+        "Katoen, weving en draaddichtheid",
+        "Handdoeken kiezen voor gastenkamers"
+      ],
+      "care": [
+        "Begin met het waslabel. Scheid wit van gekleurd en houd lakens apart van ritsen of haakjes die de stof kunnen beschadigen. Behandel vlekken tijdig met een geschikt middel. Meng geen schoonmaakmiddelen.",
+        "Doseer wasmiddel op belading en waterhardheid en laat ruimte voor goed spoelen. Volg het label voor temperatuur, bleken en drogen. Niet iedere stof verdraagt hetzelfde.",
+        "Droog volledig vóór het vouwen en bewaar schoon en droog. Laat uw textiel rouleren en controleer zomen en elastiek. Vraag naar de voorschriften van het gekozen artikel."
+      ],
+      "cotton": [
+        "Katoen is een vezel. De weving beschrijft hoe ketting- en inslagdraden samenkomen. Strepen zeggen op zichzelf niets over samenstelling of draaddichtheid.",
+        "Vergelijk leveranciersgegevens met dezelfde meetmethode. Draaddichtheid telt ketting en inslag volgens een afgesproken basis. De eenheid en telling van getwijnde draden zijn van belang. Een hoger getal garandeert geen betere kwaliteit.",
+        "Beoordeel comfort, onderhoud en pasvorm samen. Vraag mengverhouding, weving, maten en waslabel op en bekijk zo mogelijk een staal. Controleer lakens en slopen afzonderlijk bij het samenstellen van een set."
+      ],
+      "towels": [
+        "Begin bij het gebruik. Voor handen, baden en veel kamerwisselingen zijn andere maten en wasprocessen nodig. Stem handdoeken af op opbergruimte, apparatuur en droogcapaciteit.",
+        "Lb per dozijn is het gewicht van twaalf handdoeken samen. GSM is het gewicht per vierkante meter. Om te rekenen zijn de maten en een bevestigde gewichtsbasis nodig. Vergelijk de getallen niet rechtstreeks.",
+        "Geef voor een offerte maten, aantallen, gebruik en bestemming door. Vraag of de prijs per stuk of per dozijn geldt en bevestig het onderhoud. Test wassen en drogen met een staal indien beschikbaar."
+      ],
+      "published": "Gepubliceerd",
+      "notFound": "Pagina niet gevonden",
+      "sendNote": "Kopieer en controleer uw gegevens en bel ons om uw aanvraag te bespreken. Een contactactie plaatst geen bestelling."
+    },
+    "materialComparison": [
+      "Materiaalnamen vergelijken",
+      "Wat vertelt de naam?",
+      "Een vezelnaam. Controleer de samenstelling van de afgewerkte stof.",
+      "Een katoen-polyestermengsel. Bevestig de precieze verhouding.",
+      "Een catalogusnaam. De samenstelling moet apart worden bevestigd.",
+      "Een merk voor Lyocell en Modal. Controleer vezeltype en mengverhouding."
+    ],
+    "shopping": {
+      "finder": "Vind uw beddengoed",
+      "finderIntro": "Begin met de maten die u kent. Vergelijk catalogusartikelen en laat de overige specificaties vóór bestelling bevestigen.",
+      "width": "Nominale matrasbreedte",
+      "depth": "Matrasdikte inclusief topper (cm)",
+      "family": "Materiaalgroep",
+      "finish": "Uitvoering",
+      "any": "Geen voorkeur",
+      "show": "Passende opties zoeken",
+      "match": "Catalogusopties",
+      "matchNote": "Dit zijn mogelijke opties. Matraslengte, afgewerkte maten en productietoleranties moeten nog worden bevestigd voordat de pasvorm vaststaat.",
+      "noMatch": "Geen catalogusartikel komt overeen. Pas uw keuze aan of stuur uw maten mee met een aanvraag.",
+      "compare": "Vergelijken",
+      "selected": "Geselecteerd",
+      "remove": "Verwijderen",
+      "clear": "Alles wissen",
+      "compareTitle": "Uw vergelijking",
+      "compareIntro": "Vergelijk maximaal drie artikelen op dezelfde specificaties. Ontbrekende gegevens blijven te bevestigen.",
+      "limit": "U kunt maximaal drie artikelen vergelijken. Verwijder er een om een ander toe te voegen.",
+      "close": "Sluiten",
+      "quoteSelected": "Aanvraag voor deze artikelen voorbereiden",
+      "recentClear": "Recent bekeken wissen",
+      "sessionNote": "Uw keuze blijft tijdens deze sessie in dit browsertabblad bewaard. U kunt deze altijd wissen.",
+      "property": "Type accommodatie",
+      "rooms": "Aantal kamers",
+      "destination": "Bestemming",
+      "timing": "Gewenste leverdatum",
+      "dimensions": "Gewenste maten en specificaties",
+      "optional": "Optioneel",
+      "hotel": "Hotel",
+      "resort": "Resort",
+      "apartment": "Serviceappartement",
+      "home": "Home",
+      "other": "Anders",
+      "choose": "Kiezen",
+      "search": "Zoek in de catalogus",
+      "searchPlaceholder": "Artikelcode of productnaam",
+      "clearDraft": "Conceptaanvraag wissen",
+      "draftNote": "Controleer of kopieer uw bericht en verstuur de aanvraag via het formulier hieronder. Een aanvraag is geen bestelling.",
+      "selection": "Geselecteerde artikelen",
+      "quantityError": "Vul een geheel getal tussen 1 en 1.000.000 in.",
+      "copyError": "Kopiëren lukte niet. Selecteer en kopieer het bericht hieronder.",
+      "heroKicker": "Comfort dat rust brengt",
+      "heroTitle": "Maak ruimte voor rust.",
+      "heroIntro": "Beddengoed voor uw slaapkamer en de plekken waar u gasten ontvangt. Ontdek de details die uw keuze bepalen.",
+      "heroShop": "Ontdek de collectie",
+      "heroHotel": "Voor hotels en gastverblijven",
+      "heroAlt": "Sfeerbeeld van een slaapkamer met ivoorkleurig beddengoed in zacht ochtendlicht",
+      "finderAlt": "Sfeerbeeld van gevouwen beddengoedstalen met een meetlint",
+      "widthMatch": "Catalogusbreedte past bij uw keuze",
+      "depthMatch": "Opgegeven matrasdikte dekt uw invoer",
+      "category": "Productsoort",
+      "viewAll": "Alle resultaten bekijken",
+      "confirmed": "Controleer de details",
+      "prepare": "Bereid uw aanvraag voor",
+      "emptyCompare": "Kies artikelen uit de catalogus om te vergelijken.",
+      "fitNote": "Meet breedte, lengte en dikte inclusief topper. Regionale bedmaatnamen garanderen geen passende maat.",
+      "finderLength": "Matraslengte (cm)",
+      "finderLengthNote": "Deze lengte wordt meegestuurd met uw aanvraag. Bevestig de werkelijke lakenlengte vóór bestelling.",
+      "comparisonScroll": "Veeg horizontaal om de andere artikelen te bekijken."
+    },
+    "spec": {
+      "specs": "Productspecificaties",
+      "recommendation": "Advies bij dit artikel",
+      "width": "Breedte",
+      "length": "Lengte",
+      "nominal": "Nominale matrasbreedte",
+      "fit": "Opgegeven matrasdikte",
+      "size": "Opgegeven catalogusmaten",
+      "thread": "Draaddichtheid",
+      "threadPending": "Vraag vóór bestelling naar de draadtelling per inch en de telmethode van de leverancier.",
+      "weight": "Opgegeven gewicht",
+      "weightPending": "Bevestig of dit gewicht per dozijn van twaalf handdoeken geldt of een andere basis heeft. Dit is geen GSM.",
+      "confirm": "Graag bevestigen",
+      "inch": "inch",
+      "cm": "cm",
+      "lb": "lb",
+      "care": "Onderhoudsvoorschriften",
+      "careText": "Volg het waslabel voor programma, temperatuur en droging. Controleer geschiktheid vóór gebruik in de hotelwasserij.",
+      "contents": "Inhoud en verkoopaantal",
+      "pack": "Deze pagina beschrijft een productsoort. Laat het aantal per verpakking en alle inbegrepen artikelen in de offerte bevestigen.",
+      "questions": "Vragen vóór uw keuze",
+      "qSize": "Welke maat heeft dit artikel?",
+      "qCount": "Is de draadtelling of gewichtsbasis bevestigd?",
+      "qSet": "Wat is inbegrepen en hoe bestel ik?",
+      "pillow": "Controleer sluiting en kussenmaten voordat u kiest.",
+      "bolster": "Controleer of maten plat gemeten zijn of een omtrek aangeven. Gebruik ze niet als diameter.",
+      "related": "Verwante artikelen vergelijken",
+      "viewImage": "Foto vergroten",
+      "close": "Foto sluiten",
+      "guide": "Op deze pagina",
+      "top": "Naar boven",
+      "recent": "Recent bekeken"
+    },
+    "catalogue": {
+      "price": "Catalogusprijs",
+      "salesUnit": "Verkoopeenheid",
+      "salesPending": "Controleer of de prijs per stuk, verpakking of dozijn geldt.",
+      "note": "Te bevestigen details",
+      "pillowNote": "De catalogus vermeldt 20 × 30 × 6 inch. Vraag wat de maat van 6 inch beschrijft voordat u een kussen kiest.",
+      "fittedNote": "De nominale maat geeft matrasbreedte aan. Meet lengte en totale dikte inclusief topper en bevestig de afgewerkte lakenmaten.",
+      "countBasis": "De telling komt uit de catalogus. De eigenaar heeft vierkante inch als eenheid bevestigd. Vraag de leveranciersmethode op om artikelen te vergelijken."
+    },
+    "delivery": [
+      "Verstuur uw aanvraag",
+      "Uw naam",
+      "E-mailadres voor ons antwoord",
+      "Aanvraag versturen",
+      "Bezig met versturen…",
+      "Uw aanvraag is ontvangen. Beschikbaarheid, prijs en levertijd moeten nog worden bevestigd. Dit bericht bevestigt geen bestelling.",
+      "Ontvangst kon niet worden bevestigd. Uw gegevens staan er nog. Probeer opnieuw of kopieer het bericht en neem contact op.",
+      "We gebruiken uw contactgegevens en wensen om deze aanvraag te beantwoorden. Het bericht wordt verwerkt en opgeslagen via onze websitehost Netlify. Vermeld geen gevoelige gegevens.",
+      "Vul de aantallen hierboven correct in voordat u verstuurt.",
+      "Terug naar SlumbaZEN",
+      "Verder kijken"
+    ],
+    "photography": {
+      "short": "Sfeerbeeld",
+      "detail": "Illustratieve kamerinrichting, geen foto van deze precieze artikelcode. Vergelijk aan de hand van de opgegeven specificaties."
+    }
+  },
+  "productImageNotes": {
+    "FS-S35-ST370P-001": "Afbeelding ter illustratie bij artikel FS-S35-ST370P-001. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-S35-ST370S-002": "Afbeelding ter illustratie bij artikel FS-S35-ST370S-002. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-S35-C260S-003": "Afbeelding ter illustratie bij artikel FS-S35-C260S-003. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-S35-C230P-004": "Afbeelding ter illustratie bij artikel FS-S35-C230P-004. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-S35-C260P-005": "Afbeelding ter illustratie bij artikel FS-S35-C260P-005. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-S35-C260S-006": "Afbeelding ter illustratie bij artikel FS-S35-C260S-006. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-S35-C310P-007": "Afbeelding ter illustratie bij artikel FS-S35-C310P-007. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-S35-C310S-008": "Afbeelding ter illustratie bij artikel FS-S35-C310S-008. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-S35-CVC50-195P-009": "Afbeelding ter illustratie bij artikel FS-S35-CVC50-195P-009. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-S35-CVC60-260S-010": "Afbeelding ter illustratie bij artikel FS-S35-CVC60-260S-010. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-Q50-ST370P-011": "Afbeelding ter illustratie bij artikel FS-Q50-ST370P-011. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-Q50-ST370S-012": "Afbeelding ter illustratie bij artikel FS-Q50-ST370S-012. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-Q50-C260S-013": "Afbeelding ter illustratie bij artikel FS-Q50-C260S-013. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-Q50-C230P-014": "Afbeelding ter illustratie bij artikel FS-Q50-C230P-014. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-Q50-C260P-015": "Afbeelding ter illustratie bij artikel FS-Q50-C260P-015. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-Q50-C260S-016": "Afbeelding ter illustratie bij artikel FS-Q50-C260S-016. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-Q50-C310P-017": "Afbeelding ter illustratie bij artikel FS-Q50-C310P-017. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-Q50-C310S-018": "Afbeelding ter illustratie bij artikel FS-Q50-C310S-018. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-Q50-CVC50-195P-019": "Afbeelding ter illustratie bij artikel FS-Q50-CVC50-195P-019. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-Q50-CVC60-260S-020": "Afbeelding ter illustratie bij artikel FS-Q50-CVC60-260S-020. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-K60-ST370P-021": "Afbeelding ter illustratie bij artikel FS-K60-ST370P-021. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-K60-ST370S-022": "Afbeelding ter illustratie bij artikel FS-K60-ST370S-022. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-K60-C260S-023": "Afbeelding ter illustratie bij artikel FS-K60-C260S-023. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-K60-C230P-024": "Afbeelding ter illustratie bij artikel FS-K60-C230P-024. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-K60-C260P-025": "Afbeelding ter illustratie bij artikel FS-K60-C260P-025. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-K60-C260S-026": "Afbeelding ter illustratie bij artikel FS-K60-C260S-026. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-K60-C310P-027": "Afbeelding ter illustratie bij artikel FS-K60-C310P-027. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-K60-C310S-028": "Afbeelding ter illustratie bij artikel FS-K60-C310S-028. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-K60-CVC50-195P-029": "Afbeelding ter illustratie bij artikel FS-K60-CVC50-195P-029. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FS-K60-CVC60-260S-030": "Afbeelding ter illustratie bij artikel FS-K60-CVC60-260S-030. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-S35-ST370P-031": "Afbeelding ter illustratie bij artikel FL-S35-ST370P-031. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-K60-CVC60-260S-090": "Afbeelding ter illustratie bij artikel DC-K60-CVC60-260S-090. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "PC-STD-ST370P-091": "Afbeelding ter illustratie bij artikel PC-STD-ST370P-091. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "PC-STD-ST370S-092": "Afbeelding ter illustratie bij artikel PC-STD-ST370S-092. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "PC-STD-C260S-093": "Afbeelding ter illustratie bij artikel PC-STD-C260S-093. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "PC-STD-C230P-094": "Afbeelding ter illustratie bij artikel PC-STD-C230P-094. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "PC-STD-C260P-095": "Afbeelding ter illustratie bij artikel PC-STD-C260P-095. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "PC-STD-C260S-096": "Afbeelding ter illustratie bij artikel PC-STD-C260S-096. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "PC-STD-C310P-097": "Afbeelding ter illustratie bij artikel PC-STD-C310P-097. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "PC-STD-C310S-098": "Afbeelding ter illustratie bij artikel PC-STD-C310S-098. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "PC-STD-CVC50-195P-099": "Afbeelding ter illustratie bij artikel PC-STD-CVC50-195P-099. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "PC-STD-CVC60-260S-100": "Afbeelding ter illustratie bij artikel PC-STD-CVC60-260S-100. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-S35-ST370S-101": "Afbeelding ter illustratie bij artikel FL-S35-ST370S-101. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-S35-C260S-102": "Afbeelding ter illustratie bij artikel FL-S35-C260S-102. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-S35-C230P-103": "Afbeelding ter illustratie bij artikel FL-S35-C230P-103. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-S35-C260P-104": "Afbeelding ter illustratie bij artikel FL-S35-C260P-104. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-S35-C260S-105": "Afbeelding ter illustratie bij artikel FL-S35-C260S-105. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-S35-C310P-106": "Afbeelding ter illustratie bij artikel FL-S35-C310P-106. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-S35-C310S-107": "Afbeelding ter illustratie bij artikel FL-S35-C310S-107. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-S35-CVC50P-108": "Afbeelding ter illustratie bij artikel FL-S35-CVC50P-108. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-S35-CVC60S-109": "Afbeelding ter illustratie bij artikel FL-S35-CVC60S-109. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-Q50-ST370P-110": "Afbeelding ter illustratie bij artikel FL-Q50-ST370P-110. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-Q50-ST370S-111": "Afbeelding ter illustratie bij artikel FL-Q50-ST370S-111. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-Q50-C260S-112": "Afbeelding ter illustratie bij artikel FL-Q50-C260S-112. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-Q50-C230P-113": "Afbeelding ter illustratie bij artikel FL-Q50-C230P-113. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-Q50-C260P-114": "Afbeelding ter illustratie bij artikel FL-Q50-C260P-114. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-Q50-C260S-115": "Afbeelding ter illustratie bij artikel FL-Q50-C260S-115. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-Q50-C310P-116": "Afbeelding ter illustratie bij artikel FL-Q50-C310P-116. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-Q50-C310S-117": "Afbeelding ter illustratie bij artikel FL-Q50-C310S-117. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-Q50-CVC50P-118": "Afbeelding ter illustratie bij artikel FL-Q50-CVC50P-118. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-Q50-CVC60S-119": "Afbeelding ter illustratie bij artikel FL-Q50-CVC60S-119. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-K60-ST370P-120": "Afbeelding ter illustratie bij artikel FL-K60-ST370P-120. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-K60-ST370S-121": "Afbeelding ter illustratie bij artikel FL-K60-ST370S-121. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-K60-C260S-122": "Afbeelding ter illustratie bij artikel FL-K60-C260S-122. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-K60-C230P-123": "Afbeelding ter illustratie bij artikel FL-K60-C230P-123. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-K60-C260P-124": "Afbeelding ter illustratie bij artikel FL-K60-C260P-124. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-K60-C260S-125": "Afbeelding ter illustratie bij artikel FL-K60-C260S-125. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-K60-C310P-126": "Afbeelding ter illustratie bij artikel FL-K60-C310P-126. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-K60-C310S-127": "Afbeelding ter illustratie bij artikel FL-K60-C310S-127. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-K60-CVC50P-128": "Afbeelding ter illustratie bij artikel FL-K60-CVC50P-128. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "FL-K60-CVC60S-129": "Afbeelding ter illustratie bij artikel FL-K60-CVC60S-129. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-S35-ST370P-130": "Afbeelding ter illustratie bij artikel DC-S35-ST370P-130. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-S35-ST370S-131": "Afbeelding ter illustratie bij artikel DC-S35-ST370S-131. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-S35-C260S-132": "Afbeelding ter illustratie bij artikel DC-S35-C260S-132. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-S35-C230P-133": "Afbeelding ter illustratie bij artikel DC-S35-C230P-133. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-S35-C260P-134": "Afbeelding ter illustratie bij artikel DC-S35-C260P-134. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-S35-C260S-135": "Afbeelding ter illustratie bij artikel DC-S35-C260S-135. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-S35-C310P-136": "Afbeelding ter illustratie bij artikel DC-S35-C310P-136. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-S35-C310S-137": "Afbeelding ter illustratie bij artikel DC-S35-C310S-137. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-S35-CVC50P-138": "Afbeelding ter illustratie bij artikel DC-S35-CVC50P-138. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-S35-CVC60S-139": "Afbeelding ter illustratie bij artikel DC-S35-CVC60S-139. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-Q50-ST370P-140": "Afbeelding ter illustratie bij artikel DC-Q50-ST370P-140. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-Q50-ST370S-141": "Afbeelding ter illustratie bij artikel DC-Q50-ST370S-141. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-Q50-C260S-142": "Afbeelding ter illustratie bij artikel DC-Q50-C260S-142. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-Q50-C230P-143": "Afbeelding ter illustratie bij artikel DC-Q50-C230P-143. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-Q50-C260P-144": "Afbeelding ter illustratie bij artikel DC-Q50-C260P-144. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-Q50-C260S-145": "Afbeelding ter illustratie bij artikel DC-Q50-C260S-145. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-Q50-C310P-146": "Afbeelding ter illustratie bij artikel DC-Q50-C310P-146. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-Q50-C310S-147": "Afbeelding ter illustratie bij artikel DC-Q50-C310S-147. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-Q50-CVC50P-148": "Afbeelding ter illustratie bij artikel DC-Q50-CVC50P-148. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-Q50-CVC60S-149": "Afbeelding ter illustratie bij artikel DC-Q50-CVC60S-149. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-K60-ST370P-150": "Afbeelding ter illustratie bij artikel DC-K60-ST370P-150. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-K60-ST370S-151": "Afbeelding ter illustratie bij artikel DC-K60-ST370S-151. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-K60-C260S-152": "Afbeelding ter illustratie bij artikel DC-K60-C260S-152. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-K60-C230P-153": "Afbeelding ter illustratie bij artikel DC-K60-C230P-153. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-K60-C260P-154": "Afbeelding ter illustratie bij artikel DC-K60-C260P-154. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-K60-C260S-155": "Afbeelding ter illustratie bij artikel DC-K60-C260S-155. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-K60-C310P-156": "Afbeelding ter illustratie bij artikel DC-K60-C310P-156. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-K60-C310S-157": "Afbeelding ter illustratie bij artikel DC-K60-C310S-157. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "DC-K60-CVC50P-158": "Afbeelding ter illustratie bij artikel DC-K60-CVC50P-158. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "TWL-STD-12LBS-WHT-01": "Afbeelding ter illustratie bij artikel TWL-STD-12LBS-WHT-01. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "TWL-MED-14LBS-WHT-02": "Afbeelding ter illustratie bij artikel TWL-MED-14LBS-WHT-02. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "TWL-LRG-16LBS-WHT-03": "Afbeelding ter illustratie bij artikel TWL-LRG-16LBS-WHT-03. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "TWL-LUX-18LBS-WHT-04": "Afbeelding ter illustratie bij artikel TWL-LUX-18LBS-WHT-04. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "BC-C100-406S-01": "Afbeelding ter illustratie bij artikel BC-C100-406S-01. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
+    "BC-CAD-500S-02": "Afbeelding ter illustratie bij artikel BC-CAD-500S-02. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte."
+  },
+  "paginationCopy": {
+    "page": "Pagina",
+    "label": "Pagina {page}"
+  },
+  "referenceSources": {
+    "title": "Bronnen en meer informatie",
+    "note": "Algemene informatie over vezels en testmethoden. Controleer de samenstelling en eventuele certificering van het artikel in de leveranciersdocumentatie."
+  }
+}

@@ -1,3 +1,4 @@
+import {localeDictionary} from '../localeResources';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation, Trans } from 'react-i18next';
@@ -8,8 +9,8 @@ const Footer: React.FC = () => {
   const langPrefix = `/${i18n.language}`;
 
   const phone = '+66 81 851 9922';
-  const locale = i18n.language.split('-')[0];
-  const loc = ({th:['จุดติดต่อในกรุงเทพฯ · อาคารจิวเวลรี่เทรดเซ็นเตอร์','เปิดใน Google Maps','ติดต่อทาง WhatsApp'],en:['Bangkok contact point · Jewelry Trade Center','Open in Google Maps','Contact on WhatsApp'],zh:['曼谷联系点 · 珠宝贸易中心','在 Google 地图中打开','通过 WhatsApp 联系'],ar:['نقطة الاتصال في بانكوك · مركز تجارة المجوهرات','افتح في خرائط Google','تواصل عبر واتساب'],hi:['बैंकॉक संपर्क केंद्र · ज्वेलरी ट्रेड सेंटर','Google Maps में खोलें','WhatsApp पर संपर्क करें']} as Record<string,[string,string,string]>)[locale] ?? ['Bangkok contact point · Jewelry Trade Center','Open in Google Maps','Contact on WhatsApp'];
+  const locale = i18n.language.toLowerCase();
+  const loc = localeDictionary(locale)._site?.ui?.footer||({lo:['ຈຸດຕິດຕໍ່ບາງກອກ · Jewelry Trade Center','ເປີດໃນ Google Maps','ຕິດຕໍ່ຜ່ານ WhatsApp'],vi:['Điểm liên hệ Bangkok · Jewelry Trade Center','Mở trên Google Maps','Liên hệ qua WhatsApp'],nl:['Contactpunt Bangkok · Jewelry Trade Center','Openen in Google Maps','Contact via WhatsApp'],fr:['Point de contact à Bangkok · Jewelry Trade Center','Ouvrir dans Google Maps','Contacter sur WhatsApp'],th:['จุดติดต่อในกรุงเทพฯ · อาคารจิวเวลรี่เทรดเซ็นเตอร์','เปิดใน Google Maps','ติดต่อทาง WhatsApp'],en:['Bangkok contact point · Jewelry Trade Center','Open in Google Maps','Contact on WhatsApp'],zh:['曼谷联系点 · 珠宝贸易中心','在 Google 地图中打开','通过 WhatsApp 联系'],ar:['نقطة الاتصال في بانكوك · مركز تجارة المجوهرات','افتح في خرائط Google','تواصل عبر واتساب'],hi:['बैंकॉक संपर्क केंद्र · ज्वेलरी ट्रेड सेंटर','Google Maps में खोलें','WhatsApp पर संपर्क करें']} as Record<string,[string,string,string]>)[locale] || ['Bangkok contact point · Jewelry Trade Center','Open in Google Maps','Contact on WhatsApp'];
   const phoneHref = 'tel:+66818519922';
 
   return (
@@ -37,7 +38,7 @@ const Footer: React.FC = () => {
 
           {/* Column 2: Explore */}
           <div className="md:col-span-1 lg:col-span-3 text-center lg:text-start">
-            <h4 className="text-base font-semibold text-brand-primary uppercase tracking-wider mb-5">{t('footer.exploreTitle', {defaultValue: "Explore"})}</h4>
+            <h2 className="text-base font-semibold text-brand-primary uppercase tracking-wider mb-5">{t('footer.exploreTitle', {defaultValue: "Explore"})}</h2>
             <ul className="space-y-3">
               <li><Link to={`${langPrefix}/collections`} className="text-sm text-neutral-700 hover:text-brand-primary transition-colors">{t('footer.sitemapLinks.collections')}</Link></li>
               <li><Link to={`${langPrefix}/gallery`} className="text-sm text-neutral-700 hover:text-brand-primary transition-colors">{t('footer.sitemapLinks.gallery')}</Link></li>
@@ -48,7 +49,7 @@ const Footer: React.FC = () => {
           
           {/* Column 3: Contact Us */}
           <div className="md:col-span-1 lg:col-span-4 text-center lg:text-start">
-            <h4 className="text-base font-semibold text-brand-primary uppercase tracking-wider mb-5">{t('footer.contactUs')}</h4>
+            <h2 className="text-base font-semibold text-brand-primary uppercase tracking-wider mb-5">{t('footer.contactUs')}</h2>
             <ul className="space-y-4">
               <li className="flex items-center justify-center lg:justify-start">
                 <a href={phoneHref} className="text-sm text-neutral-700 hover:text-brand-primary transition-colors" style={{display:'inline-flex',alignItems:'center',gap:12,minHeight:44}}>

@@ -1,3 +1,4 @@
+import {cataloguePagePaths} from '../cataloguePages';
 import {loadRoute} from '../routeResources';
 import {fontStylesheet} from '../fonts';
 import {languageTag,preferredLanguage} from '../localization';
@@ -10,7 +11,7 @@ await Promise.all(languages.map(loadLocale));
 await Promise.all([...paths, 'product/' + products[0].id.toLowerCase()].map(loadRoute));
 const keys=Object.keys(copy.en).sort();for(const lang of languages){assert.deepEqual(Object.keys(copy[lang]).sort(),keys,lang+' translation keys');for(const key of keys){assert.notEqual(copy[lang][key],undefined);if(Array.isArray(copy.en[key]))assert.equal(copy[lang][key].length,copy.en[key].length,lang+key)}}
 assert.equal(new Set(products.map(p=>p.id)).size,products.length);
-let count=0;for(const lang of languages)for(const route of [...paths,...articleSlugs.map(s=>'blog/'+s),...products.map(p=>'product/'+p.id.toLowerCase())]){const url='/'+lang+(route?'/'+route:'');const html=fs.readFileSync('dist'+url+'/index.html','utf8');assert.match(html,/<h1\b/);assert.match(html,new RegExp(`<html lang="${languageTag(lang)}"`));assert(!html.includes('cimode'));assert(!html.includes('threads per 10 cm'));assert(!html.includes('Article Coming Soon'));assert(!html.includes('line.me/R/msg'));const schemas=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)];for(const [,data]of schemas){const d=JSON.parse(data);for(const node of d['@graph']||[d]){assert(!node.offers);assert(!node.aggregateRating)}}for(const [,src]of html.matchAll(/<img[^>]*src="([^"]+)"/g)){assert(src.startsWith('/assets/'),src);assert(fs.existsSync('dist'+src),src)}count++;}
+let count=0;for(const lang of languages)for(const route of [...paths,...cataloguePagePaths,...articleSlugs.map(s=>'blog/'+s),...products.map(p=>'product/'+p.id.toLowerCase())]){const url='/'+lang+(route?'/'+route:'');const html=fs.readFileSync('dist'+url+'/index.html','utf8');assert.match(html,/<h1\b/);assert.match(html,new RegExp(`<html lang="${languageTag(lang)}"`));assert(!html.includes('cimode'));assert(!html.includes('threads per 10 cm'));assert(!html.includes('Article Coming Soon'));assert(!html.includes('line.me/R/msg'));const schemas=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)];for(const [,data]of schemas){const d=JSON.parse(data);for(const node of d['@graph']||[d]){assert(!node.offers);assert(!node.aggregateRating)}}for(const [,src]of html.matchAll(/<img[^>]*src="([^"]+)"/g)){assert(src.startsWith('/assets/'),src);assert(fs.existsSync('dist'+src),src)}count++;}
 const render=(url:string)=>renderToString(<MemoryRouter initialEntries={[url]}><SiteRoutes/></MemoryRouter>);
 const cotton=render('/en/gallery?fabric=Cotton');assert(cotton.includes('Cotton'));assert(!cotton.includes('Cotton 100%'));assert(!cotton.includes('class="sku" dir="ltr">FS-S35-ST'));
 const none=render('/en/gallery?color=red');assert(none.includes(copy.en.empty));assert(!none.includes('class="product-card"'));
@@ -21,7 +22,7 @@ assert(render('/en/product/unknown').includes('404'));
 console.log(JSON.stringify({localizedRoutes:count,products:products.length,languages:languages.length,translationFields:keys.length,staticImages:true,filterQueries:true,structuredData:true}));
 
 const metaByLang:Record<string,Set<string>>={};const recommendationsByLang:Record<string,Set<string>>={};for(const lang of languages){const set=new Set<string>();const recs=new Set<string>();metaByLang[lang]=set;recommendationsByLang[lang]=recs;for(const p of products){const html=fs.readFileSync('dist/'+lang+'/product/'+p.id.toLowerCase()+'/index.html','utf8');const meta=html.match(/<meta name="description" content="([^"]+)"/)![1];assert(!set.has(meta),lang+' duplicate product meta '+p.id);set.add(meta);const recommendation=productDescription(p,lang).selection;assert(!recs.has(recommendation),lang+' duplicate product recommendation '+p.id);recs.add(recommendation);assert(html.includes('product-recommendation'));assert(html.includes('product-specifications'));assert(html.includes('product-questions'));assert(html.includes(p.id));assert(!html.includes('AI-generated styling illustration'));assert(!html.includes('threads per 10cm'));}assert.equal(recs.size,products.length,lang+' recommendation coverage');for(const route of ['towels','hotels']){const html=fs.readFileSync('dist/'+lang+'/'+route+'/index.html','utf8');assert(html.includes('original-gallery'));if(route==='towels'){assert(html.includes('first-wash'));assert(html.includes('towel-care'));assert(html.includes('27'));assert(html.includes('54'));}else assert(html.includes('expert-hotel-advice'));}}
-console.log(JSON.stringify({uniqueLocalizedProductMeta:products.length*languages.length,restoredTowelsAndHotelsInFiveLanguages:true}));
+console.log(JSON.stringify({uniqueLocalizedProductMeta:products.length*languages.length,restoredTowelsAndHotelsInAllLanguages:true}));
 
 const activeSections=['seo','selectionGuide','homePage','collectionsPage','whiteSheetsPage','premiumColorsPage','beddingSetsPage','materialsPage','whatIsTencelPage','sizesPage','deliveryWarrantyPage','hotelsPage','towelsPage','nav','footer','contactPage'];
 const flatten=(x:any,p=''):Record<string,any>=>x&&typeof x==='object'&&!Array.isArray(x)?Object.fromEntries(Object.entries(x).flatMap(([k,v])=>Object.entries(flatten(v,p?p+'.'+k:k)))):{[p]:x};
@@ -33,8 +34,10 @@ for(const lang of languages){const dims=catalogueSizeDimensions(lang);assert.equ
 
 // Crawlable links, metadata parity and explicit transfer-size budgets.
 let linkCount=0;
+const sitemapDocument=fs.readFileSync('dist/sitemap.xml','utf8');
+const sitemapAlternates=new Set([...sitemapDocument.matchAll(/<xhtml:link rel="alternate" hreflang="([^"]+)" href="([^"]+)"\/>/g)].map(match=>match[1]+'\0'+match[2]));
 const esc=(s:string)=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
-for(const lang of languages)for(const route of [...paths,...articleSlugs.map(s=>'blog/'+s),...products.map(p=>'product/'+p.id.toLowerCase())]){
+for(const lang of languages)for(const route of [...paths,...cataloguePagePaths,...articleSlugs.map(s=>'blog/'+s),...products.map(p=>'product/'+p.id.toLowerCase())]){
  const file='dist/'+lang+'/'+(route?route+'/':'')+'index.html';const html=fs.readFileSync(file,'utf8');const seo=pageSEO(route,lang);
  assert(html.includes('<meta name="description" content="'+esc(seo.description)+'">'),file+' metadata: '+seo.description);
  assert(html.includes('<link rel="canonical" href="'+seo.canonical+'">'));
@@ -43,8 +46,8 @@ for(const lang of languages)for(const route of [...paths,...articleSlugs.map(s=>
  assert(html.includes('<meta property="og:title" content="'+esc(seo.title)+'">'));
  assert(html.includes('<meta name="twitter:title" content="'+esc(seo.title)+'">'));
  assert(fs.existsSync('dist'+new URL(seo.image).pathname),file+' missing social image');
- assert.equal(seo.alternates.length,6);
- for(const alt of seo.alternates){assert(html.includes('<link rel="alternate" hreflang="'+alt.lang+'" href="'+alt.url+'">'));assert(fs.readFileSync('dist/sitemap.xml','utf8').includes('<xhtml:link rel="alternate" hreflang="'+alt.lang+'" href="'+alt.url+'"/>'));}
+ assert.equal(seo.alternates.length,languages.length+1);
+ for(const alt of seo.alternates){assert(html.includes('<link rel="alternate" hreflang="'+alt.lang+'" href="'+alt.url+'">'));assert(sitemapAlternates.has(alt.lang+'\0'+alt.url));}
  assert(html.includes('data-prerendered="true"'));
  for(const [,href]of html.matchAll(/<a\b[^>]*href="([^"]+)"/g)){
   if(!href.startsWith('/')||href.startsWith('//'))continue;const u=new URL(href.replace(/&amp;/g,'&'),'https://www.slumbazen.com');if(u.pathname==='/')continue;
@@ -52,7 +55,8 @@ for(const lang of languages)for(const route of [...paths,...articleSlugs.map(s=>
  }
 }
 const entryHtml=fs.readFileSync('dist/en/collections/index.html','utf8');const entry=entryHtml.match(/src="\/assets\/(index-[^"]+\.js)"/)?.[1];const css=entryHtml.match(/href="\/assets\/(index-[^"]+\.css)"/)?.[1];assert(entry&&css,'Built HTML must reference its current bundles');const jsGzip=gzipSync(fs.readFileSync('dist/assets/'+entry)).length;const cssGzip=gzipSync(fs.readFileSync('dist/assets/'+css)).length;
-assert(jsGzip<120000,'Main JavaScript gzip budget');assert(cssGzip<16000,'CSS gzip budget');
+assert(jsGzip<120000,'Main JavaScript gzip budget');// Unicode-ranged Sarabun faces cover all 16 locale versions.
+assert(cssGzip<16500,'CSS gzip budget (16 locales with ranged fonts)');
 for(const name of ['quiet-bedroom','selection-details']){assert(fs.statSync('dist/assets/editorial/'+name+'.webp').size<120000);assert(fs.statSync('dist/assets/editorial/'+name+'-640.webp').size<40000)}
 const form=fs.readFileSync('dist/__forms.html','utf8');for(const field of ['form-name','name','email','message','language','bot-field'])assert(form.includes('name="'+field+'"'));assert(form.includes('data-netlify="true"'));
 console.log(JSON.stringify({internalLinks:linkCount,brokenLinks:0,metadataParity:true,mainJsGzip:jsGzip,cssGzip,formDefinition:true}));
@@ -97,7 +101,7 @@ function productSchemaSize(p:typeof products[number],lang:string){
  const graph=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)![1]);
  return graph['@graph'].find((node:any)=>node['@type']==='Product').size;
 }
-console.log(JSON.stringify({reviewedSkus:products.length,sharedSpecificationLocales:products.length*languages.length,pillowThirdDimensionPreserved:true,unknownSalesUnitsExplicit:true,sourcePricesPreserved:true}));
+console.log(JSON.stringify({reviewedSkus:products.length,sharedSpecificationLocales:products.length*languages.length,pillowThirdDimensionPreserved:true,unknownSalesUnitsExplicit:true,cataloguePricesConsistent:true}));
 
 // Search terms can span attributes and remain meaningful after changing language.
 const multiTermSearch=render('/en/gallery?q=white%20towel');
@@ -110,15 +114,15 @@ assert(render('/ar/gallery?q=white%20towel').includes('TWL-STD-12LBS-WHT-01'));
 console.log(JSON.stringify({multiTermSearchAcrossAttributes:true,searchRetainedAcrossLanguages:true}));
 
 for(const lang of languages){assert.equal(preferredLanguage('/'+lang+'/contact/','en',['ar']),lang);assert.equal(preferredLanguage('/',lang,['en-US']),lang);}
-assert.equal(preferredLanguage('/',null,['fr-FR','zh-Hans-CN']),'zh');
+assert.equal(preferredLanguage('/',null,['fr-FR','zh-Hans-CN']),'fr');
 assert.equal(preferredLanguage('/','invalid',['ar-SA']),'ar');
-assert.equal(preferredLanguage('/',null,['fr-FR']),'th');
+assert.equal(preferredLanguage('/',null,['fr-FR']),'fr');
 assert.equal(preferredLanguage('/en/hotels/',null,['th-TH']),'en');
 assert.deepEqual(pageSEO('unknown','th').alternates,[]);
 assert(fs.readFileSync('dist/404.html','utf8').includes('content="noindex, follow"'));
 assert(fs.readFileSync('dist/index.html','utf8').includes('aria-label="Choose language"'));
 for(const lang of languages)for(const slug of articleSlugs){const seo=pageSEO('blog/'+slug,lang);assert.equal(seo.headings.length,3);assert(seo.headings.every((v:string)=>v.length>3));}
-console.log(JSON.stringify({stage5:{metadataRoutes:count,reciprocalAlternates:6,articleHeadings:45,languagePriority:true,socialImagesExist:true}}));
+console.log(JSON.stringify({stage5:{metadataRoutes:count,reciprocalAlternates:languages.length+1,articleHeadings:languages.length*9,languagePriority:true,socialImagesExist:true}}));
 
 // Route splitting must retain real HTML, localized fonts and retry-safe module caches.
 for(const lang of languages)for(const route of paths){const html=fs.readFileSync('dist/'+lang+'/'+(route?route+'/':'')+'index.html','utf8');assert.equal(html.includes('id="locale-font"'), Boolean(fontStylesheet(lang)));if(fontStylesheet(lang))assert(html.includes(esc(fontStylesheet(lang))));assert(!html.includes('family=Sarabun:wght@400;500;600;700&amp;family='));}
@@ -131,4 +135,22 @@ const secretPattern=/(?:AKIA[0-9A-Z]{16}|sk-(?:proj-)?[a-zA-Z0-9_-]{30,}|-----BE
 for(const file of allFiles.filter(file=>/\.(?:html|js|css|json|txt)$/.test(file)))assert(!secretPattern.test(fs.readFileSync(file,'utf8')),'Possible secret in '+file);
 const config=fs.readFileSync('netlify.toml','utf8');assert(config.includes('max-age=31536000, immutable'));assert(!/for = "\/assets\/\*"/.test(config),'Stable image URLs must not be cached immutably');
 assert(render('/en/constructor/').includes('404'));assert(render('/en/__proto__/').includes('404'));
-console.log(JSON.stringify({stage6:{mainJsBudget:120000,fontsByLanguage:true,routeHTMLPreserved:620,originalLogoPreserved:true,productionSourceMaps:0,credentialPatternMatches:0,stableImageCacheSafe:true}}));
+console.log(JSON.stringify({stage6:{mainJsBudget:120000,fontsByLanguage:true,routeHTMLPreserved:count,originalLogoPreserved:true,productionSourceMaps:0,credentialPatternMatches:0,stableImageCacheSafe:true}}));
+
+// Expanded language/script, imagery and supported-locale regression checks.
+assert.equal(preferredLanguage('/zh-hant/contact/','zh',['en']),'zh-hant');
+assert.equal(preferredLanguage('/',null,['zh-HK']),'zh-hant');
+assert.equal(preferredLanguage('/',null,['zh-TW']),'zh-hant');
+assert.equal(preferredLanguage('/',null,['ja-JP']),'ja');
+assert(render('/invalid/').includes('404'));
+for(const lang of languages){
+ const home=pageSEO('',lang);const graph=home.graph['@graph'];assert.equal(graph.filter((node:any)=>node['@type']==='ImageObject').length,4);assert(!graph.some((node:any)=>node['@type']==='BreadcrumbList'));
+ const html=fs.readFileSync('dist/'+lang+'/index.html','utf8');assert.equal((html.match(/class="why-us-image"/g)||[]).length,4);
+ for(const node of graph.filter((node:any)=>node['@type']==='ImageObject')){assert(node.name&&node.description&&node.caption);assert.equal(node.width*3,node.height*5);}
+ for(const language of languages)assert(html.includes('href="/'+language+'/"'),'Crawlable language link '+language);
+}
+for(const route of paths.filter(Boolean))for(const lang of languages){const breadcrumbs=pageSEO(route,lang).graph['@graph'].filter((node:any)=>node['@type']==='BreadcrumbList');assert(breadcrumbs.every((node:any)=>node.itemListElement.length>=2));}
+const priceRows=fs.readFileSync('docs/catalogue-price-update-2026-12-01.csv','utf8').trim().split(/\r?\n/).slice(1).map(line=>line.split(','));assert.equal(priceRows.length,106);for(const [sku,before,after] of priceRows){const product=products.find(p=>p.id===sku)!;assert(product);assert.equal(Math.round(Number(before)*185),Math.round(Number(after)*100));assert.equal(product.price,Number(after));}
+console.log(JSON.stringify({sixteenLocales:true,scriptPreference:true,localizedHomepageImages:64,priceRevisions:106,crawlableLanguageLinks:true,homepageBreadcrumbsOmitted:true}));
+
+assert.equal(fs.readFileSync('dist/googleaa0c747b7e073694.html','utf8').trim(),'google-site-verification: googleaa0c747b7e073694.html');

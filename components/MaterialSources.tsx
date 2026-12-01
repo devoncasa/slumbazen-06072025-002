@@ -1,0 +1,4 @@
+import React from 'react';
+import {useTranslation} from 'react-i18next';
+import {Link} from 'react-router-dom';
+export default function MaterialSources({counting=false}:{counting?:boolean}){const {t,i18n}=useTranslation();return <aside className="material-sources mt-6 p-5 rounded-xl bg-white/80 text-neutral-800"><h3 className="text-lg font-semibold">{t('referenceSources.title')}</h3><p className="mt-2">{t('referenceSources.note')}</p><ul className="mt-3 space-y-2">{counting?<><li><a href="https://store.astm.org/d3775-17r23.html" rel="noreferrer" target="_blank">ASTM D3775</a></li><li><Link to={`/${i18n.language}/blog/cotton-fabrics/`}>{t('seo.cottonFabrics.title')}</Link></li></>:<><li><a href="https://www.tencel.com/fibers" rel="noreferrer" target="_blank">TENCEL™ · Lenzing</a></li><li><a href="https://www.lenzing.com/products/textile-fibers/tenceltm-lyocell/" rel="noreferrer" target="_blank">TENCEL™ Lyocell · Lenzing</a></li></>}</ul></aside>}

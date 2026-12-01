@@ -1,6 +1,6 @@
 import {photographyCopy} from './productPhotography';
 import React,{createContext,useContext,useEffect,useRef,useState} from 'react';
-import {Link,useSearchParams} from 'react-router-dom';
+import {Link,useSearchParams,useLocation} from 'react-router-dom';
 import {products} from './products';
 import type {Product} from './data/galleryData';
 import {copy} from './content';
@@ -9,7 +9,8 @@ import {shoppingCopy} from './shoppingCopy';
 
 const Selection=createContext<{ids:string[],toggle:(id:string)=>void,clear:()=>void}>({ids:[],toggle:()=>{},clear:()=>{}});
 export function SelectionProvider({children}:{children:React.ReactNode}){
- const [ids,setIds]=useState<string[]>([]);
+ const [ids,setIds]=useState<string[]>([]);const location=useLocation();
+ useEffect(()=>{const announce=()=>window.dispatchEvent(new window.CustomEvent('slumbazen:selection-context',{detail:{pathname:location.pathname,ids}}));announce();window.addEventListener('slumbazen:context-request',announce);return()=>window.removeEventListener('slumbazen:context-request',announce)},[ids,location.pathname]);
  useEffect(()=>{try{const v=JSON.parse(sessionStorage.getItem('slumbazen-compare')||'[]');if(Array.isArray(v))setIds([...new Set(v.filter(id=>products.some(p=>p.id===id)))].slice(0,3) as string[])}catch{}},[]);
  function update(fn:(prev:string[])=>string[]){setIds(prev=>{const next=fn(prev);try{sessionStorage.setItem('slumbazen-compare',JSON.stringify(next))}catch{}return next})}
  return <Selection.Provider value={{ids,toggle:id=>update(prev=>prev.includes(id)?prev.filter(x=>x!==id):prev.length<3?[...prev,id]:prev),clear:()=>update(()=>[])}}>{children}</Selection.Provider>;
@@ -23,7 +24,7 @@ export function ComparisonDock({lang}:{lang:string}){
  const rows:[string,(p:Product)=>string][]=productSpecificationRows(products[0],lang).map(([label],index)=>[
   label,p=>productSpecificationRows(p,lang)[index][1]
  ]);
- return <>{items.length>0&&<div className="comparison-dock" role="region" aria-label={w.compareTitle}><span>{w.selected} <strong>{items.length}/3</strong></span><button ref={trigger} onClick={()=>setOpen(true)} aria-haspopup="dialog">{w.compare}</button><button className="secondary" onClick={clear}>{w.clear}</button><span className="dock-note">{w.sessionNote}</span></div>}<dialog className="comparison-dialog" ref={dialog} aria-labelledby="comparison-title" onCancel={close} onClose={close}><div className="comparison-heading"><h2 id="comparison-title">{w.compareTitle}</h2><button className="secondary" onClick={close}>{w.close} ×</button></div><p>{w.compareIntro}</p>{items.length>1&&<p className="comparison-scroll-hint small">{w.comparisonScroll}</p>}<div className="comparison-scroll" role="region" tabIndex={0} aria-label={w.compareTitle}><table data-items={items.length} style={{'--comparison-count':items.length} as React.CSSProperties}><thead><tr><th scope="col">{w.confirmed}</th>{items.map(p=><th scope="col" key={p.id}><Link to={`/${lang}/product/${p.id.toLowerCase()}/`} onClick={close}>{p.productType[lang as 'en']}<small dir="ltr">{p.id}</small></Link><button className="secondary" onClick={()=>toggle(p.id)} aria-label={`${w.remove} ${p.id}`}>{w.remove}</button></th>)}</tr></thead><tbody>{rows.map(([label,value])=><tr key={label}><th scope="row">{label}</th>{items.map(p=><td key={p.id}>{value(p)}</td>)}</tr>)}</tbody></table></div><p className="small">{w.matchNote}</p><Link className="button" onClick={close} to={`/${lang}/hotels/?items=${encodeURIComponent(ids.join(','))}#enquiry`}>{w.quoteSelected}</Link><p className="small">{w.sessionNote}</p></dialog></>;
+ return <>{items.length>0&&<div className="comparison-dock" role="region" aria-label={w.compareTitle}><span>{w.selected} <strong>{items.length}/3</strong></span><button ref={trigger} onClick={()=>setOpen(true)} aria-haspopup="dialog">{w.compare}</button><button className="secondary" onClick={clear}>{w.clear}</button><span className="dock-note">{w.sessionNote}</span></div>}<dialog className="comparison-dialog" ref={dialog} aria-labelledby="comparison-title" onCancel={close} onClose={close}><div className="comparison-heading"><h2 id="comparison-title">{w.compareTitle}</h2><button className="secondary" onClick={close}>{w.close} ×</button></div><p>{w.compareIntro}</p><div className="comparison-scroll" role="region" tabIndex={0} aria-label={w.compareTitle}><table role="table" data-items={items.length} style={{'--comparison-count':items.length} as React.CSSProperties}><thead><tr><th scope="col">{w.confirmed}</th>{items.map(p=><th scope="col" key={p.id}><Link to={`/${lang}/product/${p.id.toLowerCase()}/`} onClick={close}>{p.productType[lang as 'en']}<small dir="ltr">{p.id}</small></Link><button className="secondary" onClick={()=>toggle(p.id)} aria-label={`${w.remove} ${p.id}`}>{w.remove}</button></th>)}</tr></thead><tbody>{rows.map(([label,value])=><tr key={label}><th scope="row">{label}</th>{items.map(p=><td key={p.id} data-product={p.id}>{value(p)}</td>)}</tr>)}</tbody></table></div><p className="small">{w.matchNote}</p><Link className="button" onClick={close} to={`/${lang}/hotels/?items=${encodeURIComponent(ids.join(','))}#enquiry`}>{w.quoteSelected}</Link><p className="small">{w.sessionNote}</p></dialog></>;
 }
 
 export type FitCriteria={width:string,depth:string,length?:string,fabric:string,pattern:string};

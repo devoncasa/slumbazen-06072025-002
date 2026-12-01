@@ -8,8 +8,8 @@ import InlineImage from '../components/InlineImage';
 const SizeTableStyled: React.FC<{ headerKeys: string[]; data: (string | React.ReactElement)[][]; captionKey?: string }> = ({ headerKeys, data, captionKey }) => {
   const { t } = useTranslation();
   return (
-    <div role="region" tabIndex={0} aria-label={t(captionKey || headerKeys[0])} className="data-table-shell overflow-x-auto shadow-2xl rounded-2xl border border-neutral-200/50">
-      <table className="content-table min-w-full bg-white/80 backdrop-blur-sm text-base text-start">
+    <div role="region" tabIndex={0} aria-label={t(captionKey || headerKeys[0])} className="data-table-shell shadow-2xl rounded-2xl border border-neutral-200/50">
+      <table role="table" className="content-table min-w-full bg-white/80 backdrop-blur-sm text-base text-start">
         {captionKey && <caption className="p-5 text-xl font-semibold text-start text-neutral-900 bg-brand-light/90 rounded-t-2xl">{t(captionKey)}</caption>}
         <thead className="bg-brand-secondary/70 text-brand-dark">
           <tr>
@@ -18,11 +18,11 @@ const SizeTableStyled: React.FC<{ headerKeys: string[]; data: (string | React.Re
             ))}
           </tr>
         </thead>
-        <tbody className="text-neutral-700">
+        <tbody role="rowgroup" className="text-neutral-700">
           {data.map((row, rowIndex) => (
-            <tr key={rowIndex} className={`${rowIndex === 0 ? '' : 'border-t'} border-neutral-200 hover:bg-brand-light/70 transition-colors duration-200`}>
+            <tr role="row" key={rowIndex} className={`${rowIndex === 0 ? '' : 'border-t'} border-neutral-200 hover:bg-brand-light/70 transition-colors duration-200`}>
               {row.map((cell, cellIndex) => (
-                <td key={cellIndex} className="py-5 px-6">
+                <td role="cell" key={cellIndex} data-label={t(headerKeys[cellIndex])} className="py-5 px-6">
                   {typeof cell === 'string' && (cell.startsWith('sizesPage.') || cell.startsWith('commonContent.')) ? t(cell) : cell}
                 </td>
               ))}

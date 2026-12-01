@@ -1762,5 +1762,53 @@
   "/assets/logo.webp": [
     200,
     199
+  ],
+  "/assets/editorial/cotton-hotel-room-640.webp": [
+    640,
+    384
+  ],
+  "/assets/editorial/cotton-hotel-room-1000.webp": [
+    1000,
+    600
+  ],
+  "/assets/editorial/cotton-hotel-room.webp": [
+    1600,
+    960
+  ],
+  "/assets/editorial/lyocell-hotel-room-640.webp": [
+    640,
+    384
+  ],
+  "/assets/editorial/lyocell-hotel-room-1000.webp": [
+    1000,
+    600
+  ],
+  "/assets/editorial/lyocell-hotel-room.webp": [
+    1600,
+    960
+  ],
+  "/assets/editorial/fabric-options-hotel-room-640.webp": [
+    640,
+    384
+  ],
+  "/assets/editorial/fabric-options-hotel-room-1000.webp": [
+    1000,
+    600
+  ],
+  "/assets/editorial/fabric-options-hotel-room.webp": [
+    1600,
+    960
+  ],
+  "/assets/editorial/linen-check-hotel-room-640.webp": [
+    640,
+    384
+  ],
+  "/assets/editorial/linen-check-hotel-room-1000.webp": [
+    1000,
+    600
+  ],
+  "/assets/editorial/linen-check-hotel-room.webp": [
+    1600,
+    960
   ]
 }

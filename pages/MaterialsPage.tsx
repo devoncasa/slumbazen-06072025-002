@@ -1,3 +1,4 @@
+import MaterialSources from '../components/MaterialSources';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -11,7 +12,7 @@ const MaterialDetailCard: React.FC<{ id: string; titleKey: string; children: Rea
   return (
     <div id={id} className={`bg-white/80 backdrop-blur-sm p-8 sm:p-12 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300 scroll-mt-28 ${className}`}>
         <div className={`text-start`}>
-          <h3 className="text-3xl sm:text-4xl font-bold text-brand-primary mb-6">{t(titleKey)}</h3>
+          <h2 id={id.replace(/-card$/,'')+'-heading'} className="text-3xl sm:text-4xl font-bold text-brand-primary mb-6">{t(titleKey)}</h2>
           <div className="space-y-4 text-neutral-700 text-base leading-relaxed prose max-w-none prose-a:text-brand-primary hover:prose-a:underline">
             {children}
           </div>
@@ -168,7 +169,7 @@ export default function MaterialsPage() {
                               <li>{t('materialsPage.cotton.advantage2')}</li>
                               <li>{t('materialsPage.cotton.advantage3')}</li>
                               <li>{t('materialsPage.cotton.advantage4')}</li>
-                            </ul>
+                            </ul><MaterialSources counting/>
                             <Button to={`${langPrefix}/gallery?fabric=cotton100`} variant="secondary" size="medium" className="mt-8">
                                 {t('materialsPage.cotton.cta')} <span className="inline-block rtl:rotate-180">&rarr;</span>
                             </Button>
@@ -191,7 +192,7 @@ export default function MaterialsPage() {
                               <li>{t('materialsPage.tencel.advantage2')}</li>
                               <li>{t('materialsPage.tencel.advantage3')}</li>
                               <li>{t('materialsPage.tencel.advantage4')}</li>
-                            </ul>
+                            </ul><MaterialSources/>
                             <Button to={`${langPrefix}/what-is-tencel`} variant="secondary" size="medium" className="mt-8">
                                 {t('materialsPage.tencel.cta')} <span className="inline-block rtl:rotate-180">&rarr;</span>
                             </Button>

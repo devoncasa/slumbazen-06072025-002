@@ -1,0 +1,1323 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "bedding": "Linge de lit et accessoires",
+    "towels": "Serviettes pour l’hôtellerie",
+    "learn": "Informations techniques",
+    "shopItems": {
+      "collections": "Toutes les collections",
+      "gallery": "Tous les produits",
+      "whiteSheets": "Draps blancs",
+      "premiumColors": "Coloris sur demande",
+      "beddingSets": "Composez votre parure de lit"
+    },
+    "learnItems": {
+      "materials": "Guide des matières",
+      "whatIsTencel": "Qu’est-ce que le TENCEL™ ?",
+      "sizes": "Guide des tailles",
+      "blog": "Conseils"
+    },
+    "hotelB2B": "Pour les hôtels et les professionnels",
+    "shippingWarranty": "Livraison et garantie",
+    "contact": "Nous contacter",
+    "openMenu": "Ouvrir le menu principal",
+    "closeMenu": "Fermer le menu",
+    "mainNavigation": "Navigation principale",
+    "mobileNavigation": "Menu",
+    "languageSwitcher": "Choisir la langue",
+    "blog": "Le carnet du linge",
+    "collections": "Collections",
+    "languageError": "La langue n’a pas pu se charger. Réessayez ou ouvrez le lien dans un nouvel onglet."
+  },
+  "footer": {
+    "companyName": "Slumba ZEN",
+    "companyNameRich": "Slumba ZEN",
+    "contactUs": "Nous contacter",
+    "allRightsReserved": "Tous droits réservés",
+    "sitemapLinks": {
+      "collections": "Collections",
+      "materials": "Matières",
+      "hotels": "Pour les hôtels et les professionnels",
+      "gallery": "Catalogue",
+      "delivery": "Livraison et garantie",
+      "contact": "Nous contacter"
+    },
+    "exploreTitle": "Découvrir",
+    "aboutUsSnippet": "Du linge pour des chambres reposantes et un accueil soigné. Parcourez le catalogue et demandez-nous les précisions qui comptent pour vous.",
+    "followOnFacebook": "Suivez-nous sur Facebook",
+    "followOnInstagram": "Suivez-nous sur Instagram",
+    "followOnTikTok": "Suivez-nous sur TikTok",
+    "followOnYouTube": "Suivez-nous sur YouTube",
+    "followOnTwitter": "Suivez-nous sur X",
+    "followOnLinkedIn": "Suivez-nous sur LinkedIn",
+    "followOnPinterest": "Suivez-nous sur Pinterest"
+  },
+  "galleryPage": {
+    "title": "Catalogue des produits",
+    "description": "Découvrez les textures, les coloris et les idées de mise en scène, puis comparez les dimensions et les caractéristiques des articles qui vous intéressent.",
+    "filterTitle": "Affinez votre sélection",
+    "filterProductType": "Type d’article",
+    "filterFabric": "Matière",
+    "filterSize": "Dimensions",
+    "filterTC": "Densité de fils",
+    "filterPrice": "Fourchette de prix (THB)",
+    "productTypes": {
+      "all": "Tous les types",
+      "fittedSheet": "Drap-housse",
+      "flatSheet": "Drap plat",
+      "duvetCover": "Housse de couette",
+      "pillowCase": "Taie d’oreiller",
+      "bolsterCase": "Taie de traversin",
+      "beddingSet": "Parure de lit",
+      "towel": "Serviette",
+      "title": "Type d’article"
+    },
+    "fabricTypes": {
+      "all": "Toutes les matières",
+      "softTex": "Soft-Tex",
+      "cotton100": "100 % coton",
+      "cottonAntiDust": "Coton",
+      "cvc50": "CVC 50/50",
+      "cvc60": "CVC 60/40",
+      "cottonTowel": "Serviette en coton",
+      "title": "Matière"
+    },
+    "sizes": {
+      "all": "Toutes les dimensions",
+      "s35_10": "3,5 ft (matelas de 10 pouces d’épaisseur)",
+      "q50_10": "5 ft (matelas de 10 pouces d’épaisseur)",
+      "k60_12": "6 ft (matelas de 12 pouces d’épaisseur)",
+      "flat_s35": "72 × 110 pouces (pour 3,5 ft)",
+      "flat_q50": "90 × 110 pouces (pour 5 ft)",
+      "flat_k60": "110 × 110 pouces (pour 6 ft)",
+      "duvet_s35": "70 × 90 pouces (pour 3,5 ft)",
+      "duvet_q50": "90 × 90 pouces (pour 5 ft)",
+      "duvet_k60": "100 × 90 pouces (pour 6 ft)",
+      "pillow_std": "Taie d’oreiller standard",
+      "bolster_14x44": "14 × 44 pouces",
+      "bolster_27x40": "27 × 40 pouces",
+      "towel_std": "27 × 54 pouces",
+      "towel_large": "30 × 60 pouces",
+      "title": "Dimensions"
+    },
+    "tcRanges": {
+      "all": "Toutes les densités",
+      "low": "400",
+      "medium": "500",
+      "high": "600+",
+      "title": "Densité de fils"
+    },
+    "resultsInfoPaginated": "{{count}} articles sur {{total}} (page {{currentPage}} sur {{totalPages}})",
+    "noResults": {
+      "title": "Aucun article correspondant",
+      "description": "Essayez de modifier vos filtres.",
+      "button": "Réinitialiser les filtres"
+    },
+    "noProductsFound": "Aucun produit trouvé",
+    "noProductsSuggestion": "Essayez d’autres critères de recherche.",
+    "clearFilters": "Effacer les filtres",
+    "prevPage": "Précédent",
+    "nextPage": "Suivant",
+    "paginationLabel": "Pagination des résultats",
+    "paginationNav": "Page {{currentPage}} sur {{totalPages}}",
+    "filtersTitle": "Filtres",
+    "resetFilters": "Réinitialiser les filtres",
+    "resultsFound": "{{count}} articles",
+    "priceRange": {
+      "title": "Prix"
+    }
+  },
+  "beddingSetCard": {
+    "specFabric": "Tissu",
+    "specTC": "Densité",
+    "specWeight": "Poids",
+    "specSize": "Dimensions",
+    "productType": "Type",
+    "specPattern": "Motif",
+    "contactToOrder": "Nous contacter pour commander",
+    "showMore": "En savoir plus",
+    "showLess": "Réduire"
+  },
+  "product": {
+    "tcUnitFormat": "{{count}} fils par pouce carré",
+    "weightUnitFormat": "{{count}} lb par douzaine",
+    "per_dozen": "douzaine"
+  },
+  "deliveryWarrantyPage": {
+    "mainTitle": "Livraison, garantie et retours",
+    "shippingPolicyTitle": "📦 Conditions de livraison",
+    "domesticShippingTitle": "🚚 Livraison en Thaïlande",
+    "domesticTimeTitle": "Délai de livraison",
+    "domesticTimeDesc": "Faites confirmer dans le devis le délai prévu pour les articles, les quantités et la destination concernés.",
+    "domesticServicesTitle": "Transport",
+    "domesticServicesDesc": "Avant de commander, faites confirmer le transporteur et le moyen de paiement accepté.",
+    "domesticFreeShippingTitle": "Livraison offerte",
+    "domesticFreeShippingDesc": "Demandez les frais de port et les éventuelles conditions de livraison offerte avant tout paiement.",
+    "domesticPackagingTitle": "Emballage",
+    "domesticPackagingDesc": "Faites confirmer un emballage adapté aux articles et à la destination. Les photos d’ambiance ne représentent pas l’emballage réel du magasin.",
+    "internationalShippingTitle": "✈️ Livraison internationale",
+    "internationalCountriesTitle": "Pays desservis",
+    "internationalCountriesDesc": "Indiquez le pays, la ville et le code postal pour vérifier les possibilités de livraison et les restrictions.",
+    "internationalCompaniesTitle": "Transporteurs",
+    "internationalCompaniesDesc": "Faites préciser dans le devis le transporteur, le suivi et la prise en charge des formalités à destination.",
+    "internationalCostTitle": "Frais de livraison",
+    "internationalCostDesc": "Avant de payer, demandez un total détaillant les articles, le transport, les taxes et les frais applicables.",
+    "internationalDocsTitle": "Documents d’expédition",
+    "internationalDocsDesc": "Précisez les documents nécessaires et les coordonnées de l’importateur pour vérifier les justificatifs disponibles.",
+    "warrantyPolicyTitle": "✅ Garantie et retours",
+    "returnExchangePolicyTitle": "Échanges et retours",
+    "returnPeriodTitle": "Délai pour demander un échange ou un retour",
+    "returnPeriodDesc": "Vérifiez le délai de signalement applicable dans le devis ou les conditions écrites.",
+    "returnConditionsTitle": "Conditions d’échange et de retour",
+    "returnCondition1": "Conservez une trace de l’état de l’article à la réception.",
+    "returnCondition2": "Demandez conseil avant de laver ou d’utiliser l’article pendant l’examen de votre demande.",
+    "returnCondition3": "Conservez l’emballage, les étiquettes et les informations de commande pour l’examen du dossier.",
+    "returnReasonTitle": "À noter",
+    "returnReasonDesc": "Signalez le problème avec la référence de commande et des photos afin de vérifier les conditions applicables.",
+    "returnProcessTitle": "Demander un échange ou un retour",
+    "returnProcessStep1": "Contactez notre équipe, décrivez le problème et joignez des photos nettes du produit.",
+    "returnProcessStep2": "Attendez l’examen du dossier et la réponse de notre équipe.",
+    "returnProcessStep3": "Faites confirmer par écrit la décision, la prise en charge du retour ainsi que le mode et le délai de remboursement.",
+    "careInstructionsTitle": "🧼 Conseils d’entretien",
+    "careWashTitle": "Lavage",
+    "careWashDesc": "Respectez le programme et la température indiqués sur l’étiquette d’entretien.",
+    "careBleachTitle": "Eau de Javel et agents blanchissants",
+    "careBleachDesc": "N’utilisez un agent blanchissant que si l’étiquette l’autorise. Ne mélangez pas de produits d’entretien.",
+    "careDryTitle": "Séchage",
+    "careDryDesc": "Suivez l’étiquette pour le séchage et ne rangez jamais de linge humide.",
+    "careIronTitle": "Repassage",
+    "careIronDesc": "Vérifiez le symbole de repassage et la température adaptée à la composition du tissu.",
+    "moreQuestionsTitle": "📲 Une question ?",
+    "moreQuestionsDesc": "Appelez le +66 81 851 9922 pour parler de votre commande.",
+    "commitmentText": "🌟 Nous accordons toute notre attention à la qualité de votre linge et au service après-vente."
+  },
+  "contactPage": {
+    "mainTitle": "Contacter Slumba ZEN",
+    "subtitle": "Une question sur un produit, un devis professionnel ou un projet de visite ? Notre équipe est à votre écoute.",
+    "detailsTitle": "Coordonnées et adresse",
+    "legalNameEntity": "Slumba ZEN",
+    "addressLabel": "Adresse",
+    "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Silom District, Bangrak, Bangkok 10500 THAILAND",
+    "structuredAddress": {
+      "streetAddress": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road",
+      "addressLocality": "Bangrak",
+      "addressRegion": "Bangkok",
+      "postalCode": "10500",
+      "addressCountry": "TH"
+    },
+    "phoneWhatsAppLabel": "Téléphone / WhatsApp",
+    "phone1": "+66 81 851 9922",
+    "lineLabel": "Identifiant LINE",
+    "lineId": "kris.bkk",
+    "emailLabel": "E-mail",
+    "emailValue": "info@slumbazen.com",
+    "hoursLabel": "Horaires d’ouverture",
+    "hoursValue": "Du lundi au samedi, de 8 h à 21 h · dimanche, de 9 h à 18 h",
+    "mapTitle": "Nous trouver",
+    "mapAriaLabel": "Voir notre adresse sur Google Maps",
+    "callLabel": "Appeler"
+  },
+  "homePage": {
+    "missionQuote": "Linge de lit et de bain pour particuliers et hôtels",
+    "missionExplanation": "Comparez draps-housses, taies d’oreiller, housses de couette et serviettes selon leurs dimensions et caractéristiques. Demandez un devis à SlumbaZEN.",
+    "hero": {
+      "title": "Du linge de lit pour des nuits sereines",
+      "subtitle": "Du linge pour des chambres reposantes et un accueil soigné. Parcourez le catalogue et demandez-nous les précisions qui comptent pour vous.",
+      "ctaButton": "Découvrir les collections"
+    },
+    "visualShowcase": {
+      "alt1": "Lit soigneusement dressé avec du linge blanc",
+      "alt2": "Linge de lit gris dans une chambre contemporaine",
+      "alt3": "Gros plan sur la texture de draps beiges",
+      "alt4": "Chambre contemporaine avec du linge de lit bleu",
+      "alt5": "Lit habillé d’un plaid moelleux",
+      "alt6": "Chambre épurée dans des tons blancs et gris",
+      "alt7": "Gros plan sur un lit aux textiles superposés",
+      "alt8": "Linge de lit blanc dans une chambre lumineuse",
+      "alt9": "Gros plan sur la texture d’un tissu pour linge de lit",
+      "alt10": "Lit agrémenté de plusieurs oreillers moelleux"
+    },
+    "brandStory": {
+      "mainTitle": "L’art du repos, chez vous",
+      "intro_p1": "Slumba ZEN est né d’une conviction simple. Bien dormir mérite toute notre attention. En associant l’idée du sommeil à celle du calme, nous vous aidons à faire de votre chambre un lieu de repos.",
+      "intro_p2": "Commencez par les dimensions et le motif souhaités. Découvrez les draps blancs unis ou rayés, les pièces à l’unité et les serviettes, puis transmettez-nous votre demande.",
+      "quality_title": "La qualité commence par la fibre",
+      "quality_intro": "Le coton désigne une fibre, tandis qu’uni et rayé décrivent l’aspect du tissu. Le CVC est un mélange dont les proportions de coton et de polyester doivent être confirmées pour chaque référence. Soft-Tex est une appellation du catalogue qui ne précise pas la composition. Comparez les fiches du fournisseur et, si possible, un échantillon.",
+      "quality_point1": "Évaluez le toucher et la respirabilité sur un échantillon.",
+      "quality_point2": "Adaptez l’entretien à la matière et à l’usage prévu.",
+      "quality_point3": "Vérifiez les dimensions, les coutures et les caractéristiques avant de commander."
+    },
+    "whyUs": {
+      "mainTitle": "★ Pourquoi choisir Slumba ZEN ?",
+      "subTitle": "Du linge pour des chambres reposantes et un accueil soigné. Parcourez le catalogue et demandez-nous les précisions qui comptent pour vous.",
+      "item1": {
+        "title": "1. Comprendre le coton",
+        "description": "Le coton désigne une fibre, tandis qu’uni et rayé décrivent l’aspect du tissu. Le CVC est un mélange dont les proportions de coton et de polyester doivent être confirmées pour chaque référence. Soft-Tex est une appellation du catalogue qui ne précise pas la composition. Comparez les fiches du fournisseur et, si possible, un échantillon.",
+        "linkText": "En savoir plus sur le coton",
+        "image": {
+          "title": "Comprendre le coton",
+          "alt": "Linge de lit blanc au fini mat évoquant le coton, vu en diagonale depuis le pied d’un lit d’hôtel",
+          "description": "Linge de lit blanc au fini mat évoquant le coton, vu en diagonale depuis le pied d’un lit d’hôtel. Scène d’hôtel illustrative. Confirmez la composition, la construction et les performances dans la fiche de chaque référence."
+        }
+      },
+      "item2": {
+        "title": "2. La douceur du TENCEL™ Lyocell",
+        "description": "TENCEL™ est une marque de Lenzing pour des fibres cellulosiques, dont le Lyocell et le Modal. Le nom de la fibre ne précise ni le mélange, ni le tissage, ni l’entretien du tissu fini. Demandez la fiche du produit. Ces informations générales ne valent pas certification d’un article SlumbaZEN.",
+        "linkText": "Qu’est-ce que le TENCEL™ ?",
+        "image": {
+          "title": "La douceur du TENCEL™ Lyocell",
+          "alt": "Linge clair aux plis souples sur un lit d’hôtel près d’une fenêtre lumineuse",
+          "description": "Linge clair aux plis souples sur un lit d’hôtel près d’une fenêtre lumineuse. Scène d’hôtel illustrative. Confirmez la composition, la construction et les performances dans la fiche de chaque référence."
+        }
+      },
+      "item3": {
+        "title": "3. Comparer Soft-Tex et CVC",
+        "description": "Le coton désigne une fibre, tandis qu’uni et rayé décrivent l’aspect du tissu. Le CVC est un mélange dont les proportions de coton et de polyester doivent être confirmées pour chaque référence. Soft-Tex est une appellation du catalogue qui ne précise pas la composition. Comparez les fiches du fournisseur et, si possible, un échantillon.",
+        "linkText": "Découvrir Soft-Tex et CVC",
+        "image": {
+          "title": "Comparer Soft-Tex et CVC",
+          "alt": "Drap blanc uni plié sur du linge finement rayé dans une chambre d’hôtel à la lumière chaude",
+          "description": "Drap blanc uni plié sur du linge finement rayé dans une chambre d’hôtel à la lumière chaude. Scène d’hôtel illustrative. Confirmez la composition, la construction et les performances dans la fiche de chaque référence."
+        }
+      },
+      "item4": {
+        "title": "4. Des caractéristiques vérifiables",
+        "description": "La densité de fils repose sur le comptage des fils de chaîne et de trame selon une longueur donnée. Comparez uniquement des unités et des méthodes identiques. Demandez la fiche d’origine du fournisseur.",
+        "linkText": "Comprendre la qualité d’un tissu",
+        "image": {
+          "title": "Des caractéristiques vérifiables",
+          "alt": "Employée d’étage vérifiant l’ourlet et les coutures d’une taie blanche au bord du lit",
+          "description": "Employée d’étage vérifiant l’ourlet et les coutures d’une taie blanche au bord du lit. Scène d’hôtel illustrative. Confirmez la composition, la construction et les performances dans la fiche de chaque référence."
+        }
+      },
+      "ctaButton": "Voir le guide des matières",
+      "imageCaption": "Scène d’hôtel illustrative"
+    },
+    "problems": {
+      "mainTitle": "Choisir selon le confort et l’usage",
+      "item1": {
+        "problem": "Un tissu rêche ou irritant",
+        "solution": "Touchez un échantillon et vérifiez la composition de l’article."
+      },
+      "item2": {
+        "problem": "Des nuits trop chaudes",
+        "solution": "Tenez compte de la fibre, du tissage, du poids du tissu et de la température de la chambre."
+      },
+      "item3": {
+        "problem": "Un drap-housse qui se défait",
+        "solution": "Mesurez la largeur, la longueur et l’épaisseur totale du matelas, surmatelas compris. Comparez ces trois mesures au drap-housse. Le catalogue indique notamment des épaisseurs de 10 et 12 pouces. La compatibilité avec 14 pouces n’est pas générale. Mesurez séparément oreillers, traversins et couettes."
+      },
+      "item4": {
+        "problem": "Des couleurs qui ternissent",
+        "solution": "Vérifiez les coloris disponibles et l’étiquette d’entretien avant de commander."
+      }
+    },
+    "discoverWorld": {
+      "mainTitle": "Découvrez Slumba ZEN",
+      "item1": {
+        "title": "Nos matières",
+        "description": "Découvrez le coton, le TENCEL™ et les autres matières.",
+        "buttonText": "Consulter le guide des matières"
+      },
+      "item2": {
+        "title": "Galerie d’inspiration",
+        "description": "Découvrez les ambiances et les articles du catalogue.",
+        "buttonText": "Voir la galerie"
+      },
+      "item3": {
+        "title": "Pour les professionnels",
+        "description": "Du linge de lit pour les hôtels et les projets professionnels.",
+        "buttonText": "Découvrir l’offre professionnelle"
+      },
+      "item4": {
+        "title": "Nous contacter",
+        "description": "Transmettez vos besoins et les références des articles envisagés.",
+        "buttonText": "Poser une question"
+      }
+    },
+    "consultation": {
+      "title": "Parlons de vos besoins en linge",
+      "description": "Précisez le type d’établissement, le nombre de chambres, les quantités par article, les dimensions des lits, la matière et la destination. Demandez un devis ou des échantillons. Disponibilité, minimum de commande, conditions d’échantillonnage et délais restent à confirmer.",
+      "ctaButton1": "Demander un devis",
+      "ctaButton2": "Voir les produits"
+    }
+  },
+  "collectionsPage": {
+    "mainTitle": "Choisir par catégorie",
+    "mainDescription": "Découvrez le linge blanc, les pièces à l’unité, les parures à composer et le linge de bain. Choisissez une catégorie pour consulter les détails et préparer votre demande.",
+    "categoryWhite": {
+      "title": "Draps blancs",
+      "description": "Le blanc apporte une élégance intemporelle et une impression de fraîcheur à la chambre.",
+      "buttonText": "Voir les draps blancs"
+    },
+    "categoryColors": {
+      "title": "Coloris sur demande",
+      "description": "Le catalogue actuel présente des articles blancs. Indiquez le coloris, les dimensions et les quantités souhaités afin de vérifier les possibilités. Une demande ne confirme ni le stock ni une fabrication sur commande.",
+      "buttonText": "Préparer une demande"
+    },
+    "categorySets": {
+      "title": "Composez votre parure de lit",
+      "description": "Choisissez chaque pièce selon vos besoins, drap-housse, taies et éventuellement housse de couette. Faites confirmer par écrit les articles inclus, les dimensions, les quantités et le prix total avant de commander. La housse est vendue sans garnissage.",
+      "buttonText": "Voir les détails"
+    },
+    "cta": {
+      "title": "Besoin d’aide pour choisir une matière ?",
+      "description": "Comparez les caractéristiques des matières avant de choisir.",
+      "button": "Consulter le guide des matières"
+    }
+  },
+  "materialsPage": {
+    "mainTitle": "Guide des matières pour le linge de lit",
+    "mainDescription": "Distinguez fibre, motif et densité de fils. Découvrez le coton, le CVC et l’appellation Soft-Tex, ainsi que les caractéristiques à vérifier avant de choisir.",
+    "qualityVsPrice": {
+      "title": "Comparer les tissus sur des critères précis",
+      "p1": "Le coton désigne une fibre, tandis qu’uni et rayé décrivent l’aspect du tissu. Le CVC est un mélange dont les proportions de coton et de polyester doivent être confirmées pour chaque référence. Soft-Tex est une appellation du catalogue qui ne précise pas la composition. Comparez les fiches du fournisseur et, si possible, un échantillon.",
+      "p2": "La densité de fils repose sur le comptage des fils de chaîne et de trame selon une longueur donnée. Comparez uniquement des unités et des méthodes identiques. Demandez la fiche d’origine du fournisseur.",
+      "p3": "Des densités exprimées avec des unités ou méthodes différentes ne sont pas directement comparables. Demandez la fiche d’origine du fournisseur.",
+      "p4": "Une certification doit être justifiée pour l’article concerné. Une information générale sur la fibre ne certifie pas un produit SlumbaZEN.",
+      "p5": "Mesurez la largeur, la longueur et l’épaisseur totale du matelas, surmatelas compris. Comparez ces trois mesures au drap-housse. Le catalogue indique notamment des épaisseurs de 10 et 12 pouces. La compatibilité avec 14 pouces n’est pas générale. Mesurez séparément oreillers, traversins et couettes.",
+      "p6": "Comparez le prix avec l’usage, les coûts d’entretien et de renouvellement."
+    },
+    "cotton": {
+      "title": "Comprendre les tissus en coton",
+      "intro": "Le coton est une fibre naturelle. La qualité du tissu dépend aussi du fil, du tissage et des finitions. Vérifiez la composition et la construction de chaque article.",
+      "advantagesTitle": "Quels critères comparer pour le coton ?",
+      "advantage1": "Comparez la respirabilité sur un échantillon de tissu fini, en tenant compte du mélange, du tissage et des conditions de la chambre.",
+      "advantage2": "Vérifiez la composition plutôt que de vous fier au nom commercial.",
+      "advantage3": "Vérifiez la tolérance au rétrécissement et l’étiquette d’entretien.",
+      "advantage4": "Touchez un échantillon pour choisir la texture et le confort qui vous conviennent.",
+      "cta": "Voir les articles en coton"
+    },
+    "softTex": {
+      "title": "Soft-Tex — comparer le toucher et l’entretien",
+      "description": "Le coton désigne une fibre, tandis qu’uni et rayé décrivent l’aspect du tissu. Le CVC est un mélange dont les proportions de coton et de polyester doivent être confirmées pour chaque référence. Soft-Tex est une appellation du catalogue qui ne précise pas la composition. Comparez les fiches du fournisseur et, si possible, un échantillon.",
+      "advantagesTitle": "Points à évaluer sur un échantillon Soft-Tex",
+      "advantage1": "Évaluez la douceur souhaitée sur un échantillon.",
+      "advantage2": "Demandez les consignes de lavage et de repassage de l’article.",
+      "advantage3": "Testez le séchage avec votre équipement de blanchisserie.",
+      "advantage4": "Comparez ensemble l’achat, l’entretien et le renouvellement."
+    },
+    "cvc": {
+      "title": "Le CVC au quotidien",
+      "description": "Le coton désigne une fibre, tandis qu’uni et rayé décrivent l’aspect du tissu. Le CVC est un mélange dont les proportions de coton et de polyester doivent être confirmées pour chaque référence. Soft-Tex est une appellation du catalogue qui ne précise pas la composition. Comparez les fiches du fournisseur et, si possible, un échantillon.",
+      "advantagesTitle": "Que vérifier pour le CVC ?",
+      "advantage1": "Faites confirmer les proportions du mélange pour l’article choisi.",
+      "advantage2": "Évaluez le froissement, le lavage et le séchage sur un échantillon.",
+      "advantage3": "Vérifiez l’étiquette d’entretien et les données de tenue des couleurs.",
+      "advantage4": "Évaluez la résistance aux lavages répétés et le budget de renouvellement."
+    },
+    "tencel": {
+      "title": "TENCEL™ Lyocell — toucher et tombé",
+      "description": "TENCEL™ est une marque de Lenzing pour des fibres cellulosiques, dont le Lyocell et le Modal. Le nom de la fibre ne précise ni le mélange, ni le tissage, ni l’entretien du tissu fini. Demandez la fiche du produit. Ces informations générales ne valent pas certification d’un article SlumbaZEN.",
+      "advantage1": "Comparez le lissé, la douceur et le tombé sur un échantillon de tissu fini.",
+      "advantage2": "Évaluez la respirabilité et le confort lié à l’humidité selon le mélange, le tissage et les conditions de la chambre.",
+      "advantage3": "Demandez des essais avant de supposer une propriété antibactérienne.",
+      "advantage4": "Le confort cutané varie. Examinez un échantillon avant de choisir.",
+      "cta": "Comprendre le TENCEL™"
+    },
+    "misconceptions": {
+      "title": "Idées reçues sur le linge de lit",
+      "item1": {
+        "title": "Une densité de fils plus élevée est-elle toujours préférable ?",
+        "content": "Non. La fibre, le fil, le tissage et les finitions comptent aussi.",
+        "point1": "La longueur et la qualité des fibres comptent, mais la seule mention de coton à longues fibres ne garantit pas la qualité du tissu fini.",
+        "point2": "La densité de fils repose sur le comptage des fils de chaîne et de trame selon une longueur donnée. Comparez uniquement des unités et des méthodes identiques. Demandez la fiche d’origine du fournisseur."
+      },
+      "item2": {
+        "title": "Le TENCEL™ est-il une soie artificielle ?",
+        "content": "TENCEL™ est une marque de Lenzing pour des fibres cellulosiques, dont le Lyocell et le Modal. Le nom de la fibre ne précise ni le mélange, ni le tissage, ni l’entretien du tissu fini. Demandez la fiche du produit. Ces informations générales ne valent pas certification d’un article SlumbaZEN."
+      },
+      "item3": {
+        "title": "Les draps blancs sont-ils difficiles à entretenir ?",
+        "content": "Le blanc présente plusieurs atouts pratiques.",
+        "point1": "Les traces sont plus visibles sur le blanc. La couleur seule ne garantit pas l’hygiène, qui dépend aussi du lavage et du stockage.",
+        "point2": "N’utilisez un agent blanchissant que si l’étiquette et le fournisseur l’autorisent."
+      }
+    },
+    "shopTips": {
+      "title": "Nos conseils pour choisir votre linge de lit",
+      "tip1": {
+        "segment1": "Ne jugez pas un tissu sur sa photo ou sa seule densité de fils. En cas de doute,",
+        "link": "demandez conseil à notre équipe",
+        "segment2": " pour vérifier la composition et l’épaisseur, surtout pour une commande importante."
+      },
+      "tip2": "Comparez la qualité des fibres et la construction du tissu, puis évaluez un échantillon après lavage pour observer boulochage, peluches et confort. Demandez les essais pertinents du produit lorsqu’ils sont disponibles.",
+      "tip3": "Le satin présente souvent une surface lisse et légèrement brillante ; la percale offre souvent un toucher plus net. Comparez le tissu fini, notamment son mélange et ses finitions, pour choisir le toucher souhaité.",
+      "tip4": "Demandez comment les fils retors sont comptés : les méthodes peuvent produire des nombres différents. Évaluez la qualité des fibres, le tissage et le toucher avec le nombre de fils.",
+      "tip5": "Choisissez un bonnet de drap-housse adapté à l’épaisseur totale du matelas, surmatelas compris."
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "item1": {
+        "q": "Quels critères privilégier pour des draps d’hôtel ?",
+        "a": "Tenez compte des lavages répétés, de la régularité des dimensions, du stockage et du renouvellement. Vérifiez les performances sur échantillons et fiches produits."
+      },
+      "item2": {
+        "q": "Quel coton choisir pour l’hôtellerie ?",
+        "a": "Appuyez-vous sur le tissu fini, un échantillon, l’étiquette et votre blanchisserie. L’origine du coton ou la mention de fil peigné ne prouvent pas seules la résistance. Demandez les essais propres à l’article."
+      },
+      "item3": {
+        "q": "Existe-t-il du linge de lit sans repassage ?",
+        "a": "Le froissement dépend de la composition, du tissage et des finitions. Demandez les consignes d’entretien de l’article."
+      },
+      "item4": {
+        "q": "Comment entretenir les différents tissus ?",
+        "a": "Suivez l’étiquette pour la température, l’essorage et le séchage. Demandez conseil pour la matière concernée et n’utilisez un agent blanchissant que s’il est autorisé."
+      }
+    }
+  },
+  "whatIsTencelPage": {
+    "mainTitle": "Comprendre le TENCEL™",
+    "mainDescription": "TENCEL™ est une marque de Lenzing pour des fibres cellulosiques, dont le Lyocell et le Modal. Le nom de la fibre ne précise ni le mélange, ni le tissage, ni l’entretien du tissu fini. Demandez la fiche du produit. Ces informations générales ne valent pas certification d’un article SlumbaZEN.",
+    "introSection": {
+      "title": "Qu’est-ce que le TENCEL™ ?"
+    },
+    "whatIsIt": {
+      "intro": "TENCEL™ est une marque de la société autrichienne Lenzing AG, notamment pour les fibres Lyocell et Modal.",
+      "point1": "Ces fibres cellulosiques sont fabriquées à partir de pulpe de bois. Vérifiez le type de fibre et la documentation du fabricant.",
+      "point2": "Lenzing décrit la production du TENCEL™ Lyocell comme un procédé en circuit fermé. Cela ne prouve pas l’origine ou la certification de chaque produit fini.",
+      "point3": "La composition, le tissage et les finitions influencent le tissu fini. Consultez les informations propres à l’article."
+    },
+    "featuresTitle": "Les propriétés à examiner",
+    "features": {
+      "item1": {
+        "title": "Toucher de surface et tombé",
+        "description": "Touchez un échantillon de tissu fini pour évaluer son lissé, sa douceur et son tombé. Comparez la sensation sur votre peau avant de choisir."
+      },
+      "item2": {
+        "title": "Respirabilité et confort",
+        "description": "Les fibres cellulosiques interagissent avec l’humidité. Le confort dépend aussi du mélange, du tissage et des conditions de la chambre."
+      },
+      "item3": {
+        "title": "Entretien et hygiène",
+        "description": "Ne supposez pas d’effet antibactérien ou anti-acariens sans essais propres au produit. Respectez l’étiquette pour le lavage et le stockage."
+      },
+      "item4": {
+        "title": "Évaluer le confort sur la peau avec un échantillon",
+        "description": "Le confort varie selon la personne et le tissu. Examinez un échantillon et vérifiez la composition."
+      },
+      "item5": {
+        "title": "Coloris et entretien du tissu fini",
+        "description": "Vérifiez les coloris, l’entretien et la tenue des couleurs de l’article au lieu de les déduire du nom de la fibre."
+      }
+    },
+    "care": {
+      "title": "Entretenir un textile en TENCEL™",
+      "intro": "Pour entretenir votre textile, suivez ces quelques repères.",
+      "item1": "Respectez la température et le programme autorisés et évitez les frottements excessifs.",
+      "item2": "Choisissez une lessive adaptée et un agent blanchissant uniquement si l’étiquette l’autorise.",
+      "item3": "Faites sécher à l’air ou en machine selon l’étiquette, puis rangez le linge parfaitement sec.",
+      "item4": "Vérifiez la température et la méthode de repassage pour le mélange concerné."
+    }
+  },
+  "hotelsPage": {
+    "mainTitle": "Linge de lit pour hôtels et professionnels",
+    "mainDescription": "Précisez le type d’établissement, le nombre de chambres, les quantités par article, les dimensions des lits, la matière et la destination. Demandez un devis ou des échantillons. Disponibilité, minimum de commande, conditions d’échantillonnage et délais restent à confirmer.",
+    "whyChooseUs": {
+      "title": "Préparer le linge de votre établissement",
+      "slideshowAlt": "Ambiances de chambres d’hôtel",
+      "card1": {
+        "title": "Usage et blanchisserie",
+        "content": "Décrivez votre usage et votre blanchisserie pour comparer les matières et leur entretien."
+      },
+      "card2": {
+        "title": "✓ Plusieurs possibilités à étudier",
+        "content": "Le coton désigne une fibre, tandis qu’uni et rayé décrivent l’aspect du tissu. Le CVC est un mélange dont les proportions de coton et de polyester doivent être confirmées pour chaque référence. Soft-Tex est une appellation du catalogue qui ne précise pas la composition. Comparez les fiches du fournisseur et, si possible, un échantillon.",
+        "link": "Voir toutes les matières"
+      },
+      "card3": {
+        "title": "Un devis détaillé",
+        "content": "Faites confirmer la référence, la quantité, l’unité de prix, le transport et les taxes avant paiement."
+      },
+      "card4": {
+        "title": "Dimensions et besoins du projet",
+        "content": "Indiquez les dimensions, coloris ou broderies souhaités pour en vérifier la faisabilité. Une demande ne confirme pas la disponibilité d’un service ou d’une capacité de production."
+      },
+      "card5": {
+        "title": "✓ Un accompagnement dans votre choix",
+        "content": "Précisez le type d’établissement, le nombre de chambres, les quantités par article, les dimensions des lits, la matière et la destination. Demandez un devis ou des échantillons. Disponibilité, minimum de commande, conditions d’échantillonnage et délais restent à confirmer."
+      },
+      "card6": {
+        "title": "Demander des échantillons",
+        "content": "Vérifiez la disponibilité, les frais et les conditions des échantillons avant leur envoi. Ils ne sont pas systématiquement gratuits.",
+        "button": "Demander des échantillons professionnels"
+      }
+    },
+    "expertAdvice": {
+      "title": "Choisir le linge de votre établissement",
+      "header1": "Type d’établissement",
+      "header2": "Point de départ",
+      "header3": "Pourquoi",
+      "row1": {
+        "useCase": "Boutiques-hôtels et petits établissements",
+        "recommendation": "Comparer des échantillons de coton ou de CVC",
+        "reason": "Comparez le rendu avec la décoration des chambres et vérifiez les possibilités de réassort à l’unité."
+      },
+      "row2": {
+        "useCase": "Hôtels et complexes en bord de mer",
+        "recommendation": "Comparer le toucher et les besoins de séchage",
+        "reason": "Décrivez votre lavage et votre séchage réels, puis testez un échantillon dans ces conditions avant de choisir."
+      },
+      "row3": {
+        "useCase": "Hôtels urbains 3 à 4 étoiles",
+        "recommendation": "Comparer l’uni et le rayé selon le budget",
+        "reason": "Listez les dimensions des lits et les pièces par chambre. Comparez les devis à quantités et unités de vente égales."
+      },
+      "row4": {
+        "useCase": "Hôtels 5 étoiles et chambres VIP",
+        "recommendation": "Comparer le toucher, le tissage et l’entretien",
+        "reason": "Examinez l’aspect, le toucher et les finitions d’un échantillon physique. Vérifiez la compatibilité avec votre blanchisserie."
+      },
+      "row5": {
+        "useCase": "Appartements avec services et résidences",
+        "recommendation": "Étudier les lavages répétés et le renouvellement",
+        "reason": "Confirmez les références de réassort, les dimensions et les quantités par conditionnement pour conserver une cohérence avec le linge existant."
+      }
+    },
+    "cta": {
+      "title": "Demandes pour hôtels et professionnels",
+      "description": "Précisez le type d’établissement, le nombre de chambres, les quantités par article, les dimensions des lits, la matière et la destination. Demandez un devis ou des échantillons. Disponibilité, minimum de commande, conditions d’échantillonnage et délais restent à confirmer.",
+      "button1": "Demander un devis professionnel",
+      "button2": "Appelez le +66 81 851 9922"
+    }
+  },
+  "whiteSheetsPage": {
+    "mainTitle": "Des draps blancs, tout simplement",
+    "mainDescription": "Découvrez les draps-housses et draps plats blancs, leurs dimensions, matières et prix catalogue. Mesurez votre matelas, surmatelas compris, avant de choisir.",
+    "featuredTitle": "Des draps blancs pour votre chambre",
+    "benefitsTitle": "Pourquoi choisir des draps blancs ?",
+    "benefit1": "Le blanc intemporel s’accorde avec de nombreux styles de chambre.",
+    "benefit2": "Le blanc apporte une impression de fraîcheur et de lumière propice au repos.",
+    "benefit3": "Une élégance sobre qui met les finitions en valeur.",
+    "benefit4": "Associez facilement le blanc à d’autres couleurs et accessoires.",
+    "viewAllInGallery": "Voir tous les draps blancs",
+    "ctaTitle": "Trouvez votre linge blanc chez Slumba ZEN",
+    "ctaButtonContact": "Demander conseil",
+    "ctaButtonCollections": "Voir toutes les collections"
+  },
+  "premiumColorsPage": {
+    "mainTitle": "Coloris sur demande",
+    "mainDescription": "Le catalogue actuel présente des articles blancs. Indiquez le coloris, les dimensions et les quantités souhaités afin de vérifier les possibilités. Une demande ne confirme ni le stock ni une fabrication sur commande.",
+    "featuredTitle": "Coloris pour votre chambre",
+    "benefitsTitle": "Des idées de couleurs pour votre linge",
+    "benefit1": "Choisissez une couleur qui correspond à l’ambiance souhaitée.",
+    "benefit2": "Les tons foncés créent une atmosphère intime. Les teintes claires donnent une impression d’espace.",
+    "benefit3": "Accordez votre linge avec les rideaux, les tapis et les accessoires.",
+    "benefit4": "Choisissez des couleurs qui vous ressemblent.",
+    "viewAllInGallery": "Parcourir le catalogue",
+    "ctaTitle": "Une couleur à votre image",
+    "ctaButtonContact": "Se renseigner sur d’autres coloris",
+    "ctaButtonCollections": "Voir toutes les collections"
+  },
+  "beddingSetsPage": {
+    "mainTitle": "Composez votre parure de lit",
+    "mainDescription": "Commencez par un drap adapté, puis choisissez les taies et la housse de couette nécessaires. Faites préciser les quantités de chaque pièce dans le devis.",
+    "featuredTitle": "Des idées pour composer votre parure",
+    "benefitsTitle": "Composez votre parure de lit",
+    "benefit1": "Précisez la quantité de chaque pièce avant de faire confirmer le prix.",
+    "benefit2": "Vérifiez la matière, le coloris et le motif de chaque pièce.",
+    "benefit3": "Comparez le total pour les articles confirmés. Aucune remise ni garantie supplémentaire n’est automatique.",
+    "componentsTitle": "Choisir les pièces et confirmer le contenu du devis",
+    "component1": "Drap-housse — choisir les dimensions et le bonnet",
+    "component2": "Taies d’oreiller — confirmer les dimensions et la quantité",
+    "component4": "Housse de couette — à demander séparément, sans garnissage",
+    "viewAllInGallery": "Voir les parures à composer",
+    "ctaTitle": "Composez la parure qui vous convient",
+    "ctaDescription": "Choisissez chaque pièce selon vos besoins, drap-housse, taies et éventuellement housse de couette. Faites confirmer par écrit les articles inclus, les dimensions, les quantités et le prix total avant de commander. La housse est vendue sans garnissage.",
+    "ctaButtonContact": "Demander conseil",
+    "ctaButtonCollections": "Voir toutes les collections"
+  },
+  "sizesPage": {
+    "mainTitle": "Guide des dimensions du linge de lit",
+    "mainDescription": "Mesurez votre literie et comparez les dimensions du catalogue. Les tailles nominales thaïlandaises doivent être vérifiées avec les mesures réelles.",
+    "standardSizesTitle": "Dimensions du catalogue",
+    "sizeTable": {
+      "header1": "Type",
+      "header2": "Dimensions",
+      "header3": "Dimensions (pouces/cm)",
+      "header4": "Détails",
+      "footerNote": "Mesurez la largeur, la longueur et l’épaisseur totale du matelas, surmatelas compris. Comparez ces trois mesures au drap-housse. Le catalogue indique notamment des épaisseurs de 10 et 12 pouces. La compatibilité avec 14 pouces n’est pas générale. Mesurez séparément oreillers, traversins et couettes.",
+      "row1": {
+        "category": "Drap-housse",
+        "size": "3,5 ft",
+        "dimensions": "Largeur 42 pouces · épaisseur 10 pouces",
+        "details": "Confirmer la longueur de l’article choisi"
+      },
+      "row2": {
+        "category": "Drap-housse",
+        "size": "5 ft",
+        "dimensions": "Largeur 60 pouces · épaisseur 10 pouces",
+        "details": "Inclure le surmatelas dans l’épaisseur"
+      },
+      "row3": {
+        "category": "Drap-housse",
+        "size": "6 ft",
+        "dimensions": "Largeur 72 pouces · épaisseur 12 pouces",
+        "details": "La compatibilité avec 14 pouces n’est pas générale"
+      },
+      "row4": {
+        "category": "Taie d’oreiller",
+        "size": "Standard",
+        "dimensions": "20 × 30 pouces",
+        "details": "Vérifier la fermeture et les dimensions de l’oreiller"
+      },
+      "row5": {
+        "category": "Drap plat",
+        "size": "3,5 ft",
+        "dimensions": "72 × 110 pouces",
+        "details": "Dimensions du tissu, et non du matelas"
+      },
+      "row6": {
+        "category": "Taie de traversin",
+        "size": "Selon la référence",
+        "dimensions": "14 × 44 / 27 × 40 pouces",
+        "details": "Vérifier s’il s’agit d’une mesure à plat ou d’une circonférence, pas d’un diamètre"
+      },
+      "row7": {
+        "category": "Housse de couette",
+        "size": "3,5 ft",
+        "dimensions": "70 × 90 pouces",
+        "details": "Garnissage non inclus automatiquement"
+      },
+      "row8": {
+        "category": "Drap plat",
+        "size": "5 ft",
+        "dimensions": "90 × 110 pouces",
+        "details": "Prévoir une marge pour border le lit"
+      },
+      "row9": {
+        "category": "Housse de couette",
+        "size": "5 ft",
+        "dimensions": "90 × 90 pouces",
+        "details": "Adapter à la couette utilisée"
+      },
+      "row10": {
+        "category": "Housse de couette",
+        "size": "6 ft",
+        "dimensions": "100 × 90 pouces",
+        "details": "Vérifier le sens de la largeur et de la longueur"
+      },
+      "row11": {
+        "category": "Drap plat",
+        "size": "6 ft",
+        "dimensions": "110 × 110 pouces",
+        "details": "Dimensions du tissu, et non du matelas"
+      },
+      "row12": {
+        "category": "Serviette de bain",
+        "size": "Selon la variante",
+        "dimensions": "27 × 54 / 30 × 60 pouces",
+        "details": "Vérifier le poids par douzaine et l’unité de prix"
+      }
+    },
+    "mattressDepth": {
+      "title": "Pourquoi mesurer l’épaisseur du matelas ?",
+      "p1": "Le bonnet du drap-housse doit correspondre à l’épaisseur de votre matelas pour une bonne tenue.",
+      "p2": "Mesurez la largeur, la longueur et l’épaisseur totale du matelas, surmatelas compris. Comparez ces trois mesures au drap-housse. Le catalogue indique notamment des épaisseurs de 10 et 12 pouces. La compatibilité avec 14 pouces n’est pas générale. Mesurez séparément oreillers, traversins et couettes.",
+      "example": "Par exemple, un drap-housse prévu pour 10 pouces d’épaisseur ne convient pas à un matelas de 12 pouces."
+    },
+    "customSizes": {
+      "title": "Besoin d’une dimension particulière ?",
+      "description": "Envoyez la largeur, la longueur et l’épaisseur pour vérifier les possibilités. Une demande ne confirme pas une fabrication sur mesure.",
+      "ctaButton": "Se renseigner sur une dimension particulière"
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Linge de lit et de bain pour particuliers et hôtels",
+      "description": "Comparez draps-housses, taies d’oreiller, housses de couette et serviettes selon leurs dimensions et caractéristiques. Demandez un devis à SlumbaZEN.",
+      "keywords": "Linge de lit et de bain pour particuliers et hôtels"
+    },
+    "collections": {
+      "title": "Choisir son linge de lit par type d’article",
+      "description": "Découvrez draps blancs, pièces pour composer une parure et serviettes d’hôtel. Préparez votre demande avec nos guides des dimensions et des matières.",
+      "keywords": "Choisir son linge de lit par type d’article"
+    },
+    "materials": {
+      "title": "Coton, CVC et matières du linge de lit",
+      "description": "Distinguez fibre, motif et densité de fils. Découvrez le coton, le CVC et l’appellation Soft-Tex, ainsi que les caractéristiques à vérifier avant de choisir.",
+      "keywords": "Coton, CVC et matières du linge de lit"
+    },
+    "hotels": {
+      "title": "Devis de linge de lit et de bain pour hôtels",
+      "description": "Précisez chambres, dimensions des lits, articles, quantités et destination. Adressez votre demande de devis ou d’échantillons à SlumbaZEN.",
+      "keywords": "Devis de linge de lit et de bain pour hôtels"
+    },
+    "gallery": {
+      "title": "Catalogue de linge de lit et de bain",
+      "description": "Recherchez par référence, matière ou dimensions. Filtrez le catalogue, comparez jusqu’à trois articles et préparez votre demande à SlumbaZEN.",
+      "keywords": "Catalogue de linge de lit et de bain"
+    },
+    "sizes": {
+      "title": "Mesurer son matelas et choisir les dimensions du linge",
+      "description": "Mesurez largeur, longueur et épaisseur, surmatelas compris. Vérifiez le bonnet de chaque drap-housse et les dimensions des taies et housses de couette.",
+      "keywords": "Mesurer son matelas et choisir les dimensions du linge"
+    },
+    "whatIsTencel": {
+      "title": "Comprendre le TENCEL™ et le linge de lit fini",
+      "description": "Découvrez ce que désigne la fibre TENCEL™. Vérifiez aussi la composition, le tissage et l’étiquette d’entretien de l’article avant de commander.",
+      "keywords": "Comprendre le TENCEL™ et le linge de lit fini"
+    },
+    "deliveryWarranty": {
+      "title": "Livraison, retours et entretien",
+      "description": "Vérifiez les frais de port, les délais et les conditions de retour avant paiement. Conservez les documents pour toute question sur votre commande.",
+      "keywords": "Livraison, retours et entretien"
+    },
+    "contact": {
+      "title": "Contacter SlumbaZEN pour un devis",
+      "description": "Précisez références, dimensions et quantités pour vos draps et serviettes. Consultez nos coordonnées et convenez d’une visite à l’avance.",
+      "keywords": "Contacter SlumbaZEN pour un devis"
+    },
+    "whiteSheets": {
+      "title": "Draps blancs unis et rayés",
+      "description": "Découvrez les draps-housses et draps plats blancs, leurs dimensions, matières et prix catalogue. Mesurez votre matelas, surmatelas compris, avant de choisir.",
+      "keywords": "Draps blancs unis et rayés"
+    },
+    "premiumColors": {
+      "title": "Se renseigner sur les coloris du linge",
+      "description": "Le catalogue présente des articles blancs. Indiquez à SlumbaZEN les coloris, dimensions et quantités souhaités pour vérifier les possibilités avant devis.",
+      "keywords": "Se renseigner sur les coloris du linge"
+    },
+    "beddingSets": {
+      "title": "Associer draps, taies et housses de couette",
+      "description": "Choisissez les pièces à l’unité et vérifiez leurs dimensions. Faites confirmer les articles inclus, les quantités et le total dans le devis.",
+      "keywords": "Associer draps, taies et housses de couette"
+    },
+    "towels": {
+      "title": "Serviettes et tapis de bain pour hôtels",
+      "description": "Comparez dimensions et poids des serviettes et tapis de bain. Consultez les points à vérifier et les conseils de premier lavage et d’entretien.",
+      "keywords": "Serviettes et tapis de bain pour hôtels"
+    },
+    "blog": {
+      "title": "Conseils sur les draps et serviettes d’hôtel",
+      "description": "Découvrez l’entretien des draps, le coton, la densité de fils et les serviettes pour chambres d’hôtes. Retrouvez les guides et articles associés.",
+      "keywords": "Conseils sur les draps et serviettes d’hôtel"
+    },
+    "beddingFinder": {
+      "title": "Trouver des draps selon les mesures du matelas",
+      "description": "Indiquez largeur, épaisseur totale et longueur du matelas. Choisissez matière et motif, puis transmettez les mesures pour vérification.",
+      "keywords": "Trouver des draps selon les mesures du matelas"
+    },
+    "sheetCare": {
+      "title": "Comment entretenir vos draps ?",
+      "description": "Commencez par l’étiquette. Triez le linge, choisissez une lessive et une température adaptées, puis séchez complètement avant rangement.",
+      "keywords": "Comment entretenir vos draps ?",
+      "headings": [
+        "Trier le linge et lire l’étiquette",
+        "Choisir la lessive et la température",
+        "Sécher complètement avant rangement"
+      ]
+    },
+    "cottonFabrics": {
+      "title": "Coton, tissage et densité de fils",
+      "description": "Distinguez fibre et tissage, comparez les méthodes de comptage des fils et examinez les dimensions, l’entretien et les échantillons.",
+      "keywords": "Coton, tissage et densité de fils",
+      "headings": [
+        "Distinguer fibre et tissage",
+        "Comparer les unités et les méthodes de comptage",
+        "Vérifier les dimensions, l’entretien et les échantillons"
+      ]
+    },
+    "hospitalityTowels": {
+      "title": "Choisir des serviettes pour les chambres",
+      "description": "Choisissez selon les dimensions, l’usage et la blanchisserie. Distinguez lb par douzaine et g/m², puis préparez votre demande de devis.",
+      "keywords": "Choisir des serviettes pour les chambres",
+      "headings": [
+        "Commencer par les dimensions et l’usage",
+        "Distinguer lb par douzaine et g/m²",
+        "Préparer sa demande de devis"
+      ]
+    }
+  },
+  "towelsPage": {
+    "mainTitle": "Serviettes pour l’hôtellerie",
+    "mainDescription": "Comparez dimensions et poids des serviettes et tapis de bain. Consultez les points à vérifier et les conseils de premier lavage et d’entretien.",
+    "suitability": "Usage envisagé",
+    "bathTowel": {
+      "name": "Serviette de bain pour hôtel",
+      "description": "Choisissez selon les dimensions, le poids, les boucles et la blanchisserie. Faites confirmer la composition et le poids de la référence avant commande.",
+      "techTip": "Conseil. Adaptez le poids des serviettes à la capacité de lavage et de séchage de l’hôtel.",
+      "variant1_name": "Poids standard",
+      "variant1_spec": "27 × 54 pouces, 12 lb — base de poids et dimensions à confirmer",
+      "variant1_suitability": "Hôtels de milieu de gamme à forte rotation",
+      "variant2_name": "Plus de moelleux",
+      "variant2_spec": "27 × 54 pouces, 14 lb — base de poids et dimensions à confirmer",
+      "variant2_suitability": "Hôtels recherchant un toucher plus généreux",
+      "variant3_name": "Grand format",
+      "variant3_spec": "30 × 60 pouces, 16 lb — base de poids et dimensions à confirmer",
+      "variant3_suitability": "Hôtels accueillant une clientèle internationale",
+      "variant4_name": "Moelleux renforcé",
+      "variant4_spec": "30 × 60 pouces, 18 lb — base de poids et dimensions à confirmer",
+      "variant4_suitability": "Comparer le moelleux avec la capacité de séchage"
+    },
+    "bathMat": {
+      "name": "Tapis de bain pour hôtel",
+      "description": "Les tapis absorbent l’eau à la sortie du bain. Lavez-les séparément des serviettes. Un tapis en coton n’est pas antidérapant sans justificatif.",
+      "techTip": "Conseil. Lavez les tapis séparément des serviettes pour une bonne organisation de la blanchisserie.",
+      "variant1_name": "Tapis de bain jacquard",
+      "variant1_spec": "18 × 28 pouces, 8 lb — base de poids et dimensions à confirmer",
+      "variant1_suitability": "Différentes catégories d’hôtels"
+    },
+    "firstWash": {
+      "title": "Premier lavage et utilisation des serviettes d’hôtel",
+      "intro": "Un premier lavage adapté et un entretien régulier permettent de bien utiliser vos serviettes.",
+      "step1_title": "1. Laver avant la première utilisation",
+      "step1_reason": "Lavez avant la première utilisation selon l’étiquette pour éliminer les peluches et les résidus de fabrication ou de stockage.",
+      "step1_practice_item1": "Respectez la température autorisée par l’étiquette et le fournisseur.",
+      "step1_practice_item2": "Évitez l’adoucissant au premier lavage, car il peut enrober les fibres et réduire l’absorption.",
+      "step1_practice_item3": "Adaptez la lessive à l’eau et à la charge. Ne mélangez jamais vinaigre et eau de Javel.",
+      "step2_title": "2. Laver séparément des autres textiles",
+      "step2_item1": "Lavez les serviettes à part des vêtements, draps et articles à fermetures ou boutons pour limiter les frottements et les peluches.",
+      "step2_item2": "Ne les mélangez pas à des tissus foncés susceptibles de déteindre.",
+      "step3_title": "3. Éviter les produits agressifs",
+      "step3_item1": "Choisissez une lessive douce adaptée au coton et à votre machine.",
+      "step3_item2": "N’utilisez un agent blanchissant que si l’étiquette et le fournisseur l’autorisent.",
+      "step4_title": "4. Bien sécher",
+      "step4_item1": "Utilisez la méthode et la température de séchage autorisées par l’étiquette d’entretien de cet article et le fournisseur.",
+      "step4_item2": "Des balles de séchage peuvent aider à assouplir les fibres si elles conviennent à l’article et au sèche-linge.",
+      "step5_title": "5. Entretenir dans la durée",
+      "step5_item1": "Planifiez le lavage selon l’usage et les procédures d’hygiène de l’établissement.",
+      "step5_item2": "Évitez les lieux humides et l’exposition prolongée au soleil intense pour préserver fibres et couleurs.",
+      "step6_title": "6. Ne pas surcharger le lave-linge",
+      "step6_item1": "Un tambour trop chargé rince mal. Les résidus de lessive peuvent raidir les serviettes et réduire l’absorption. Respectez la charge recommandée.",
+      "step7_title": "7. Repérer et prétraiter les taches",
+      "step7_item1": "Repérez maquillage, huile et autres taches. Prétraitez avec un produit adapté avant lavage. La chaleur peut fixer les taches.",
+      "step8_title": "8. Plier et ranger",
+      "step8_item1": "Pliez les serviettes parfaitement sèches et rangez-les dans un placard sec et ventilé. Évitez les sacs plastiques qui retiennent l’humidité.",
+      "step9_title": "9. Faire tourner le stock",
+      "step9_item1": "Faites tourner le stock régulièrement pour répartir l’usure au lieu d’utiliser toujours les mêmes serviettes.",
+      "step10_title": "10. Serviettes rêches ou malodorantes",
+      "step10_item1": "Vérifiez le dosage, le rinçage et le séchage. Consultez le fournisseur avant tout produit ou cycle de traitement particulier.",
+      "conclusion": "Un premier lavage adapté aide à éliminer les résidus et prépare les serviettes à l’usage. Suivez l’étiquette d’entretien et évaluez l’absorption après lavage et séchage."
+    },
+    "careInstructions": {
+      "title": "Entretenir les serviettes",
+      "tip1": {
+        "title": "Laver à la température indiquée sur l’étiquette",
+        "explanation": "Séparez couleurs et types de textiles. Adaptez la lessive à la machine et à l’eau."
+      },
+      "tip2": {
+        "title": "Prudence avec les agents blanchissants et azurants optiques",
+        "explanation": "Les produits agressifs peuvent altérer le coton. Utilisez une lessive douce et respectez l’étiquette et les conseils du fournisseur."
+      },
+      "tip3": {
+        "title": "Sécher selon l’étiquette d’entretien de l’article",
+        "explanation": "Vérifiez la méthode et la température de séchage autorisées. Séchez complètement les serviettes avant de les ranger et confirmez leur compatibilité avec le fournisseur avant d’utiliser un cycle de blanchisserie hôtelière."
+      },
+      "tip4": {
+        "title": "L’adoucissant peut réduire l’absorption",
+        "explanation": "L’adoucissant peut enrober les fibres. Suivez les conseils du fabricant sans improviser de mélanges."
+      },
+      "tip5": {
+        "title": "Contrôler l’état du linge et prévoir son renouvellement",
+        "explanation": "Évaluez les taches permanentes, l’usure, les dommages et les résultats de lavage. Aucun intervalle de remplacement ne convient à tous les hôtels."
+      }
+    }
+  },
+  "contactOrder": {
+    "title": "Demande sur un produit",
+    "productName": "Nom du produit",
+    "productId": "Référence",
+    "price": "Prix",
+    "specsTitle": "Caractéristiques",
+    "fabric": "Tissu",
+    "density": "Densité",
+    "weight": "Poids",
+    "size": "Dimensions",
+    "productImage": "Image du produit",
+    "noImage": "Aucune image disponible"
+  },
+  "blogPage": {
+    "mainTitle": "Conseils",
+    "mainDescription": "Des conseils pratiques sur le linge de lit et son entretien, à la maison comme à l’hôtel.",
+    "category": "Entretien du linge de lit",
+    "comingSoon": "Article à venir",
+    "post1": {
+      "title": "Laver ses draps et préserver leur douceur",
+      "summary": "Un guide pratique pour lire l’étiquette, choisir la lessive, régler la température et sécher le linge.",
+      "keywords": "lavage des draps, linge doux, entretien du linge de lit"
+    },
+    "post2": {
+      "title": "Coton et tissage pour le linge d’hôtel",
+      "summary": "Distinguez fibre, tissage et densité de fils pour demander des caractéristiques vérifiables.",
+      "keywords": "coton pour hôtels, tissage, densité de fils"
+    },
+    "post3": {
+      "title": "Choisir des serviettes pour un gîte ou un boutique-hôtel",
+      "summary": "Comparez dimensions, absorption, entretien et coût de renouvellement pour votre établissement.",
+      "keywords": "serviettes pour gîtes, serviettes d’hôtel, linge de bain"
+    }
+  },
+  "selectionGuide": {
+    "fitTitle": "Ce drap-housse convient-il à votre matelas ?",
+    "fitIntro": "Mesurez largeur, longueur et épaisseur, surmatelas compris, avant de comparer les draps.",
+    "width": "Largeur",
+    "length": "Longueur",
+    "depth": "Épaisseur avec surmatelas",
+    "fitNote": "Les tailles 3,5, 5 et 6 ft désignent la largeur. Vérifiez séparément la longueur et l’épaisseur totale.",
+    "fitAction": "Trouver des draps selon vos mesures",
+    "diagram": "Schéma des points de mesure de la largeur, de la longueur et de l’épaisseur du matelas",
+    "setTitle": "Composez votre parure de lit",
+    "setIntro": "Commencez par un drap adapté, puis choisissez les taies et la housse de couette nécessaires. Faites préciser les quantités de chaque pièce dans le devis.",
+    "sheet": "Choisir un drap-housse",
+    "pillow": "Choisir des taies d’oreiller",
+    "duvet": "Choisir une housse de couette",
+    "sheetNote": "Vérifiez les dimensions et l’épaisseur totale, surmatelas compris.",
+    "pillowNote": "Mesurez chaque oreiller et précisez le nombre de taies nécessaire.",
+    "duvetNote": "Adaptez la housse à votre couette. La housse et le garnissage sont deux articles distincts.",
+    "browse": "Voir les possibilités",
+    "setAction": "Préciser les pièces et les quantités",
+    "setNote": "Les dessins illustrent les types d’articles. Le contenu et le prix doivent être confirmés dans un devis.",
+    "towelTitle": "Choisir ses serviettes selon l’usage",
+    "towelIntro": "Comparez les dimensions à plat, le poids et l’entretien, puis examinez un échantillon.",
+    "texture": "Gros plan sur les boucles d’éponge et les ourlets",
+    "textureNote": "Texture d’éponge illustrative, sans référence produit précise. Examinez un échantillon réel avant de choisir.",
+    "towelAction": "Comparer serviettes et tapis de bain",
+    "careAction": "Lire le guide du premier lavage",
+    "steps": "Choisir les pièces de linge de lit"
+  },
+  "_site": {
+    "copy": {
+      "nav": [
+        "Accueil",
+        "Collections",
+        "Produits",
+        "Matières",
+        "Dimensions",
+        "Hôtels et professionnels",
+        "Contact"
+      ],
+      "titles": [
+        "Le repos commence par le linge",
+        "Choisissez votre linge de lit",
+        "Catalogue du linge de lit",
+        "Draps blancs",
+        "Coloris sur demande",
+        "Composez votre parure",
+        "Serviettes pour l’hôtellerie",
+        "Guide pratique des matières",
+        "Comprendre le TENCEL™",
+        "Mesurer pour bien choisir",
+        "Demandes pour hôtels et professionnels",
+        "Livraison, retours et entretien",
+        "Parlons de votre projet",
+        "Le carnet du linge"
+      ],
+      "intro": "Du linge pour des chambres reposantes et un accueil soigné. Parcourez le catalogue et demandez-nous les précisions qui comptent pour vous.",
+      "shop": "Parcourir le catalogue",
+      "enquire": "Préparer une demande",
+      "copy": "Copier les détails de la demande",
+      "copied": "Copié",
+      "email": "Ouvrir la demande par e-mail",
+      "request": "Type de demande",
+      "quote": "Devis",
+      "sample": "Demande d’échantillons",
+      "quantity": "Quantité",
+      "requirements": "Dimensions, quantités, matière souhaitée, destination et délais",
+      "availability": "Les prix enregistrés du catalogue sont en THB. Faites confirmer le prix actuel, l’unité de vente, la disponibilité et les caractéristiques avant commande.",
+      "representative": "Photo commune au catalogue. Faites confirmer l’article exact et sa finition avant commande.",
+      "illustration": "Photo d’ambiance illustrative",
+      "all": "Tous",
+      "filter": "Filtrer les produits",
+      "reset": "Réinitialiser",
+      "results": "articles",
+      "empty": "Aucun article correspondant. Essayez un autre filtre.",
+      "type": "Type d’article",
+      "material": "Matière",
+      "size": "Dimensions",
+      "color": "Coloris",
+      "white": "Blanc",
+      "plain": "Uni",
+      "striped": "Rayé",
+      "price": "Prix (THB)",
+      "details": "Voir les détails",
+      "back": "Retour au catalogue",
+      "next": "Suivant",
+      "previous": "Précédent",
+      "homeText": "Commencez par les dimensions et le motif souhaités. Découvrez les draps blancs unis ou rayés, les pièces à l’unité et les serviettes, puis transmettez-nous votre demande.",
+      "colorText": "Le catalogue actuel présente des articles blancs. Indiquez le coloris, les dimensions et les quantités souhaités afin de vérifier les possibilités. Une demande ne confirme ni le stock ni une fabrication sur commande.",
+      "setText": "Choisissez chaque pièce selon vos besoins, drap-housse, taies et éventuellement housse de couette. Faites confirmer par écrit les articles inclus, les dimensions, les quantités et le prix total avant de commander. La housse est vendue sans garnissage.",
+      "towelText": "Comparez les dimensions avec l’usage et la blanchisserie. Le poids en lb par douzaine correspond à douze serviettes, et non à un grammage en g/m². Confirmez la base de poids, la quantité, l’unité de prix et les dimensions.",
+      "fabricText": "Le coton désigne une fibre, tandis qu’uni et rayé décrivent l’aspect du tissu. Le CVC est un mélange dont les proportions de coton et de polyester doivent être confirmées pour chaque référence. Soft-Tex est une appellation du catalogue qui ne précise pas la composition. Comparez les fiches du fournisseur et, si possible, un échantillon.",
+      "threadText": "La densité de fils repose sur le comptage des fils de chaîne et de trame selon une longueur donnée. Comparez uniquement des unités et des méthodes identiques. Demandez la fiche d’origine du fournisseur.",
+      "tencelText": "TENCEL™ est une marque de Lenzing pour des fibres cellulosiques, dont le Lyocell et le Modal. Le nom de la fibre ne précise ni le mélange, ni le tissage, ni l’entretien du tissu fini. Demandez la fiche du produit. Ces informations générales ne valent pas certification d’un article SlumbaZEN.",
+      "sizesText": "Mesurez la largeur, la longueur et l’épaisseur totale du matelas, surmatelas compris. Comparez ces trois mesures au drap-housse. Le catalogue indique notamment des épaisseurs de 10 et 12 pouces. La compatibilité avec 14 pouces n’est pas générale. Mesurez séparément oreillers, traversins et couettes.",
+      "width": "Largeur",
+      "length": "Longueur",
+      "depth": "Épaisseur du matelas",
+      "b2bText": "Précisez le type d’établissement, le nombre de chambres, les quantités par article, les dimensions des lits, la matière et la destination. Demandez un devis ou des échantillons. Disponibilité, minimum de commande, conditions d’échantillonnage et délais restent à confirmer.",
+      "policyText": "Avant paiement, demandez un devis détaillant transport, éventuelle livraison offerte, délais, conditions particulières et garantie. Faites confirmer par écrit les conditions de retour, les frais et le remboursement. Conservez le devis et signalez tout dommage avec référence et photos.",
+      "contactText": "Utilisez les coordonnées ci-dessous pour un produit ou un devis. Convenez d’une visite ou d’un retrait avant de vous déplacer.",
+      "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Bangrak, Bangkok 10500, Thailand",
+      "map": "Rechercher cette adresse sur Google Maps",
+      "phone": "Appeler",
+      "articles": [
+        "Comment entretenir vos draps ?",
+        "Coton, tissage et densité de fils",
+        "Choisir des serviettes pour les chambres"
+      ],
+      "care": [
+        "Commencez par l’étiquette. Séparez le blanc des couleurs et les draps des fermetures ou crochets pouvant accrocher le tissu. Traitez rapidement les taches avec un produit adapté. Ne mélangez pas les produits d’entretien.",
+        "Adaptez la lessive à la charge et à l’eau, en laissant de la place pour le rinçage. Respectez l’étiquette pour la température, le blanchiment et le séchage. Chaque tissu a ses exigences.",
+        "Séchez complètement avant de plier et rangez dans un endroit propre et sec. Faites tourner le linge, vérifiez ourlets et élastiques et demandez les consignes de l’article choisi."
+      ],
+      "cotton": [
+        "Le coton désigne une fibre. Le tissage décrit l’entrecroisement des fils de chaîne et de trame. Un motif rayé ne prouve ni la composition ni la densité de fils.",
+        "Comparez les fiches avec la même méthode. La densité compte les fils de chaîne et de trame sur une base donnée. L’unité et le comptage des fils retors comptent. Un chiffre plus élevé ne garantit pas la qualité.",
+        "Évaluez ensemble confort, entretien et dimensions. Demandez composition, tissage, mesures et étiquette et examinez un échantillon si possible. Vérifiez séparément draps et taies pour composer une parure."
+      ],
+      "towels": [
+        "Partez de l’usage. Essuyage des mains, bain et rotation des chambres demandent des dimensions et une organisation différentes. Adaptez les serviettes au rangement, aux machines et au séchage.",
+        "Le poids en lb par douzaine concerne douze serviettes. Le GSM est une masse en grammes par mètre carré. Une conversion exige les dimensions et une base de poids confirmée. Ces chiffres ne se comparent pas directement.",
+        "Pour un devis, indiquez dimensions, quantités, usage et destination. Vérifiez si le prix est à la pièce ou à la douzaine et confirmez l’entretien. Testez lavage et séchage sur échantillon si possible."
+      ],
+      "published": "Publié",
+      "notFound": "Page introuvable",
+      "sendNote": "Copiez et vérifiez les détails, puis appelez-nous pour discuter de votre demande. La prise de contact ne vaut pas commande."
+    },
+    "materialComparison": [
+      "Comparer les appellations des matières",
+      "Que précise l’appellation ?",
+      "Un nom de fibre. Vérifiez la composition du produit fini.",
+      "Un mélange coton-polyester. Confirmez les proportions exactes.",
+      "Une appellation du catalogue. La composition doit être confirmée séparément.",
+      "Une marque couvrant le Lyocell et le Modal. Vérifiez la fibre et les proportions du mélange."
+    ],
+    "shopping": {
+      "finder": "Trouvez votre linge de lit",
+      "finderIntro": "Commencez par les mesures connues. Comparez les articles et faites confirmer les autres caractéristiques avant de commander.",
+      "width": "Largeur nominale du matelas",
+      "depth": "Épaisseur matelas et surmatelas (cm)",
+      "family": "Famille de matières",
+      "finish": "Aspect",
+      "any": "Indifférent",
+      "show": "Rechercher des possibilités",
+      "match": "Articles du catalogue",
+      "matchNote": "Ces articles sont des possibilités à vérifier. Longueur du matelas, dimensions finies et tolérances de fabrication restent à confirmer.",
+      "noMatch": "Aucun article ne correspond à ces critères. Modifiez votre sélection ou transmettez vos mesures dans une demande.",
+      "compare": "Comparer",
+      "selected": "Sélectionné",
+      "remove": "Retirer",
+      "clear": "Tout effacer",
+      "compareTitle": "Votre comparaison",
+      "compareIntro": "Comparez jusqu’à trois articles sur les mêmes critères. Les caractéristiques absentes restent à confirmer.",
+      "limit": "Vous pouvez comparer trois articles au maximum. Retirez-en un pour en ajouter un autre.",
+      "close": "Fermer",
+      "quoteSelected": "Préparer une demande pour ces articles",
+      "recentClear": "Effacer les articles récemment consultés",
+      "sessionNote": "Votre sélection est conservée dans cet onglet pour la session. Vous pouvez l’effacer à tout moment.",
+      "property": "Type d’établissement",
+      "rooms": "Nombre de chambres",
+      "destination": "Adresse de livraison",
+      "timing": "Date de livraison souhaitée",
+      "dimensions": "Dimensions et caractéristiques souhaitées",
+      "optional": "Facultatif",
+      "hotel": "Hôtel",
+      "resort": "Complexe hôtelier",
+      "apartment": "Appartement avec services",
+      "home": "Accueil",
+      "other": "Autre",
+      "choose": "Choisir",
+      "search": "Rechercher dans le catalogue",
+      "searchPlaceholder": "Référence ou nom du produit",
+      "clearDraft": "Effacer le brouillon",
+      "draftNote": "Vérifiez ou copiez votre message, puis envoyez votre demande avec le formulaire ci-dessous. Une demande ne vaut pas commande.",
+      "selection": "Articles sélectionnés",
+      "quantityError": "Saisissez un nombre entier entre 1 et 1 000 000.",
+      "copyError": "La copie a échoué. Sélectionnez et copiez le message ci-dessous.",
+      "heroKicker": "Le confort en toute sérénité",
+      "heroTitle": "Faites place au repos.",
+      "heroIntro": "Du linge pour votre chambre et les lieux où vous accueillez vos hôtes. Découvrez les détails qui vous aideront à choisir.",
+      "heroShop": "Découvrir la collection",
+      "heroHotel": "Pour les hôtels et hébergements",
+      "heroAlt": "Chambre illustrative au linge ivoire dans une douce lumière matinale",
+      "finderAlt": "Échantillons pliés de linge avec un mètre ruban, vue illustrative",
+      "widthMatch": "La largeur catalogue correspond à votre sélection",
+      "depthMatch": "L’épaisseur indiquée couvre la mesure saisie",
+      "category": "Type d’article",
+      "viewAll": "Voir tous les résultats",
+      "confirmed": "Vérifier les détails",
+      "prepare": "Préparer votre demande",
+      "emptyCompare": "Choisissez des articles du catalogue pour les comparer.",
+      "fitNote": "Mesurez largeur, longueur et épaisseur, surmatelas compris. Les noms de tailles régionaux ne suffisent pas à établir la compatibilité.",
+      "finderLength": "Longueur du matelas (cm)",
+      "finderLengthNote": "Cette longueur sera transmise avec la demande. Faites confirmer la longueur réelle du drap avant commande.",
+      "comparisonScroll": "Faites défiler horizontalement pour voir les autres articles."
+    },
+    "spec": {
+      "specs": "Caractéristiques du produit",
+      "recommendation": "À vérifier pour cet article",
+      "width": "Largeur",
+      "length": "Longueur",
+      "nominal": "Largeur nominale du matelas",
+      "fit": "Épaisseur de matelas indiquée",
+      "size": "Dimensions indiquées au catalogue",
+      "thread": "Densité de fils",
+      "threadPending": "Demandez au fournisseur le nombre de fils par pouce et la méthode de comptage avant commande.",
+      "weight": "Poids indiqué",
+      "weightPending": "Confirmez si ce poids concerne une douzaine de douze serviettes ou une autre unité. Il ne s’agit pas d’un grammage en g/m².",
+      "confirm": "À confirmer",
+      "inch": "pouces",
+      "cm": "cm",
+      "lb": "lb",
+      "care": "Conseils d’entretien",
+      "careText": "Respectez l’étiquette pour le programme, la température et le séchage. Vérifiez la compatibilité avec la blanchisserie de l’hôtel.",
+      "contents": "Contenu et quantité vendue",
+      "pack": "Cette page décrit un type d’article. Faites confirmer la quantité par conditionnement et chaque pièce incluse dans le devis.",
+      "questions": "Questions avant de choisir",
+      "qSize": "Quelles sont les dimensions de cet article ?",
+      "qCount": "La base de densité ou de poids est-elle confirmée ?",
+      "qSet": "Que comprend le prix et comment commander ?",
+      "pillow": "Vérifiez la fermeture et les dimensions de l’oreiller avant de choisir.",
+      "bolster": "Vérifiez si les dimensions sont mesurées à plat ou correspondent à une circonférence. Ne les considérez pas comme un diamètre.",
+      "related": "Comparer des articles similaires",
+      "viewImage": "Agrandir la photo",
+      "close": "Fermer la photo",
+      "guide": "Sur cette page",
+      "top": "Retour en haut",
+      "recent": "Consultés récemment"
+    },
+    "catalogue": {
+      "price": "Prix catalogue",
+      "salesUnit": "Unité de vente",
+      "salesPending": "Vérifiez si le prix est à la pièce, au conditionnement ou à la douzaine.",
+      "note": "Points à confirmer",
+      "pillowNote": "Le catalogue indique 20 × 30 × 6 pouces. Faites préciser à quoi correspondent les 6 pouces avant de choisir un oreiller.",
+      "fittedNote": "La taille nominale désigne la largeur du matelas. Mesurez longueur et épaisseur totale, surmatelas compris, puis confirmez les dimensions finies du drap.",
+      "countBasis": "Les valeurs proviennent du catalogue, avec une unité par pouce carré confirmée par le propriétaire. Demandez la méthode du fournisseur pour comparer les articles."
+    },
+    "delivery": [
+      "Envoyez votre demande",
+      "Votre nom",
+      "Votre e-mail pour la réponse",
+      "Envoyer la demande",
+      "Envoi en cours…",
+      "Votre demande a été reçue. Disponibilité, prix et délais restent à confirmer. Ce message ne confirme pas une commande.",
+      "La réception n’a pas pu être confirmée. Vos informations sont conservées ici. Réessayez ou copiez le message pour nous contacter.",
+      "Nous utilisons vos coordonnées et vos besoins pour répondre à cette demande. Le message est traité et conservé par notre hébergeur Netlify. Évitez toute information sensible.",
+      "Renseignez correctement les quantités ci-dessus avant l’envoi.",
+      "Retour à SlumbaZEN",
+      "Continuer la visite"
+    ],
+    "photography": {
+      "short": "Mise en scène illustrative",
+      "detail": "Mise en scène illustrative, et non photo de cette référence exacte. Comparez selon les caractéristiques indiquées."
+    }
+  },
+  "productImageNotes": {
+    "FS-S35-ST370P-001": "Illustration pour la référence FS-S35-ST370P-001. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-S35-ST370S-002": "Illustration pour la référence FS-S35-ST370S-002. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-S35-C260S-003": "Illustration pour la référence FS-S35-C260S-003. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-S35-C230P-004": "Illustration pour la référence FS-S35-C230P-004. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-S35-C260P-005": "Illustration pour la référence FS-S35-C260P-005. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-S35-C260S-006": "Illustration pour la référence FS-S35-C260S-006. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-S35-C310P-007": "Illustration pour la référence FS-S35-C310P-007. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-S35-C310S-008": "Illustration pour la référence FS-S35-C310S-008. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-S35-CVC50-195P-009": "Illustration pour la référence FS-S35-CVC50-195P-009. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-S35-CVC60-260S-010": "Illustration pour la référence FS-S35-CVC60-260S-010. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-Q50-ST370P-011": "Illustration pour la référence FS-Q50-ST370P-011. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-Q50-ST370S-012": "Illustration pour la référence FS-Q50-ST370S-012. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-Q50-C260S-013": "Illustration pour la référence FS-Q50-C260S-013. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-Q50-C230P-014": "Illustration pour la référence FS-Q50-C230P-014. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-Q50-C260P-015": "Illustration pour la référence FS-Q50-C260P-015. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-Q50-C260S-016": "Illustration pour la référence FS-Q50-C260S-016. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-Q50-C310P-017": "Illustration pour la référence FS-Q50-C310P-017. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-Q50-C310S-018": "Illustration pour la référence FS-Q50-C310S-018. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-Q50-CVC50-195P-019": "Illustration pour la référence FS-Q50-CVC50-195P-019. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-Q50-CVC60-260S-020": "Illustration pour la référence FS-Q50-CVC60-260S-020. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-K60-ST370P-021": "Illustration pour la référence FS-K60-ST370P-021. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-K60-ST370S-022": "Illustration pour la référence FS-K60-ST370S-022. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-K60-C260S-023": "Illustration pour la référence FS-K60-C260S-023. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-K60-C230P-024": "Illustration pour la référence FS-K60-C230P-024. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-K60-C260P-025": "Illustration pour la référence FS-K60-C260P-025. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-K60-C260S-026": "Illustration pour la référence FS-K60-C260S-026. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-K60-C310P-027": "Illustration pour la référence FS-K60-C310P-027. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-K60-C310S-028": "Illustration pour la référence FS-K60-C310S-028. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-K60-CVC50-195P-029": "Illustration pour la référence FS-K60-CVC50-195P-029. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FS-K60-CVC60-260S-030": "Illustration pour la référence FS-K60-CVC60-260S-030. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-S35-ST370P-031": "Illustration pour la référence FL-S35-ST370P-031. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-K60-CVC60-260S-090": "Illustration pour la référence DC-K60-CVC60-260S-090. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "PC-STD-ST370P-091": "Illustration pour la référence PC-STD-ST370P-091. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "PC-STD-ST370S-092": "Illustration pour la référence PC-STD-ST370S-092. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "PC-STD-C260S-093": "Illustration pour la référence PC-STD-C260S-093. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "PC-STD-C230P-094": "Illustration pour la référence PC-STD-C230P-094. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "PC-STD-C260P-095": "Illustration pour la référence PC-STD-C260P-095. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "PC-STD-C260S-096": "Illustration pour la référence PC-STD-C260S-096. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "PC-STD-C310P-097": "Illustration pour la référence PC-STD-C310P-097. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "PC-STD-C310S-098": "Illustration pour la référence PC-STD-C310S-098. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "PC-STD-CVC50-195P-099": "Illustration pour la référence PC-STD-CVC50-195P-099. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "PC-STD-CVC60-260S-100": "Illustration pour la référence PC-STD-CVC60-260S-100. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-S35-ST370S-101": "Illustration pour la référence FL-S35-ST370S-101. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-S35-C260S-102": "Illustration pour la référence FL-S35-C260S-102. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-S35-C230P-103": "Illustration pour la référence FL-S35-C230P-103. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-S35-C260P-104": "Illustration pour la référence FL-S35-C260P-104. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-S35-C260S-105": "Illustration pour la référence FL-S35-C260S-105. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-S35-C310P-106": "Illustration pour la référence FL-S35-C310P-106. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-S35-C310S-107": "Illustration pour la référence FL-S35-C310S-107. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-S35-CVC50P-108": "Illustration pour la référence FL-S35-CVC50P-108. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-S35-CVC60S-109": "Illustration pour la référence FL-S35-CVC60S-109. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-Q50-ST370P-110": "Illustration pour la référence FL-Q50-ST370P-110. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-Q50-ST370S-111": "Illustration pour la référence FL-Q50-ST370S-111. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-Q50-C260S-112": "Illustration pour la référence FL-Q50-C260S-112. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-Q50-C230P-113": "Illustration pour la référence FL-Q50-C230P-113. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-Q50-C260P-114": "Illustration pour la référence FL-Q50-C260P-114. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-Q50-C260S-115": "Illustration pour la référence FL-Q50-C260S-115. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-Q50-C310P-116": "Illustration pour la référence FL-Q50-C310P-116. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-Q50-C310S-117": "Illustration pour la référence FL-Q50-C310S-117. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-Q50-CVC50P-118": "Illustration pour la référence FL-Q50-CVC50P-118. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-Q50-CVC60S-119": "Illustration pour la référence FL-Q50-CVC60S-119. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-K60-ST370P-120": "Illustration pour la référence FL-K60-ST370P-120. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-K60-ST370S-121": "Illustration pour la référence FL-K60-ST370S-121. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-K60-C260S-122": "Illustration pour la référence FL-K60-C260S-122. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-K60-C230P-123": "Illustration pour la référence FL-K60-C230P-123. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-K60-C260P-124": "Illustration pour la référence FL-K60-C260P-124. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-K60-C260S-125": "Illustration pour la référence FL-K60-C260S-125. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-K60-C310P-126": "Illustration pour la référence FL-K60-C310P-126. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-K60-C310S-127": "Illustration pour la référence FL-K60-C310S-127. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-K60-CVC50P-128": "Illustration pour la référence FL-K60-CVC50P-128. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "FL-K60-CVC60S-129": "Illustration pour la référence FL-K60-CVC60S-129. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-S35-ST370P-130": "Illustration pour la référence DC-S35-ST370P-130. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-S35-ST370S-131": "Illustration pour la référence DC-S35-ST370S-131. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-S35-C260S-132": "Illustration pour la référence DC-S35-C260S-132. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-S35-C230P-133": "Illustration pour la référence DC-S35-C230P-133. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-S35-C260P-134": "Illustration pour la référence DC-S35-C260P-134. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-S35-C260S-135": "Illustration pour la référence DC-S35-C260S-135. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-S35-C310P-136": "Illustration pour la référence DC-S35-C310P-136. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-S35-C310S-137": "Illustration pour la référence DC-S35-C310S-137. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-S35-CVC50P-138": "Illustration pour la référence DC-S35-CVC50P-138. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-S35-CVC60S-139": "Illustration pour la référence DC-S35-CVC60S-139. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-Q50-ST370P-140": "Illustration pour la référence DC-Q50-ST370P-140. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-Q50-ST370S-141": "Illustration pour la référence DC-Q50-ST370S-141. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-Q50-C260S-142": "Illustration pour la référence DC-Q50-C260S-142. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-Q50-C230P-143": "Illustration pour la référence DC-Q50-C230P-143. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-Q50-C260P-144": "Illustration pour la référence DC-Q50-C260P-144. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-Q50-C260S-145": "Illustration pour la référence DC-Q50-C260S-145. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-Q50-C310P-146": "Illustration pour la référence DC-Q50-C310P-146. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-Q50-C310S-147": "Illustration pour la référence DC-Q50-C310S-147. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-Q50-CVC50P-148": "Illustration pour la référence DC-Q50-CVC50P-148. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-Q50-CVC60S-149": "Illustration pour la référence DC-Q50-CVC60S-149. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-K60-ST370P-150": "Illustration pour la référence DC-K60-ST370P-150. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-K60-ST370S-151": "Illustration pour la référence DC-K60-ST370S-151. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-K60-C260S-152": "Illustration pour la référence DC-K60-C260S-152. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-K60-C230P-153": "Illustration pour la référence DC-K60-C230P-153. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-K60-C260P-154": "Illustration pour la référence DC-K60-C260P-154. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-K60-C260S-155": "Illustration pour la référence DC-K60-C260S-155. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-K60-C310P-156": "Illustration pour la référence DC-K60-C310P-156. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-K60-C310S-157": "Illustration pour la référence DC-K60-C310S-157. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "DC-K60-CVC50P-158": "Illustration pour la référence DC-K60-CVC50P-158. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "TWL-STD-12LBS-WHT-01": "Illustration pour la référence TWL-STD-12LBS-WHT-01. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "TWL-MED-14LBS-WHT-02": "Illustration pour la référence TWL-MED-14LBS-WHT-02. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "TWL-LRG-16LBS-WHT-03": "Illustration pour la référence TWL-LRG-16LBS-WHT-03. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "TWL-LUX-18LBS-WHT-04": "Illustration pour la référence TWL-LUX-18LBS-WHT-04. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "BC-C100-406S-01": "Illustration pour la référence BC-C100-406S-01. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
+    "BC-CAD-500S-02": "Illustration pour la référence BC-CAD-500S-02. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis."
+  },
+  "paginationCopy": {
+    "page": "Page",
+    "label": "Page {page}"
+  },
+  "referenceSources": {
+    "title": "Sources et lectures complémentaires",
+    "note": "Ces informations générales portent sur les fibres et les méthodes d’essai. Vérifiez la composition et les éventuelles certifications de l’article dans la documentation du fournisseur."
+  }
+}

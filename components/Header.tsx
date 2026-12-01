@@ -22,11 +22,22 @@ const Header: React.FC = () => {
   const languages = [
     { code: 'th', label: 'TH', name: 'ไทย' },
     { code: 'en', label: 'EN', name: 'English' },
-    { code: 'zh', label: 'CN', name: '中文' },
+    { code: 'zh', label: 'CN', name: '简体中文' },
+    { code: 'zh-hant', label: '繁', name: '繁體中文' },
     { code: 'ar', label: 'AR', name: 'العربية' },
-    { code: 'hi', label: 'HI', name: 'हिन्दी' }
+    { code: 'hi', label: 'HI', name: 'हिन्दी' },
+    { code: 'nl', label: 'NL', name: 'Nederlands' },
+    { code: 'fr', label: 'FR', name: 'Français' },
+    { code: 'lo', label: 'LO', name: 'ລາວ' },
+    { code: 'vi', label: 'VI', name: 'Tiếng Việt' },
+    { code: 'de', label: 'DE', name: 'Deutsch' },
+    { code: 'ja', label: 'JA', name: '日本語' },
+    { code: 'ko', label: 'KO', name: '한국어' },
+    { code: 'id', label: 'ID', name: 'Bahasa Indonesia' },
+    { code: 'ms', label: 'MS', name: 'Bahasa Melayu' },
+    { code: 'es', label: 'ES', name: 'Español' }
   ];
-  const currentLanguage = languages.find(lang => i18n.language.startsWith(lang.code)) || languages[1];
+  const currentLanguage = languages.find(lang => i18n.language.toLowerCase() === lang.code) || languages[1];
 
 
   // Menu Data
@@ -65,20 +76,19 @@ const Header: React.FC = () => {
     setOpenDropdown(prev => (prev === id ? null : id));
   };
   
+  const [languageError,setLanguageError]=useState(false);
   const languageRequest=useRef(0);
   const changeLanguage = async (lng: string) => {
     const request=++languageRequest.current;
-    await loadLocale(lng);
+    setLanguageError(false);
+    try{await loadLocale(lng)}catch{if(request===languageRequest.current)setLanguageError(true);return;}
     if(request!==languageRequest.current)return;
     try{window.localStorage.setItem('i18nextLng',lng)}catch{}
     closeMenus();
-    const currentPath = location.pathname; // e.g. /en/contact
-    const pathParts = currentPath.split('/'); // e.g. ["", "en", "contact"]
-    pathParts[1] = lng;
-    const newPath = pathParts.join('/');
-    navigate(newPath + location.search + location.hash);
+    navigate(languagePath(lng));
   };
 
+  const languagePath=(lng:string)=>{const parts=location.pathname.split('/');parts[1]=lng;return parts.join('/').replace(/\/?$/, '/')+location.search+location.hash;};
   useEffect(()=>{const onKey=(e:KeyboardEvent)=>{if(e.key==='Escape')closeMenus()};document.addEventListener('keydown',onKey);return()=>document.removeEventListener('keydown',onKey)},[]);
   // Effects
   useEffect(() => {
@@ -163,7 +173,7 @@ const Header: React.FC = () => {
               <img src="/assets/slumbazen-wordmark-360.webp" srcSet="/assets/slumbazen-wordmark-360.webp 360w, /assets/slumbazen-wordmark-720.webp 720w" sizes="(max-width:420px) 145px, 180px" alt="Slumba ZEN" width={1997} height={788} className="brand-wordmark" />
             </Link>
 
-            <nav className="hidden min-[1440px]:flex items-center space-x-2 rtl:space-x-reverse" aria-label={t('nav.mainNavigation')}>
+            <nav className="desktop-site-nav hidden min-[1440px]:flex items-center" aria-label={t('nav.mainNavigation')}>
               {navItems.map((item) => {
                 const itemPath = item.to === '/' ? langPrefix : `${langPrefix}${item.to}`;
                 const isActive = (item.to && activePath === itemPath) || 
@@ -199,7 +209,6 @@ const Header: React.FC = () => {
                   onClick={() => setIsLangDropdownOpen(!isLangDropdownOpen)}
                   className="flex items-center justify-center px-3 py-2 text-sm font-bold text-neutral-700 bg-transparent hover:bg-brand-secondary/70 rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-brand-primary/50"
                   id="language-menu-button"
-                  aria-haspopup="true"
                   aria-expanded={isLangDropdownOpen}
                   aria-label={`${currentLanguage.label} · ${t('nav.languageSwitcher')}`}
                 >
@@ -208,29 +217,31 @@ const Header: React.FC = () => {
                   <svg className={`h-4 w-4 transform transition-transform duration-200 ${isLangDropdownOpen ? 'rotate-180' : ''}`} fill="currentColor" viewBox="0 0 20 20"><path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" /></svg>
                 </button>
                 <div
-                    className={`absolute end-0 mt-3 w-52 rounded-xl shadow-2xl bg-white/80 backdrop-blur-lg ring-1 ring-black ring-opacity-5 p-2.5 z-20 transition-all duration-300 ease-in-out transform
+                    className={`language-options absolute end-0 mt-3 w-52 rounded-xl shadow-2xl bg-white/80 backdrop-blur-lg ring-1 ring-black ring-opacity-5 p-2.5 z-20 transition-all duration-300 ease-in-out transform
                                 ${isLangDropdownOpen ? 'opacity-100 scale-100' : 'opacity-0 scale-95 pointer-events-none'}`}
                     inert={!isLangDropdownOpen}
                     aria-hidden={!isLangDropdownOpen}
-                    role="menu"
-                    aria-orientation="vertical"
+                    role="group"
                     aria-labelledby="language-menu-button"
                 >
-                    <div className="py-1" role="none">
+                    {languageError&&<p role="alert">{t('nav.languageError')}</p>}
+                    <div className="py-1">
                         {languages.map((lang) => (
-                            <button
+                            <Link
                                 key={lang.code}
-                                onClick={() => changeLanguage(lang.code)}
+                                to={languagePath(lang.code)}
+                                lang={lang.code==='zh'?'zh-Hans':lang.code==='zh-hant'?'zh-Hant':lang.code}
+                                onClick={event=>{if(event.button||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();void changeLanguage(lang.code);}}
                                 className={`flex items-center w-full text-start px-4 py-2.5 rounded-lg text-sm font-medium transition-colors
-                                            ${i18n.language.startsWith(lang.code)
+                                            ${currentLanguage.code === lang.code
                                                 ? 'bg-brand-dark text-white'
                                                 : 'text-neutral-700 hover:bg-brand-secondary/70'
                                             }`}
-                                role="menuitem"
+                                aria-current={currentLanguage.code===lang.code?'page':undefined}
                             >
                                 {lang.name}
                                 <span className="ms-auto text-xs opacity-70 font-sans">{lang.label}</span>
-                            </button>
+                            </Link>
                         ))}
                     </div>
                 </div>

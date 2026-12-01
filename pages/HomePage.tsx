@@ -1,3 +1,5 @@
+import {homeEducationImage} from '../homeEducationImages';
+import {localeDictionary} from '../localeResources';
 import {shoppingCopy} from '../shoppingCopy';
 import React, { useMemo } from 'react';
 import { Link } from 'react-router-dom';
@@ -10,7 +12,7 @@ import { homeHero } from '../homeHero';
 
 const HeroSection: React.FC = () => {
  const {i18n,t}=useTranslation();const lang=i18n.language;const w=shoppingCopy[lang]||shoppingCopy.en;
- return <section className="editorial-hero" id="welcome"><div className="editorial-hero-copy"><p className="eyebrow">{w.heroKicker}</p><h1>{w.heroTitle}</h1><p className="hero-intro">{w.heroIntro}</p><div className="actions"><Link className="button" to={`/${lang}/collections/`}>{w.heroShop} →</Link><Link className="hero-hotel" to={`/${lang}/hotels/`}>{w.heroHotel} ↗</Link></div><Link className="hero-finder" to={`/${lang}/bedding-finder/`}>{w.finder} <span aria-hidden="true">→</span></Link></div><figure className="editorial-hero-image"><img {...homeHero} alt={w.heroAlt} width={1200} height={800} fetchPriority="high"/><figcaption>{t('restoration.illustration', {defaultValue:({en:'Illustrative setting',th:'ภาพบรรยากาศจำลอง',zh:'示意场景',ar:'مشهد توضيحي',hi:'सांकेतिक दृश्य'} as Record<string,string>)[lang]})}</figcaption></figure></section>;
+ return <section className="editorial-hero" id="welcome"><div className="editorial-hero-copy"><p className="eyebrow">{w.heroKicker}</p><h1>{w.heroTitle}</h1><p className="hero-intro">{w.heroIntro}</p><div className="actions"><Link className="button" to={`/${lang}/collections/`}>{w.heroShop} →</Link><Link className="hero-hotel" to={`/${lang}/hotels/`}>{w.heroHotel} ↗</Link></div><Link className="hero-finder" to={`/${lang}/bedding-finder/`}>{w.finder} <span aria-hidden="true">→</span></Link></div><figure className="editorial-hero-image"><img {...homeHero} alt={w.heroAlt} width={1200} height={800} fetchPriority="high"/><figcaption>{t('restoration.illustration', {defaultValue:localeDictionary(lang)._site?.ui?.heroCaption||({en:'Illustrative setting',th:'ภาพบรรยากาศจำลอง',zh:'示意场景',ar:'مشهد توضيحي',hi:'सांकेतिक दृश्य',nl:'Sfeerbeeld',fr:'Mise en scène illustrative',lo:'ພາບປະກອບບັນຍາກາດ',vi:'Ảnh minh họa không gian'} as Record<string,string>)[lang]})}</figcaption></figure></section>;
 };
 
 const imageDimensions: Record<string, number[]> = dimensions;
@@ -94,7 +96,7 @@ const BrandStorySection: React.FC = () => {
                         </ul>
                     </div>
                     <div className="order-1 md:order-2 rounded-2xl overflow-hidden shadow-2xl aspect-[4/3] p-0.5 bg-brand-gold">
-                       <img src="/assets/restored-c4d60195df9d.webp" alt={t('homePage.brandStory.quality_title')} loading="lazy" className="w-full h-full object-cover rounded-xl"/>
+                       <img src="/assets/restored-c4d60195df9d.webp" width={1280} height={762} alt={t('homePage.brandStory.quality_title')} loading="lazy" className="w-full h-full object-cover rounded-xl"/>
                     </div>
                 </div>
             </div>
@@ -128,15 +130,16 @@ const SummarizedWhyUsSection: React.FC = () => {
         </div>
         <div className="max-w-7xl mx-auto mt-16">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {whyUsItems.map(item => (
-              <div key={item.titleKey} className="bg-brand-light/70 p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
-                <h4 className="text-2xl font-semibold text-brand-primary mb-4">{t(item.titleKey)}</h4>
+            {whyUsItems.map((item,index) => {const image=homeEducationImage(index,i18n.language);return (
+              <div key={item.titleKey} className="why-us-card bg-brand-light/70 p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
+                <figure className="why-us-image"><img src={image.src} srcSet={image.srcSet} sizes="(max-width:767px) calc(100vw - 112px), (max-width:1279px) calc((100vw - 208px)/2), 520px" width={1600} height={960} loading="lazy" decoding="async" alt={image.alt} title={image.title}/><figcaption>{t('homePage.whyUs.imageCaption')}</figcaption></figure>
+                <h3 className="text-2xl font-semibold text-brand-primary mb-4">{t(item.titleKey)}</h3>
                 <div className="text-neutral-700 text-base mb-5 prose max-w-none prose-p:my-2" dangerouslySetInnerHTML={{ __html: t(item.descriptionKey) }}></div>
-                <Button to={`${langPrefix}${item.linkTo}`} variant="link" size="small" className="!px-0">
+                <Button to={`${langPrefix}${item.linkTo}`} variant="link" size="small" className="!px-0 mt-auto">
                   {t(item.linkTextKey)} &rarr;
                 </Button>
               </div>
-            ))}
+            );})}
           </div>
           <div className="text-center mt-16">
             <Button to={`${langPrefix}/materials`} variant="outline" size="medium">

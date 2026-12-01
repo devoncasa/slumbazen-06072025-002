@@ -48,6 +48,8 @@ export default function Enquiry({c,lang,p}:{c:any,lang:string,p?:Product|null}){
   navigate({pathname:location.pathname,search:params.toString(),hash:location.hash},{replace:true});
  }
 
+ const selectionKey=draft.items.join(',');
+ useEffect(()=>{const announce=()=>window.dispatchEvent(new window.CustomEvent('slumbazen:selection-context',{detail:{pathname:location.pathname,source:'enquiry',ids:draft.items}}));announce();window.addEventListener('slumbazen:context-request',announce);return()=>window.removeEventListener('slumbazen:context-request',announce)},[selectionKey,location.pathname]);
  const selected=draft.items.map(id=>products.find(x=>x.id===id)!).filter(Boolean);const valid=(selected.length?selected.every(x=>validQuantity(draft.quantities[x.id]??'1')):validQuantity(draft.quantity))&&(!draft.rooms||validQuantity(draft.rooms));
  const describe=(item:Product,q:string)=>[
   ...productSpecificationRows(item,lang).map(([label,value])=>`${label}: ${value}`),

@@ -10,6 +10,7 @@ import {renderToString} from 'react-dom/server';
 import {MemoryRouter} from 'react-router-dom';
 import fs from 'node:fs';
 import path from 'node:path';
+import {cataloguePagePaths} from '../cataloguePages';
 import {SiteRoutes,paths,articleSlugs,origin} from '../App';
 import {languages} from '../content';
 import {products} from '../products';
@@ -44,7 +45,7 @@ const analytics = measurementId && process.env.CONTEXT === 'production' ? `<scri
   const debug = qa ? {debug_mode: true} : {};
   const pageLanguage = () => {
     const lang = location.pathname.split('/')[1];
-    return ['th', 'en', 'zh', 'ar', 'hi'].includes(lang) ? lang : 'en';
+    return ['th', 'en', 'zh', 'ar', 'hi', 'nl', 'fr', 'lo', 'vi', 'de', 'ja', 'ko', 'id', 'ms', 'es', 'zh-hant'].includes(lang) ? lang : 'en';
   };
   const dataLayer = window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
@@ -53,7 +54,7 @@ const analytics = measurementId && process.env.CONTEXT === 'production' ? `<scri
   gtag('js', new Date());
   gtag('config', id, {...debug, send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false});
   window.slumbazenTrackLead = (language) => {
-    if (!['th', 'en', 'zh', 'ar', 'hi'].includes(language)) return;
+    if (!['th', 'en', 'zh', 'ar', 'hi', 'nl', 'fr', 'lo', 'vi', 'de', 'ja', 'ko', 'id', 'ms', 'es', 'zh-hant'].includes(language)) return;
     gtag('event', 'generate_lead', {
       ...debug, send_to: id, form_id: 'slumbazen-enquiry', content_language: language,
       page_location: location.origin + location.pathname,
@@ -108,7 +109,7 @@ function routePreloads(route: string, lang: string) {
 const homeTemplate = template.replace(/<link rel="stylesheet"[^>]*href="\/([^"]+)"[^>]*>/g, (tag, file: string) =>
   manifest['index.html']?.css?.includes(file) ? `<style>${fs.readFileSync(path.join('dist', file), 'utf8')}</style>` : tag
 );
-const routes=[...paths,...articleSlugs.map(s=>'blog/'+s),...products.map(p=>'product/'+p.id.toLowerCase())];
+const routes=[...paths,...cataloguePagePaths,...articleSlugs.map(s=>'blog/'+s),...products.map(p=>'product/'+p.id.toLowerCase())];
 const escape=(s:string)=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 const map=[];
 const preview=!!process.env.CONTEXT&&process.env.CONTEXT!=='production';
@@ -148,7 +149,7 @@ if(process.env.CONTEXT&&process.env.CONTEXT!=='production')fs.writeFileSync('dis
 const rootTemplate = template
   .replace(/<script type="module"[^>]*><\/script>/g, '')
   .replace(/<link rel="(?:modulepreload|stylesheet)"[^>]*>/g, '');
-fs.writeFileSync('dist/index.html',rootTemplate.replace('</head>',`<meta name="robots" content="noindex, follow"><script>${homeEntry}</script></head>`).replace('<div id="root"></div>', '<div id="root"><nav aria-label="Choose language">'+languages.map(l=>`<a href="/${l}/" lang="${languageTag(l)}">${({th:'ภาษาไทย',en:'English',zh:'简体中文',ar:'العربية',hi:'हिन्दी'} as Record<string,string>)[l]}</a>`).join(' · ')+'</nav></div>'));
+fs.writeFileSync('dist/index.html',rootTemplate.replace('</head>',`<meta name="robots" content="noindex, follow"><script>${homeEntry}</script></head>`).replace('<div id="root"></div>', '<div id="root"><nav aria-label="Choose language">'+languages.map(l=>`<a href="/${l}/" lang="${languageTag(l)}">${({th:'ภาษาไทย',en:'English',zh:'简体中文',ar:'العربية',hi:'हिन्दी',nl:'Nederlands',fr:'Français',lo:'ລາວ',vi:'Tiếng Việt',de:'Deutsch',ja:'日本語',ko:'한국어',id:'Bahasa Indonesia',ms:'Bahasa Melayu',es:'Español','zh-hant':'繁體中文'} as Record<string,string>)[l]}</a>`).join(' · ')+'</nav></div>'));
 fs.writeFileSync('dist/404.html',template.replace('</head>','<meta name="robots" content="noindex, follow"></head>').replace('<div id="root"></div>','<div id="root"><h1>404 · SlumbaZEN</h1><a href="/th">SlumbaZEN</a></div>'));
 console.log(`Prerendered ${routes.length*languages.length} localized routes.`);
 

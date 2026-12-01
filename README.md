@@ -336,3 +336,62 @@ the existing page-view tracking and form delivery remain independent.
 
 ### Analytics QA and owner opt-out
 Production-only analytics supports `?ga_debug=1` for a tab-scoped QA session. Clear it with `?ga_debug=0`. Ordinary visits omit debug_mode. Use `?analytics=off` once per browser/device to persist an owner opt-out; `?analytics=on` reverses it. DNT, GPC and the GA disable flag suppress collection. Storage denial does not break the website. Pageviews include the route language; confirmed form submissions retain their validated form language. Personal form contents are not sent to GA4. Netlify Forms email notifications are configured separately in project Forms settings. Revert this commit to roll back these optional QA/owner controls.
+
+## Dutch and French
+
+The Dutch (/nl/) and French (/fr/) versions cover the same 124 routes per
+language as the existing catalogue. Each translation.json includes a _site
+section for catalogue, comparison, enquiry and specification text. These
+dictionaries load with the selected language, outside the shared entry bundle.
+
+Use language-only hreflang codes nl and fr for Dutch and French readers across
+countries. Keep catalogue inches and feet identifiable and show verified metric
+conversions where available. Thread counts remain per square inch, including
+in French. They must not be relabelled as fils/cm². Product reference, quantity,
+price currency and treatment claims follow the existing catalogue.
+
+The metadata graph connects localized pages, products, breadcrumbs, the website
+and the Bangkok organization. Materials FAQ schema uses the visible translated
+questions and answers. There are no new environment variables. Run npm run check
+and npm run check:release-artifact before release. To undo this release, revert
+the localization commit and let Netlify rebuild the verified correction.
+
+### Sixteen localized versions and revised catalogue prices
+
+The `/lo/`, `/vi/`, `/de/`, `/ja/`, `/ko/`, `/id/`, `/ms/`, `/es/` and
+`/zh-hant/` versions join Thai, English, Simplified Chinese, Arabic, Hindi,
+Dutch and French. All 16 versions retain the same 124 routes and 106 SKU IDs.
+Traditional Chinese uses `zh-Hant` in HTML/hreflang and `/zh-hant/` in URLs;
+explicit URLs take precedence over saved/browser preferences. Taiwan/Hong Kong
+browser preferences resolve to this script version. Japanese, Korean,
+Traditional Chinese and Lao load their matching Noto families; Vietnamese uses
+the local Sarabun Vietnamese subset. The language menu scrolls vertically.
+
+All 106 published catalogue price literals were increased by the owner-approved
+85% on 1 December 2026, using decimal arithmetic and two-decimal THB output.
+`docs/catalogue-price-update-2026-12-01.csv` records the previous and revised
+values for review. No markup calculator is shipped in the client. Sales units,
+shipping, taxes, stock and quotation confirmation requirements remain as stated.
+Revert the price changes and formatter together to roll back this revision.
+
+The four homepage fabric cards use generated hotel-room illustrations, with
+5:3 responsive WebP files, translated image titles/alt/descriptions and
+ImageObject metadata. The illustrations do not verify fibre composition,
+certification or a particular SKU. Their originals are retained separately;
+`asset-source/home-*.json` restores the optimized website variants during build.
+
+The 16-version audit found unrestricted Sarabun subset declarations. The
+replacement weight stylesheets include Unicode ranges, allowing browsers to
+select matching Thai, Vietnamese, Latin and Latin-extended glyph subsets.
+The same built stylesheet changed from 15,919 to 16,280 gzip bytes (+361) during
+this fix; the explicit CSS ceiling is now 16,500 bytes. Main entry JavaScript
+remains under its unchanged 120,000-byte gzip ceiling. These are local artifact
+measurements, not field CWV or a measured LCP improvement.
+
+## Follow-up stages, December 2026
+
+Catalogue pages use `/LANG/gallery/page/2/` through `/12/`, each with the correct initial HTML, self-canonical, localized metadata and equivalent-page alternates. There are now 2,160 localized canonical pages. Filter changes reset pagination. The material guides contain visible official fibre/test references, qualified as general guidance.
+
+`/api/enquiry` uses a strongly consistent Netlify Blobs receipt claim to prevent automatic duplicate forwards. The client retains the same reference across retries in the tab. An ambiguous upstream response remains unconfirmed rather than forwarding again. A confirmed receipt requires an accepted form response. Netlify Forms remains the receiving system. Preview requests cannot submit production enquiries. The receipt store retains only a digest, state and timestamp, with hourly cleanup after seven days; names/email/messages stay in the existing Forms workflow. The receiving/notification policy still requires owner-approved retention details. Roll back by reverting the relevant Git change and rebuilding through CI.
+
+Run `npm run check` for generated pages, interactions, pagination and server retry tests. Export approved public chat records using `npm run export:chat -- /absolute/path/to/kris-portfolio-chatbot`, after committing the storefront release. This updates only `service/slumbazen-catalogue.json` in the shared backend checkout; review, test and release that repository separately. No API credential is added to the storefront. Supplier facts remain unconfirmed unless supported by current owner/supplier records; a historical draft quotation is not a universal catalogue policy.

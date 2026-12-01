@@ -1,3 +1,4 @@
+import {registerDictionaryLocales} from './localeResources';
 import React,{useRef,useState} from 'react';
 export const deliveryWords:Record<string,string[]>={
 en:['Send your enquiry','Your name','Email for our reply','Send enquiry','Sending…','Your enquiry was received. This is not an order confirmation. Availability, price and delivery timing still require confirmation.','We could not confirm receipt. Your details are still here; please try again or copy the message and contact us.','We use the contact details and requirements you provide to respond to this enquiry. The message is processed and stored through our website host, Netlify. Please avoid including sensitive information.','Complete the quantities above before sending.','Back to SlumbaZEN','Continue browsing'],
@@ -7,11 +8,19 @@ ar:['أرسل استفسارك','اسمك','البريد الإلكتروني ل
 hi:['पूछताछ भेजें','आपका नाम','जवाब के लिए ईमेल','पूछताछ भेजें','भेजा जा रहा है…','आपकी पूछताछ प्राप्त हुई। यह ऑर्डर की पुष्टि नहीं है। उपलब्धता, कीमत और डिलीवरी समय की पुष्टि बाकी है।','प्राप्ति की पुष्टि नहीं हो सकी। विवरण यहाँ सुरक्षित हैं; फिर प्रयास करें या संदेश कॉपी करके संपर्क करें।','हम आपके संपर्क विवरण और आवश्यकताओं का उपयोग इस पूछताछ का जवाब देने के लिए करते हैं। संदेश वेबसाइट होस्ट Netlify के माध्यम से संसाधित और संग्रहीत होता है। संवेदनशील जानकारी न दें।','भेजने से पहले ऊपर सही मात्राएँ भरें।','SlumbaZEN पर लौटें','देखना जारी रखें']
 };
 export async function deliverInquiry(fields:Record<string,string>,request:typeof fetch=fetch){
+ const signature=JSON.stringify([fields.language,fields.name?.trim(),fields.email?.trim(),fields.message]);
+ const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(signature))),b=>b.toString(16).padStart(2,'0')).join('');
+ const storage=typeof sessionStorage==='undefined'?null:sessionStorage;
+ let reference:string|undefined;
+ try{const saved=JSON.parse(storage?.getItem('slumbazen-receipt-'+hash)||'null');if(saved&&/^[a-f0-9-]{36}$/.test(saved.id)&&Number.isFinite(saved.created)&&Date.now()>=saved.created&&Date.now()-saved.created<86400000)reference=saved.id;}catch{}
+ reference ||= crypto.randomUUID();
+ try{storage?.setItem('slumbazen-receipt-'+hash,JSON.stringify({id:reference,created:Date.now()}));}catch{}
+ fields={...fields,submission_id:reference};
  const abort=new AbortController();const timer=setTimeout(()=>abort.abort(),20000);
- try{const response=await request('/__forms.html',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(fields).toString(),signal:abort.signal});
- const body=await response.text();if(!response.ok||body.includes('data-form-definition'))throw Error('Receipt not confirmed');
+ try{const response=await request('/api/enquiry',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(fields).toString(),signal:abort.signal});
+ const result=await response.json();if(response.status!==200||result.received!==true||result.submission_id!==reference)throw Error('Receipt not confirmed');
  // Analytics failure must never turn a received enquiry into a customer-facing error.
- try{if(!fields['bot-field']&&typeof window!=='undefined')(window as Window & {slumbazenTrackLead?: (language:string)=>void}).slumbazenTrackLead?.(fields.language);}catch{}
+ try{if(!fields['bot-field']&&typeof window!=='undefined'&&!storage?.getItem('slumbazen-lead-'+reference)){(window as Window & {slumbazenTrackLead?: (language:string)=>void}).slumbazenTrackLead?.(fields.language);storage?.setItem('slumbazen-lead-'+reference,'1');}}catch{}
  }finally{clearTimeout(timer)}
 }
 export default function InquiryDelivery({lang,message,valid,contact,onContactChange}:{lang:string,message:string,valid:boolean,contact:{name:string,email:string},onContactChange:(contact:{name:string,email:string})=>void}){
@@ -21,3 +30,5 @@ export default function InquiryDelivery({lang,message,valid,contact,onContactCha
  <input type="hidden" name="form-name" value="slumbazen-enquiry"/><input type="hidden" name="language" value={lang}/><textarea hidden name="message" value={message} readOnly/><p hidden aria-hidden="true"><label>Leave empty<input name="bot-field" tabIndex={-1} autoComplete="off"/></label></p><div className="field-row"><label>{w[1]}<input name="name" required pattern={'.*\\S.*'} autoComplete="name" maxLength={120} value={contact.name} onChange={e=>onContactChange({...contact,name:e.target.value})}/></label><label>{w[2]}<input name="email" type="email" required autoComplete="email" maxLength={254} value={contact.email} onChange={e=>onContactChange({...contact,email:e.target.value})}/></label></div><button type="submit" disabled={!valid||status==='sending'||(status==='sent'&&sentSignature===signature)}>{status==='sending'?w[4]:w[3]}</button><p role="status" aria-live="polite" className="small">{!valid?w[8]:status==='error'?w[6]:status==='sent'&&sentSignature===signature?w[5]:''}</p>
  </form></div>;
 }
+
+registerDictionaryLocales(deliveryWords,'delivery');

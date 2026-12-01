@@ -8,9 +8,10 @@ i18n
   .use(LanguageDetector) // Detects user language
   .use(initReactI18next) // Passes i18n instance to react-i18next
   .init({
-    fallbackLng: 'en', // Fallback language if detected language is not available
+    fallbackLng: 'en',
+    lowerCaseLng: true, // Fallback language if detected language is not available
     debug: false, // Set to false in production
-    supportedLngs: ['th', 'en', 'zh', 'ar', 'hi'],
+    supportedLngs: ['th', 'en', 'zh', 'ar', 'hi', 'nl', 'fr', 'lo', 'vi', 'de', 'ja', 'ko', 'id', 'ms', 'es', 'zh-hant'],
     interpolation: {
       escapeValue: false, // React already safes from xss
     },

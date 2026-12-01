@@ -6,11 +6,42 @@
     "en",
     "zh",
     "ar",
-    "hi"
+    "hi",
+    "nl",
+    "fr",
+    "lo",
+    "vi",
+    "de",
+    "ja",
+    "ko",
+    "id",
+    "ms",
+    "es",
+    "zh-hant"
   ],
   "defaultLocale": "th",
   "whatsappUrl": "https://wa.me/66818519922",
   "avoidSelectors": [
     ".comparison-dock"
-  ]
+  ],
+  "phoneUrl": "tel:+66818519922",
+  "lineUrl": "https://line.me/ti/p/~kris.bkk",
+  "contactUrls": {
+    "th": "/th/contact/",
+    "en": "/en/contact/",
+    "zh": "/zh/contact/",
+    "ar": "/ar/contact/",
+    "hi": "/hi/contact/",
+    "nl": "/nl/contact/",
+    "fr": "/fr/contact/",
+    "lo": "/lo/contact/",
+    "vi": "/vi/contact/",
+    "de": "/de/contact/",
+    "ja": "/ja/contact/",
+    "ko": "/ko/contact/",
+    "id": "/id/contact/",
+    "ms": "/ms/contact/",
+    "es": "/es/contact/",
+    "zh-hant": "/zh-hant/contact/"
+  }
 }

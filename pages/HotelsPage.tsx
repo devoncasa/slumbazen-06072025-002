@@ -1,3 +1,4 @@
+import {localeDictionary} from '../localeResources';
 
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
@@ -58,9 +59,9 @@ const InfoCard: React.FC<{ titleKey: string; children: React.ReactNode; classNam
 const HotelInfoTable: React.FC<{ headerKeys: string[]; data: (string | React.ReactElement)[][]; captionKey?: string }> = ({ headerKeys, data, captionKey }) => {
   const { t } = useTranslation();
   return (
-    <div role="region" tabIndex={0} aria-label={t(captionKey || headerKeys[0])} className="data-table-shell overflow-x-auto rounded-xl shadow-xl border border-neutral-200/80">
+    <div role="region" tabIndex={0} aria-label={t(captionKey || headerKeys[0])} className="data-table-shell rounded-xl shadow-xl border border-neutral-200/80">
       
-      <table className="content-table min-w-full bg-white/80 backdrop-blur-sm text-base">
+      <table role="table" className="content-table min-w-full bg-white/80 backdrop-blur-sm text-base">
         <thead className="bg-brand-secondary/70 text-brand-dark">
           <tr>
             {headerKeys.map(headerKey => (
@@ -68,11 +69,11 @@ const HotelInfoTable: React.FC<{ headerKeys: string[]; data: (string | React.Rea
             ))}
           </tr>
         </thead>
-        <tbody className="text-neutral-700">
+        <tbody role="rowgroup" className="text-neutral-700">
           {data.map((row, rowIndex) => (
-            <tr key={rowIndex} className={`${rowIndex === 0 ? '' : 'border-t'} border-neutral-200 hover:bg-brand-light/70 transition-colors duration-200`}>
+            <tr role="row" key={rowIndex} className={`${rowIndex === 0 ? '' : 'border-t'} border-neutral-200 hover:bg-brand-light/70 transition-colors duration-200`}>
               {row.map((cell, cellIndex) => (
-                <td key={cellIndex} className="py-5 px-6">
+                <td role="cell" key={cellIndex} data-label={t(headerKeys[cellIndex])} className="py-5 px-6">
                   {typeof cell === 'string' && (cell.startsWith('hotelsPage.')) ? t(cell) : cell}
                 </td>
               ))}
@@ -93,6 +94,26 @@ const hospitalityGalleryCopy: Record<string, { title: string; intro: string; ite
       { title: 'การจัดผ้าปูในห้องพัก', alt: 'มือพนักงานจัดผ้าปูสีขาวและสอดชายผ้าไว้ใต้ที่นอน', description: 'การเลือกผ้าปูควรคำนึงถึงขนาดเตียงและวิธีจัดเตียงที่ใช้งานจริง' },
       { title: 'ผ้าขนหนูในห้องน้ำ', alt: 'ผ้าขนหนูสีขาวพับวางบนเคาน์เตอร์หินในห้องน้ำโรงแรม', description: 'เลือกขนาดและปริมาณให้สอดคล้องกับการใช้งานและรอบซักของที่พัก' },
     ],
+  },
+  lo: {title:'ເຄື່ອງນອນໃນບັນຍາກາດທີ່ພັກ',intro:'ພາບປະກອບການໃຊ້ເຄື່ອງນອນ ແລະ ຜ້າຫ້ອງນ້ຳ. ບໍ່ແມ່ນພາບໂຄງການໂຮງແຮມທີ່ລະບຸຊື່ ຫຼື ສິນຄ້າຮຸ່ນສະເພາະ.',items:[{title:'ຫ້ອງພັກພ້ອມຕ້ອນຮັບ',alt:'ຫ້ອງໂຮງແຮມໂທນອຸ່ນ ຕຽງສີຂາວ ແລະ ແສງທຳມະຊາດ',description:'ພິຈາລະນາເນື້ອຜ້າ ສີ ແລະ ຂະໜາດໃນຫ້ອງ.'},{title:'ຈັດຕຽງໃຫ້ຮຽບຮ້ອຍ',alt:'ມືພະນັກງານສອດຜ້າປູສີຂາວໃຕ້ເສື່ອນອນ',description:'ເລືອກຕາມຂະໜາດຕຽງ ແລະ ວິທີຈັດຕຽງຈິງ.'},{title:'ຜ້າໃຊ້ໃນຫ້ອງນ້ຳ',alt:'ຜ້າຂົນໜູສີຂາວພັບເທິງເຄົາເຕີຫີນໃນຫ້ອງນ້ຳໂຮງແຮມ',description:'ເລືອກຂະໜາດ ແລະ ຈຳນວນໃຫ້ເໝາະກັບແຂກ ແລະ ຮອບຊັກ.'}]},
+  vi: {title:'Đồ vải trong không gian lưu trú',intro:'Ảnh minh họa cách dùng đồ giường và khăn tại cơ sở lưu trú, chưa phải dự án khách sạn hay mã hàng cụ thể.',items:[{title:'Phòng sẵn sàng đón khách',alt:'Phòng khách sạn ấm áp với giường trắng và ánh sáng tự nhiên',description:'Cân nhắc bề mặt, màu và tỷ lệ đồ vải trong phòng.'},{title:'Chuẩn bị giường',alt:'Tay nhân viên buồng giắt ga trắng dưới đệm',description:'Chọn theo kích thước giường và quy trình làm phòng thực tế.'},{title:'Khăn trong phòng tắm',alt:'Khăn trắng gấp trên mặt đá trong phòng tắm khách sạn',description:'Chọn kích thước và số lượng theo nhu cầu khách và chu kỳ giặt.'}]},
+  nl: {
+    title:'Textiel in uw gastenverblijf',
+    intro:'Sfeerbeelden tonen hoe beddengoed en badtextiel in een accommodatie worden gebruikt. Ze stellen geen benoemd hotelproject of specifiek catalogusartikel voor.',
+    items:[
+      {title:'Een kamer, klaar voor aankomst',alt:'Warme hotelkamer met wit opgemaakt bed en natuurlijk raamlicht',description:'Beoordeel stofstructuur, kleur en verhoudingen binnen de kamer.'},
+      {title:'Het bed opmaken',alt:'Handen van een kamerassistent stoppen een wit laken onder het matras',description:'Kies textiel dat past bij de bedmaten en uw dagelijkse opmaakroutine.'},
+      {title:'Badtextiel in gebruik',alt:'Witte handdoeken op een stenen wastafelblad in een hotelbadkamer',description:'Stem maten en aantallen af op gastgebruik en wascycli.'}
+    ]
+  },
+  fr: {
+    title:'Le linge dans votre hébergement',
+    intro:'Ces ambiances illustrent le choix du linge de lit et de bain dans un hébergement. Elles ne représentent ni un projet hôtelier identifié ni une référence produit précise.',
+    items:[
+      {title:'Une chambre prête à accueillir',alt:'Chambre chaleureuse avec lit blanc et lumière naturelle',description:'Évaluez la texture, le coloris et les proportions du linge dans la chambre.'},
+      {title:'Préparer le lit',alt:'Mains d’un employé bordant un drap blanc sous le matelas',description:'Choisissez le linge selon les dimensions du lit et votre méthode de préparation.'},
+      {title:'Le linge de bain en situation',alt:'Serviettes blanches pliées sur un plan en pierre dans une salle de bain d’hôtel',description:'Adaptez dimensions et quantités à l’usage des clients et aux cycles de lavage.'}
+    ]
   },
   en: {
     title: 'Hospitality settings, considered',
@@ -135,7 +156,7 @@ const hospitalityGalleryCopy: Record<string, { title: string; intro: string; ite
 export default function HotelsPage() {
   const { t, i18n } = useTranslation();
   const langPrefix = `/${i18n.language}`;
-  const galleryCopy = hospitalityGalleryCopy[i18n.language] || hospitalityGalleryCopy.en;
+  const galleryCopy = localeDictionary(i18n.language)._site?.ui?.hospitality || hospitalityGalleryCopy[i18n.language] || hospitalityGalleryCopy.en;
   const siteName = "Slumbazen";
   const pageTitle = t('seo.hotels.title', { siteName });
   const pageDescription = t('seo.hotels.description');

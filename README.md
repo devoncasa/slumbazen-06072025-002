@@ -336,3 +336,22 @@ the existing page-view tracking and form delivery remain independent.
 
 ### Analytics QA and owner opt-out
 Production-only analytics supports `?ga_debug=1` for a tab-scoped QA session. Clear it with `?ga_debug=0`. Ordinary visits omit debug_mode. Use `?analytics=off` once per browser/device to persist an owner opt-out; `?analytics=on` reverses it. DNT, GPC and the GA disable flag suppress collection. Storage denial does not break the website. Pageviews include the route language; confirmed form submissions retain their validated form language. Personal form contents are not sent to GA4. Netlify Forms email notifications are configured separately in project Forms settings. Revert this commit to roll back these optional QA/owner controls.
+
+## Dutch and French
+
+The Dutch (/nl/) and French (/fr/) versions cover the same 124 routes per
+language as the existing catalogue. Each translation.json includes a _site
+section for catalogue, comparison, enquiry and specification text. These
+dictionaries load with the selected language, outside the shared entry bundle.
+
+Use language-only hreflang codes nl and fr for Dutch and French readers across
+countries. Keep catalogue inches and feet identifiable and show verified metric
+conversions where available. Thread counts remain per square inch, including
+in French. They must not be relabelled as fils/cm². Product reference, quantity,
+price currency and treatment claims follow the existing catalogue.
+
+The metadata graph connects localized pages, products, breadcrumbs, the website
+and the Bangkok organization. Materials FAQ schema uses the visible translated
+questions and answers. There are no new environment variables. Run npm run check
+and npm run check:release-artifact before release. To undo this release, revert
+the localization commit and let Netlify rebuild the verified correction.

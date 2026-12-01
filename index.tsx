@@ -7,7 +7,7 @@ import './refinement.css';
 import React from 'react';
 import {createRoot,hydrateRoot} from 'react-dom/client';
 import App from './App';
-const migratedHash=/^#\/(th|en|zh|ar|hi)(?:\/|$)/.test(window.location.hash);
+const migratedHash=/^#\/(th|en|zh|ar|hi|nl|fr)(?:\/|$)/.test(window.location.hash);
 if (migratedHash) {
  window.history.replaceState(null,'',window.location.hash.slice(1));
 }
@@ -24,6 +24,6 @@ Promise.all([loadLocale(initialLocale),loadRoute(initialPath)]).then(()=>{
 }).catch(()=>{
  // Keep the prerendered content usable if an initial module request fails.
  const notice=document.createElement('p');notice.setAttribute('role','status');
- notice.textContent=({th:'โหลดเครื่องมือไม่สำเร็จ กรุณาโหลดหน้าอีกครั้ง',en:'Page tools could not load. Please reload this page.',zh:'页面工具加载失败，请刷新页面。',ar:'تعذّر تحميل أدوات الصفحة. يرجى إعادة تحميل الصفحة.',hi:'पृष्ठ के टूल लोड नहीं हुए। कृपया पृष्ठ फिर से लोड करें।'} as Record<string,string>)[initialLocale]||'Please reload this page.';
+ notice.textContent=({nl:'De paginahulpmiddelen konden niet laden. Vernieuw de pagina.',fr:'Les outils de la page n’ont pas pu se charger. Rechargez la page.',th:'โหลดเครื่องมือไม่สำเร็จ กรุณาโหลดหน้าอีกครั้ง',en:'Page tools could not load. Please reload this page.',zh:'页面工具加载失败，请刷新页面。',ar:'تعذّر تحميل أدوات الصفحة. يرجى إعادة تحميل الصفحة.',hi:'पृष्ठ के टूल लोड नहीं हुए। कृपया पृष्ठ फिर से लोड करें।'} as Record<string,string>)[initialLocale]||'Please reload this page.';
  document.getElementById('root')?.prepend(notice);
 });

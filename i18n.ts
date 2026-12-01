@@ -10,7 +10,7 @@ i18n
   .init({
     fallbackLng: 'en', // Fallback language if detected language is not available
     debug: false, // Set to false in production
-    supportedLngs: ['th', 'en', 'zh', 'ar', 'hi'],
+    supportedLngs: ['th', 'en', 'zh', 'ar', 'hi', 'nl', 'fr'],
     interpolation: {
       escapeValue: false, // React already safes from xss
     },

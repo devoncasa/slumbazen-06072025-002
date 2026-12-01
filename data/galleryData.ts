@@ -6,6 +6,8 @@ export interface LocalizedString {
   zh: string;
   ar: string;
   hi: string;
+  nl: string;
+  fr: string;
 }
 
 export interface Product {

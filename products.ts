@@ -1,3 +1,4 @@
+import {europeanProductLabels} from './europeanProductLabels';
 import type {Product} from './data/galleryData';
 export const IMAGE_ASSETS = {
   hero_backgrounds: [
@@ -167,5 +168,5 @@ export const products: Product[] = rawProductData.map(item => {
  const pattern=MAPPINGS.pattern[item.spec.toLowerCase().includes('stripe')?'Striped':'Plain'];
  const originalImageUrl=getDeterministicImage(item.type==='Towel'?'towel':item.type==='Bolster Case'?'bolster':pattern.key==='striped'?'white_striped':'white_plain', item.code);
  const imageUrl=`/assets/products/${item.code.toLowerCase()}.webp`;
- return {id:item.code,name:type,productType:type,fabricType:fabric,size:MAPPINGS.size[item.size as keyof typeof MAPPINGS.size],pattern,color:MAPPINGS.color.White,price:item.price,threadCount:Number(item.spec.match(/(\d+)\s*Thread Count/i)?.[1]||0),description:type,imageUrl,originalImageUrl,imageIllustrative:true};
+ return {id:item.code,name:europeanProductLabels(type),productType:europeanProductLabels(type),fabricType:europeanProductLabels(fabric),size:europeanProductLabels(MAPPINGS.size[item.size as keyof typeof MAPPINGS.size]),pattern:europeanProductLabels(pattern),color:europeanProductLabels(MAPPINGS.color.White),price:item.price,threadCount:Number(item.spec.match(/(\d+)\s*Thread Count/i)?.[1]||0),description:europeanProductLabels(type),imageUrl,originalImageUrl,imageIllustrative:true};
 });

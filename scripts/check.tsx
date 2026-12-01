@@ -21,7 +21,7 @@ assert(render('/en/product/unknown').includes('404'));
 console.log(JSON.stringify({localizedRoutes:count,products:products.length,languages:languages.length,translationFields:keys.length,staticImages:true,filterQueries:true,structuredData:true}));
 
 const metaByLang:Record<string,Set<string>>={};const recommendationsByLang:Record<string,Set<string>>={};for(const lang of languages){const set=new Set<string>();const recs=new Set<string>();metaByLang[lang]=set;recommendationsByLang[lang]=recs;for(const p of products){const html=fs.readFileSync('dist/'+lang+'/product/'+p.id.toLowerCase()+'/index.html','utf8');const meta=html.match(/<meta name="description" content="([^"]+)"/)![1];assert(!set.has(meta),lang+' duplicate product meta '+p.id);set.add(meta);const recommendation=productDescription(p,lang).selection;assert(!recs.has(recommendation),lang+' duplicate product recommendation '+p.id);recs.add(recommendation);assert(html.includes('product-recommendation'));assert(html.includes('product-specifications'));assert(html.includes('product-questions'));assert(html.includes(p.id));assert(!html.includes('AI-generated styling illustration'));assert(!html.includes('threads per 10cm'));}assert.equal(recs.size,products.length,lang+' recommendation coverage');for(const route of ['towels','hotels']){const html=fs.readFileSync('dist/'+lang+'/'+route+'/index.html','utf8');assert(html.includes('original-gallery'));if(route==='towels'){assert(html.includes('first-wash'));assert(html.includes('towel-care'));assert(html.includes('27'));assert(html.includes('54'));}else assert(html.includes('expert-hotel-advice'));}}
-console.log(JSON.stringify({uniqueLocalizedProductMeta:products.length*languages.length,restoredTowelsAndHotelsInFiveLanguages:true}));
+console.log(JSON.stringify({uniqueLocalizedProductMeta:products.length*languages.length,restoredTowelsAndHotelsInAllLanguages:true}));
 
 const activeSections=['seo','selectionGuide','homePage','collectionsPage','whiteSheetsPage','premiumColorsPage','beddingSetsPage','materialsPage','whatIsTencelPage','sizesPage','deliveryWarrantyPage','hotelsPage','towelsPage','nav','footer','contactPage'];
 const flatten=(x:any,p=''):Record<string,any>=>x&&typeof x==='object'&&!Array.isArray(x)?Object.fromEntries(Object.entries(x).flatMap(([k,v])=>Object.entries(flatten(v,p?p+'.'+k:k)))):{[p]:x};
@@ -43,7 +43,7 @@ for(const lang of languages)for(const route of [...paths,...articleSlugs.map(s=>
  assert(html.includes('<meta property="og:title" content="'+esc(seo.title)+'">'));
  assert(html.includes('<meta name="twitter:title" content="'+esc(seo.title)+'">'));
  assert(fs.existsSync('dist'+new URL(seo.image).pathname),file+' missing social image');
- assert.equal(seo.alternates.length,6);
+ assert.equal(seo.alternates.length,languages.length+1);
  for(const alt of seo.alternates){assert(html.includes('<link rel="alternate" hreflang="'+alt.lang+'" href="'+alt.url+'">'));assert(fs.readFileSync('dist/sitemap.xml','utf8').includes('<xhtml:link rel="alternate" hreflang="'+alt.lang+'" href="'+alt.url+'"/>'));}
  assert(html.includes('data-prerendered="true"'));
  for(const [,href]of html.matchAll(/<a\b[^>]*href="([^"]+)"/g)){
@@ -110,15 +110,15 @@ assert(render('/ar/gallery?q=white%20towel').includes('TWL-STD-12LBS-WHT-01'));
 console.log(JSON.stringify({multiTermSearchAcrossAttributes:true,searchRetainedAcrossLanguages:true}));
 
 for(const lang of languages){assert.equal(preferredLanguage('/'+lang+'/contact/','en',['ar']),lang);assert.equal(preferredLanguage('/',lang,['en-US']),lang);}
-assert.equal(preferredLanguage('/',null,['fr-FR','zh-Hans-CN']),'zh');
+assert.equal(preferredLanguage('/',null,['fr-FR','zh-Hans-CN']),'fr');
 assert.equal(preferredLanguage('/','invalid',['ar-SA']),'ar');
-assert.equal(preferredLanguage('/',null,['fr-FR']),'th');
+assert.equal(preferredLanguage('/',null,['fr-FR']),'fr');
 assert.equal(preferredLanguage('/en/hotels/',null,['th-TH']),'en');
 assert.deepEqual(pageSEO('unknown','th').alternates,[]);
 assert(fs.readFileSync('dist/404.html','utf8').includes('content="noindex, follow"'));
 assert(fs.readFileSync('dist/index.html','utf8').includes('aria-label="Choose language"'));
 for(const lang of languages)for(const slug of articleSlugs){const seo=pageSEO('blog/'+slug,lang);assert.equal(seo.headings.length,3);assert(seo.headings.every((v:string)=>v.length>3));}
-console.log(JSON.stringify({stage5:{metadataRoutes:count,reciprocalAlternates:6,articleHeadings:45,languagePriority:true,socialImagesExist:true}}));
+console.log(JSON.stringify({stage5:{metadataRoutes:count,reciprocalAlternates:languages.length+1,articleHeadings:languages.length*9,languagePriority:true,socialImagesExist:true}}));
 
 // Route splitting must retain real HTML, localized fonts and retry-safe module caches.
 for(const lang of languages)for(const route of paths){const html=fs.readFileSync('dist/'+lang+'/'+(route?route+'/':'')+'index.html','utf8');assert.equal(html.includes('id="locale-font"'), Boolean(fontStylesheet(lang)));if(fontStylesheet(lang))assert(html.includes(esc(fontStylesheet(lang))));assert(!html.includes('family=Sarabun:wght@400;500;600;700&amp;family='));}
@@ -131,4 +131,4 @@ const secretPattern=/(?:AKIA[0-9A-Z]{16}|sk-(?:proj-)?[a-zA-Z0-9_-]{30,}|-----BE
 for(const file of allFiles.filter(file=>/\.(?:html|js|css|json|txt)$/.test(file)))assert(!secretPattern.test(fs.readFileSync(file,'utf8')),'Possible secret in '+file);
 const config=fs.readFileSync('netlify.toml','utf8');assert(config.includes('max-age=31536000, immutable'));assert(!/for = "\/assets\/\*"/.test(config),'Stable image URLs must not be cached immutably');
 assert(render('/en/constructor/').includes('404'));assert(render('/en/__proto__/').includes('404'));
-console.log(JSON.stringify({stage6:{mainJsBudget:120000,fontsByLanguage:true,routeHTMLPreserved:620,originalLogoPreserved:true,productionSourceMaps:0,credentialPatternMatches:0,stableImageCacheSafe:true}}));
+console.log(JSON.stringify({stage6:{mainJsBudget:120000,fontsByLanguage:true,routeHTMLPreserved:count,originalLogoPreserved:true,productionSourceMaps:0,credentialPatternMatches:0,stableImageCacheSafe:true}}));

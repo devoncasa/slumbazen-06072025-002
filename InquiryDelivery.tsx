@@ -1,3 +1,4 @@
+import {registerEuropeanLocales} from './localeResources';
 import React,{useRef,useState} from 'react';
 export const deliveryWords:Record<string,string[]>={
 en:['Send your enquiry','Your name','Email for our reply','Send enquiry','Sending…','Your enquiry was received. This is not an order confirmation. Availability, price and delivery timing still require confirmation.','We could not confirm receipt. Your details are still here; please try again or copy the message and contact us.','We use the contact details and requirements you provide to respond to this enquiry. The message is processed and stored through our website host, Netlify. Please avoid including sensitive information.','Complete the quantities above before sending.','Back to SlumbaZEN','Continue browsing'],
@@ -21,3 +22,5 @@ export default function InquiryDelivery({lang,message,valid,contact,onContactCha
  <input type="hidden" name="form-name" value="slumbazen-enquiry"/><input type="hidden" name="language" value={lang}/><textarea hidden name="message" value={message} readOnly/><p hidden aria-hidden="true"><label>Leave empty<input name="bot-field" tabIndex={-1} autoComplete="off"/></label></p><div className="field-row"><label>{w[1]}<input name="name" required pattern={'.*\\S.*'} autoComplete="name" maxLength={120} value={contact.name} onChange={e=>onContactChange({...contact,name:e.target.value})}/></label><label>{w[2]}<input name="email" type="email" required autoComplete="email" maxLength={254} value={contact.email} onChange={e=>onContactChange({...contact,email:e.target.value})}/></label></div><button type="submit" disabled={!valid||status==='sending'||(status==='sent'&&sentSignature===signature)}>{status==='sending'?w[4]:w[3]}</button><p role="status" aria-live="polite" className="small">{!valid?w[8]:status==='error'?w[6]:status==='sent'&&sentSignature===signature?w[5]:''}</p>
  </form></div>;
 }
+
+registerEuropeanLocales(deliveryWords,'delivery');

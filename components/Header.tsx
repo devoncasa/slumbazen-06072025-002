@@ -24,7 +24,9 @@ const Header: React.FC = () => {
     { code: 'en', label: 'EN', name: 'English' },
     { code: 'zh', label: 'CN', name: '中文' },
     { code: 'ar', label: 'AR', name: 'العربية' },
-    { code: 'hi', label: 'HI', name: 'हिन्दी' }
+    { code: 'hi', label: 'HI', name: 'हिन्दी' },
+    { code: 'nl', label: 'NL', name: 'Nederlands' },
+    { code: 'fr', label: 'FR', name: 'Français' }
   ];
   const currentLanguage = languages.find(lang => i18n.language.startsWith(lang.code)) || languages[1];
 

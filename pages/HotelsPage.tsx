@@ -94,6 +94,24 @@ const hospitalityGalleryCopy: Record<string, { title: string; intro: string; ite
       { title: 'ผ้าขนหนูในห้องน้ำ', alt: 'ผ้าขนหนูสีขาวพับวางบนเคาน์เตอร์หินในห้องน้ำโรงแรม', description: 'เลือกขนาดและปริมาณให้สอดคล้องกับการใช้งานและรอบซักของที่พัก' },
     ],
   },
+  nl: {
+    title:'Textiel in uw gastenverblijf',
+    intro:'Sfeerbeelden tonen hoe beddengoed en badtextiel in een accommodatie worden gebruikt. Ze stellen geen benoemd hotelproject of specifiek catalogusartikel voor.',
+    items:[
+      {title:'Een kamer, klaar voor aankomst',alt:'Warme hotelkamer met wit opgemaakt bed en natuurlijk raamlicht',description:'Beoordeel stofstructuur, kleur en verhoudingen binnen de kamer.'},
+      {title:'Het bed opmaken',alt:'Handen van een kamerassistent stoppen een wit laken onder het matras',description:'Kies textiel dat past bij de bedmaten en uw dagelijkse opmaakroutine.'},
+      {title:'Badtextiel in gebruik',alt:'Witte handdoeken op een stenen wastafelblad in een hotelbadkamer',description:'Stem maten en aantallen af op gastgebruik en wascycli.'}
+    ]
+  },
+  fr: {
+    title:'Le linge dans votre hébergement',
+    intro:'Ces ambiances illustrent le choix du linge de lit et de bain dans un hébergement. Elles ne représentent ni un projet hôtelier identifié ni une référence produit précise.',
+    items:[
+      {title:'Une chambre prête à accueillir',alt:'Chambre chaleureuse avec lit blanc et lumière naturelle',description:'Évaluez la texture, le coloris et les proportions du linge dans la chambre.'},
+      {title:'Préparer le lit',alt:'Mains d’un employé bordant un drap blanc sous le matelas',description:'Choisissez le linge selon les dimensions du lit et votre méthode de préparation.'},
+      {title:'Le linge de bain en situation',alt:'Serviettes blanches pliées sur un plan en pierre dans une salle de bain d’hôtel',description:'Adaptez dimensions et quantités à l’usage des clients et aux cycles de lavage.'}
+    ]
+  },
   en: {
     title: 'Hospitality settings, considered',
     intro: 'Editorial images to help place bedding and bath linen choices in a guest accommodation context. These are illustrative scenes, not named hotel projects or photographs of a specific product SKU.',

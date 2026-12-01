@@ -1,3 +1,4 @@
+import {cataloguePagePaths} from '../cataloguePages';
 import {loadRoute} from '../routeResources';
 import {fontStylesheet} from '../fonts';
 import {languageTag,preferredLanguage} from '../localization';
@@ -10,7 +11,7 @@ await Promise.all(languages.map(loadLocale));
 await Promise.all([...paths, 'product/' + products[0].id.toLowerCase()].map(loadRoute));
 const keys=Object.keys(copy.en).sort();for(const lang of languages){assert.deepEqual(Object.keys(copy[lang]).sort(),keys,lang+' translation keys');for(const key of keys){assert.notEqual(copy[lang][key],undefined);if(Array.isArray(copy.en[key]))assert.equal(copy[lang][key].length,copy.en[key].length,lang+key)}}
 assert.equal(new Set(products.map(p=>p.id)).size,products.length);
-let count=0;for(const lang of languages)for(const route of [...paths,...articleSlugs.map(s=>'blog/'+s),...products.map(p=>'product/'+p.id.toLowerCase())]){const url='/'+lang+(route?'/'+route:'');const html=fs.readFileSync('dist'+url+'/index.html','utf8');assert.match(html,/<h1\b/);assert.match(html,new RegExp(`<html lang="${languageTag(lang)}"`));assert(!html.includes('cimode'));assert(!html.includes('threads per 10 cm'));assert(!html.includes('Article Coming Soon'));assert(!html.includes('line.me/R/msg'));const schemas=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)];for(const [,data]of schemas){const d=JSON.parse(data);for(const node of d['@graph']||[d]){assert(!node.offers);assert(!node.aggregateRating)}}for(const [,src]of html.matchAll(/<img[^>]*src="([^"]+)"/g)){assert(src.startsWith('/assets/'),src);assert(fs.existsSync('dist'+src),src)}count++;}
+let count=0;for(const lang of languages)for(const route of [...paths,...cataloguePagePaths,...articleSlugs.map(s=>'blog/'+s),...products.map(p=>'product/'+p.id.toLowerCase())]){const url='/'+lang+(route?'/'+route:'');const html=fs.readFileSync('dist'+url+'/index.html','utf8');assert.match(html,/<h1\b/);assert.match(html,new RegExp(`<html lang="${languageTag(lang)}"`));assert(!html.includes('cimode'));assert(!html.includes('threads per 10 cm'));assert(!html.includes('Article Coming Soon'));assert(!html.includes('line.me/R/msg'));const schemas=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)];for(const [,data]of schemas){const d=JSON.parse(data);for(const node of d['@graph']||[d]){assert(!node.offers);assert(!node.aggregateRating)}}for(const [,src]of html.matchAll(/<img[^>]*src="([^"]+)"/g)){assert(src.startsWith('/assets/'),src);assert(fs.existsSync('dist'+src),src)}count++;}
 const render=(url:string)=>renderToString(<MemoryRouter initialEntries={[url]}><SiteRoutes/></MemoryRouter>);
 const cotton=render('/en/gallery?fabric=Cotton');assert(cotton.includes('Cotton'));assert(!cotton.includes('Cotton 100%'));assert(!cotton.includes('class="sku" dir="ltr">FS-S35-ST'));
 const none=render('/en/gallery?color=red');assert(none.includes(copy.en.empty));assert(!none.includes('class="product-card"'));
@@ -36,7 +37,7 @@ let linkCount=0;
 const sitemapDocument=fs.readFileSync('dist/sitemap.xml','utf8');
 const sitemapAlternates=new Set([...sitemapDocument.matchAll(/<xhtml:link rel="alternate" hreflang="([^"]+)" href="([^"]+)"\/>/g)].map(match=>match[1]+'\0'+match[2]));
 const esc=(s:string)=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
-for(const lang of languages)for(const route of [...paths,...articleSlugs.map(s=>'blog/'+s),...products.map(p=>'product/'+p.id.toLowerCase())]){
+for(const lang of languages)for(const route of [...paths,...cataloguePagePaths,...articleSlugs.map(s=>'blog/'+s),...products.map(p=>'product/'+p.id.toLowerCase())]){
  const file='dist/'+lang+'/'+(route?route+'/':'')+'index.html';const html=fs.readFileSync(file,'utf8');const seo=pageSEO(route,lang);
  assert(html.includes('<meta name="description" content="'+esc(seo.description)+'">'),file+' metadata: '+seo.description);
  assert(html.includes('<link rel="canonical" href="'+seo.canonical+'">'));

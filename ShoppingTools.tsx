@@ -1,6 +1,6 @@
 import {photographyCopy} from './productPhotography';
 import React,{createContext,useContext,useEffect,useRef,useState} from 'react';
-import {Link,useSearchParams} from 'react-router-dom';
+import {Link,useSearchParams,useLocation} from 'react-router-dom';
 import {products} from './products';
 import type {Product} from './data/galleryData';
 import {copy} from './content';
@@ -9,7 +9,8 @@ import {shoppingCopy} from './shoppingCopy';
 
 const Selection=createContext<{ids:string[],toggle:(id:string)=>void,clear:()=>void}>({ids:[],toggle:()=>{},clear:()=>{}});
 export function SelectionProvider({children}:{children:React.ReactNode}){
- const [ids,setIds]=useState<string[]>([]);
+ const [ids,setIds]=useState<string[]>([]);const location=useLocation();
+ useEffect(()=>{const announce=()=>window.dispatchEvent(new window.CustomEvent('slumbazen:selection-context',{detail:{pathname:location.pathname,ids}}));announce();window.addEventListener('slumbazen:context-request',announce);return()=>window.removeEventListener('slumbazen:context-request',announce)},[ids,location.pathname]);
  useEffect(()=>{try{const v=JSON.parse(sessionStorage.getItem('slumbazen-compare')||'[]');if(Array.isArray(v))setIds([...new Set(v.filter(id=>products.some(p=>p.id===id)))].slice(0,3) as string[])}catch{}},[]);
  function update(fn:(prev:string[])=>string[]){setIds(prev=>{const next=fn(prev);try{sessionStorage.setItem('slumbazen-compare',JSON.stringify(next))}catch{}return next})}
  return <Selection.Provider value={{ids,toggle:id=>update(prev=>prev.includes(id)?prev.filter(x=>x!==id):prev.length<3?[...prev,id]:prev),clear:()=>update(()=>[])}}>{children}</Selection.Provider>;

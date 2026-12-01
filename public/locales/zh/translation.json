@@ -988,5 +988,13 @@
   },
   "product": {
     "tcUnitFormat": "每平方英寸 {{count}} 根纱线"
+  },
+  "paginationCopy": {
+    "page": "第",
+    "label": "第{page}页"
+  },
+  "referenceSources": {
+    "title": "资料来源与延伸阅读",
+    "note": "纤维与测试资料仅供一般参考。具体产品的成分及认证请以供应商文件为准。"
   }
 }

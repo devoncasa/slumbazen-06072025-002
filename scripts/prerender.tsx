@@ -10,6 +10,7 @@ import {renderToString} from 'react-dom/server';
 import {MemoryRouter} from 'react-router-dom';
 import fs from 'node:fs';
 import path from 'node:path';
+import {cataloguePagePaths} from '../cataloguePages';
 import {SiteRoutes,paths,articleSlugs,origin} from '../App';
 import {languages} from '../content';
 import {products} from '../products';
@@ -108,7 +109,7 @@ function routePreloads(route: string, lang: string) {
 const homeTemplate = template.replace(/<link rel="stylesheet"[^>]*href="\/([^"]+)"[^>]*>/g, (tag, file: string) =>
   manifest['index.html']?.css?.includes(file) ? `<style>${fs.readFileSync(path.join('dist', file), 'utf8')}</style>` : tag
 );
-const routes=[...paths,...articleSlugs.map(s=>'blog/'+s),...products.map(p=>'product/'+p.id.toLowerCase())];
+const routes=[...paths,...cataloguePagePaths,...articleSlugs.map(s=>'blog/'+s),...products.map(p=>'product/'+p.id.toLowerCase())];
 const escape=(s:string)=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 const map=[];
 const preview=!!process.env.CONTEXT&&process.env.CONTEXT!=='production';

@@ -1,3 +1,4 @@
+import {galleryPage} from './cataloguePages';
 import {homeEducationImages,homeEducationImage} from './homeEducationImages';
 import {localeDictionary} from './localeResources';
 import {languageTag} from './localization';
@@ -12,25 +13,26 @@ const imagePaths=['editorial/quiet-bedroom.webp','restored-712794140946.webp','c
 const articleKeys=['sheetCare','cottonFabrics','hospitalityTowels'];
 const articles=['sheet-care','cotton-fabrics','hospitality-towels'];
 export function pageSEO(path:string,lang:string){
- const c=copy[lang]||copy.th;const w=shoppingCopy[lang]||shoppingCopy.th;const i=pagePaths.indexOf(path);const article=path.startsWith('blog/')?articles.indexOf(path.slice(5)):-1;const p=path.startsWith('product/')?products.find(p=>p.id.toLowerCase()===path.slice(8).toLowerCase()):undefined;const exists=(i>=0||article>=0||!!p)&&languages.includes(lang as any);
+ const c=copy[lang]||copy.th;const w=shoppingCopy[lang]||shoppingCopy.th;const listingPage=galleryPage(path);const i=pagePaths.indexOf(listingPage?'gallery':path);const article=path.startsWith('blog/')?articles.indexOf(path.slice(5)):-1;const p=path.startsWith('product/')?products.find(p=>p.id.toLowerCase()===path.slice(8).toLowerCase()):undefined;const exists=(i>=0||article>=0||!!p)&&languages.includes(lang as any);
  const localized=localeDictionary(lang).seo?.[article>=0?articleKeys[article]:keys[i]];
  const europeanSize=p&&(lang==='nl'||lang==='fr')&&productFacts(p).fitted
   ? new Intl.NumberFormat(lang,{maximumFractionDigits:1}).format(productFacts(p).nominal!*2.54)+' cm'
   : p?productSizeLabel(p,lang):'';
- const title=p?`${p.productType[lang as 'en']} · ${lang==='nl'||lang==='fr'?europeanSize:productSizeLabel(p,lang)} · ${p.fabricType[lang as 'en']} · ${p.id}`:localized?.title|| (article>=0?c.articles[article]:path==='bedding-finder'?w.finder:c.titles[i]||c.notFound);
+ const pageWords=localeDictionary(lang).paginationCopy;const titlePrefix=listingPage>1?pageWords.label.replace('{page}',String(listingPage))+' · ':'';
+ const title=titlePrefix+(p?`${p.productType[lang as 'en']} · ${lang==='nl'||lang==='fr'?europeanSize:productSizeLabel(p,lang)} · ${p.fabricType[lang as 'en']} · ${p.id}`:localized?.title|| (article>=0?c.articles[article]:path==='bedding-finder'?w.finder:c.titles[i]||c.notFound));
  const text=path==='bedding-finder'?w.finderIntro:i===0?w.heroIntro:i===4?c.colorText:i===5?c.setText:i===6?c.towelText:i===7?c.fabricText:i===8?c.tencelText:i===9?c.sizesText:i===10?c.b2bText:i===11?c.policyText:i===12?c.contactText:i===13?c.articles.join(' · '):article>=0?[c.care,c.cotton,c.towels][article][0]:c.homeText;
- const description=p?productDescription(p,lang).meta:localized?.description||`${title}. ${text}`;
+ const description=titlePrefix+(p?productDescription(p,lang).meta:localized?.description||`${title}. ${text}`);
  const canonical=`${siteOrigin}/${lang}/${path?path+'/':''}`;const image=siteOrigin+(p?.imageUrl|| '/assets/'+(article>=0?['editorial/care.webp','editorial/textile.webp','editorial/towels.webp'][article]:imagePaths[i]||'editorial/quiet-bedroom.webp'));
  const schema:any=p?productSchema(p,lang,siteOrigin):{'@type':article>=0?'Article':'WebPage',name:title,url:canonical,inLanguage:languageTag(lang),description,'@id':canonical+'#page'};
  if(article>=0)Object.assign(schema,{headline:title,image,datePublished:'2026-10-25',author:{'@type':'Organization',name:'SlumbaZEN','@id':siteOrigin+'/#organization'}});
- const crumbs=[{name:c.nav[0],item:siteOrigin+'/'+lang+'/'}];if(p)crumbs.push({name:c.titles[2],item:siteOrigin+'/'+lang+'/gallery/'});if(article>=0)crumbs.push({name:c.titles[13],item:siteOrigin+'/'+lang+'/blog/'});if(path)crumbs.push({name:title,item:canonical});
+ const crumbs=[{name:c.nav[0],item:siteOrigin+'/'+lang+'/'}];if(listingPage>1)crumbs.push({name:c.titles[2],item:siteOrigin+'/'+lang+'/gallery/'});if(p)crumbs.push({name:c.titles[2],item:siteOrigin+'/'+lang+'/gallery/'});if(article>=0)crumbs.push({name:c.titles[13],item:siteOrigin+'/'+lang+'/blog/'});if(path)crumbs.push({name:title,item:canonical});
 
  const organization={'@type':'Organization','@id':siteOrigin+'/#organization',name:'SlumbaZEN',url:siteOrigin,logo:siteOrigin+'/assets/logo.png',address:{'@type':'PostalAddress',streetAddress:'919/1 JTC Building, B1-BB038, Silom 19, Silom Road',addressLocality:'Bangrak',addressRegion:'Bangkok',postalCode:'10500',addressCountry:'TH'},contactPoint:{'@type':'ContactPoint',telephone:'+66818519922',contactType:'customer service'}};
  const website={'@type':'WebSite','@id':siteOrigin+'/#website',name:'SlumbaZEN',url:siteOrigin,inLanguage:languages.map(languageTag),publisher:{'@id':organization['@id']}};
  const breadcrumb={'@type':'BreadcrumbList','@id':canonical+'#breadcrumb',itemListElement:crumbs.map((v,n)=>({'@type':'ListItem',position:n+1,...v}))};
  const page:any=p?{'@type':'ItemPage','@id':canonical+'#page',name:title,url:canonical,description,inLanguage:languageTag(lang),mainEntity:{'@id':canonical+'#product'}}:schema;
  Object.assign(page,{isPartOf:{'@id':website['@id']},publisher:{'@id':organization['@id']},breadcrumb:{'@id':breadcrumb['@id']},primaryImageOfPage:{'@type':'ImageObject',url:image}});
- if(!p&&article<0)page['@type']=path==='contact'?'ContactPage':['collections','gallery','products/white-sheets','products/premium-colors','products/sets','towels','blog'].includes(path)?'CollectionPage':'WebPage';
+ if(!p&&article<0)page['@type']=listingPage?'CollectionPage':path==='contact'?'ContactPage':['collections','gallery','products/white-sheets','products/premium-colors','products/sets','towels','blog'].includes(path)?'CollectionPage':'WebPage';
  if(p)schema['@id']=canonical+'#product';
  const nodes:any[]=[page,...(p?[schema]:[]),...(crumbs.length>1?[breadcrumb]:[]),organization,website];
  if(crumbs.length<2)delete page.breadcrumb;

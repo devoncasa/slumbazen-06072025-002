@@ -387,3 +387,11 @@ The same built stylesheet changed from 15,919 to 16,280 gzip bytes (+361) during
 this fix; the explicit CSS ceiling is now 16,500 bytes. Main entry JavaScript
 remains under its unchanged 120,000-byte gzip ceiling. These are local artifact
 measurements, not field CWV or a measured LCP improvement.
+
+## Follow-up stages, December 2026
+
+Catalogue pages use `/LANG/gallery/page/2/` through `/12/`, each with the correct initial HTML, self-canonical, localized metadata and equivalent-page alternates. There are now 2,160 localized canonical pages. Filter changes reset pagination. The material guides contain visible official fibre/test references, qualified as general guidance.
+
+`/api/enquiry` uses a strongly consistent Netlify Blobs receipt claim to prevent automatic duplicate forwards. The client retains the same reference across retries in the tab. An ambiguous upstream response remains unconfirmed rather than forwarding again. A confirmed receipt requires an accepted form response. Netlify Forms remains the receiving system. Preview requests cannot submit production enquiries. The receipt store retains only a digest, state and timestamp, with hourly cleanup after seven days; names/email/messages stay in the existing Forms workflow. The receiving/notification policy still requires owner-approved retention details. Roll back by reverting the relevant Git change and rebuilding through CI.
+
+Run `npm run check` for generated pages, interactions, pagination and server retry tests. Export approved public chat records using `npm run export:chat -- /absolute/path/to/kris-portfolio-chatbot`, after committing the storefront release. This updates only `service/slumbazen-catalogue.json` in the shared backend checkout; review, test and release that repository separately. No API credential is added to the storefront. Supplier facts remain unconfirmed unless supported by current owner/supplier records; a historical draft quotation is not a universal catalogue policy.

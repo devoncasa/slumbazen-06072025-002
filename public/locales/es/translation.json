@@ -1401,5 +1401,13 @@
         ]
       }
     }
+  },
+  "paginationCopy": {
+    "page": "Página",
+    "label": "Página {page}"
+  },
+  "referenceSources": {
+    "title": "Fuentes y lecturas recomendadas",
+    "note": "Información general sobre fibras y métodos de ensayo. Confirme la composición y las certificaciones de cada artículo en la documentación del proveedor."
   }
 }

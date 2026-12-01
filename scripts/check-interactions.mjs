@@ -62,16 +62,17 @@ await change(document.querySelector('input[type="search"]'),'');const choices=[.
 await click(document.querySelector('.comparison-dock button.secondary'));assert.equal(document.querySelector('.comparison-dock'),null);assert.deepEqual(JSON.parse(sessionStorage.getItem('slumbazen-compare')),[]);
 // A failed HTTP response and an unprocessed static form must never show success.
 const trackedLeads=[];window.slumbazenTrackLead=language=>trackedLeads.push(language);
-let received;await deliverInquiry({'form-name':'slumbazen-enquiry',message:'SKU A: 24',language:'th'},async (url,options)=>{received={url,options};return new Response('Thanks',{status:200})});assert.equal(received.url,'/__forms.html');assert(new URLSearchParams(received.options.body).get('message')==='SKU A: 24');
+let received;await deliverInquiry({'form-name':'slumbazen-enquiry',message:'SKU A: 24',language:'th'},async (url,options)=>{received={url,options};return Response.json({received:true,submission_id:new URLSearchParams(options?.body).get('submission_id')})});assert.equal(received.url,'/api/enquiry');assert(new URLSearchParams(received.options.body).get('message')==='SKU A: 24');
 await assert.rejects(()=>deliverInquiry({},async()=>new Response('Unavailable',{status:503})));
 await assert.rejects(()=>deliverInquiry({},async()=>new Response('<body data-form-definition>',{status:200})));
 await assert.rejects(()=>deliverInquiry({},async()=>{throw new Error('offline')}));
 assert.deepEqual(trackedLeads,['th']);
-await deliverInquiry({'bot-field':'spam',language:'en'},async()=>new Response('Thanks',{status:200}));assert.deepEqual(trackedLeads,['th']);
+await deliverInquiry({'form-name':'slumbazen-enquiry',message:'SKU A: 24',language:'th'},async(_url,options)=>Response.json({received:true,submission_id:new URLSearchParams(options.body).get('submission_id')}));assert.deepEqual(trackedLeads,['th'],'Confirmed receipt retries must not double-count leads');
+await deliverInquiry({'bot-field':'spam',language:'en'},async(_url,options)=>Response.json({received:true,submission_id:new URLSearchParams(options?.body).get('submission_id')}));assert.deepEqual(trackedLeads,['th']);
 window.slumbazenTrackLead=()=>{throw Error('analytics blocked')};
-await deliverInquiry({language:'en'},async()=>new Response('Thanks',{status:200}));
+await deliverInquiry({language:'en'},async(_url,options)=>Response.json({received:true,submission_id:new URLSearchParams(options?.body).get('submission_id')}));
 delete window.slumbazenTrackLead;
-await deliverInquiry({language:'en'},async()=>new Response('Thanks',{status:200}));
+await deliverInquiry({language:'en'},async(_url,options)=>Response.json({received:true,submission_id:new URLSearchParams(options?.body).get('submission_id')}));
 // Customer flow regressions: URL restoration, corrupt drafts and deliberate clearing.
 for(const malformed of ['null','[]','42','"old"','{broken']){
  sessionStorage.setItem('slumbazen-enquiry',malformed);

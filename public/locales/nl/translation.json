@@ -1311,5 +1311,13 @@
     "TWL-LUX-18LBS-WHT-04": "Afbeelding ter illustratie bij artikel TWL-LUX-18LBS-WHT-04. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
     "BC-C100-406S-01": "Afbeelding ter illustratie bij artikel BC-C100-406S-01. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte.",
     "BC-CAD-500S-02": "Afbeelding ter illustratie bij artikel BC-CAD-500S-02. Controleer maat, stof, dessin en inbegrepen artikelen in de productspecificaties en de offerte."
+  },
+  "paginationCopy": {
+    "page": "Pagina",
+    "label": "Pagina {page}"
+  },
+  "referenceSources": {
+    "title": "Bronnen en meer informatie",
+    "note": "Algemene informatie over vezels en testmethoden. Controleer de samenstelling en eventuele certificering van het artikel in de leveranciersdocumentatie."
   }
 }

@@ -1,5 +1,6 @@
 
 
+import MaterialSources from '../components/MaterialSources';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -94,7 +95,7 @@ export default function WhatIsTencelPage() {
                       </div>
                     </div>
                   </div>
-                </section>
+                <MaterialSources/></section>
 
                 <section id="tencel-features" aria-labelledby="tencel-features-heading" className="mb-20 sm:mb-24 py-16 bg-brand-secondary/50 rounded-2xl relative overflow-hidden bg-cover bg-center"
                     data-background="url('/assets/restored-a0d4e67b7e5f.webp')">

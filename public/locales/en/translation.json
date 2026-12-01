@@ -1083,5 +1083,13 @@
     "towelAction": "Compare bath towels and bath mats",
     "careAction": "Read the first-wash guide",
     "steps": "Choose bedding pieces"
+  },
+  "paginationCopy": {
+    "page": "Page",
+    "label": "Page {page}"
+  },
+  "referenceSources": {
+    "title": "Sources and further reading",
+    "note": "General fibre and testing information. Confirm the specific product’s composition and any certification with its supplier documentation."
   }
 }

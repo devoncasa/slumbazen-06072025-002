@@ -12,3 +12,6 @@ dist/
 
 node_modules
 .netlify/
+
+.chat-knowledge.mjs
+.chat-knowledge.css

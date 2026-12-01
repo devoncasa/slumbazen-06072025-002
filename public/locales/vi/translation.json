@@ -1311,5 +1311,13 @@
       "short": "Ảnh minh họa không gian",
       "detail": "Ảnh minh họa cách bài trí, chưa phải ảnh của đúng mã hàng này. Khi so sánh, hãy dựa vào thông số đã công bố."
     }
+  },
+  "paginationCopy": {
+    "page": "Trang",
+    "label": "Trang {page}"
+  },
+  "referenceSources": {
+    "title": "Nguồn tham khảo và đọc thêm",
+    "note": "Thông tin chung về xơ sợi và phương pháp thử. Hãy đối chiếu thành phần và chứng nhận của từng sản phẩm với tài liệu nhà cung cấp."
   }
 }

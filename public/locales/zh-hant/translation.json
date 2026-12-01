@@ -1401,5 +1401,13 @@
         ]
       }
     }
+  },
+  "paginationCopy": {
+    "page": "第",
+    "label": "第{page}頁"
+  },
+  "referenceSources": {
+    "title": "資料來源與延伸閱讀",
+    "note": "纖維與測試資料僅供一般參考。特定產品的成分與認證，請以供應商文件為準。"
   }
 }

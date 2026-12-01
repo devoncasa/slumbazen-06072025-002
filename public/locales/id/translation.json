@@ -1401,5 +1401,13 @@
         ]
       }
     }
+  },
+  "paginationCopy": {
+    "page": "Halaman",
+    "label": "Halaman {page}"
+  },
+  "referenceSources": {
+    "title": "Sumber dan bacaan lebih lanjut",
+    "note": "Informasi umum tentang serat dan metode uji. Pastikan komposisi serta sertifikasi produk melalui dokumen pemasok."
   }
 }

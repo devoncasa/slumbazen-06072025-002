@@ -1,3 +1,4 @@
+import MaterialSources from '../components/MaterialSources';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -168,7 +169,7 @@ export default function MaterialsPage() {
                               <li>{t('materialsPage.cotton.advantage2')}</li>
                               <li>{t('materialsPage.cotton.advantage3')}</li>
                               <li>{t('materialsPage.cotton.advantage4')}</li>
-                            </ul>
+                            </ul><MaterialSources counting/>
                             <Button to={`${langPrefix}/gallery?fabric=cotton100`} variant="secondary" size="medium" className="mt-8">
                                 {t('materialsPage.cotton.cta')} <span className="inline-block rtl:rotate-180">&rarr;</span>
                             </Button>
@@ -191,7 +192,7 @@ export default function MaterialsPage() {
                               <li>{t('materialsPage.tencel.advantage2')}</li>
                               <li>{t('materialsPage.tencel.advantage3')}</li>
                               <li>{t('materialsPage.tencel.advantage4')}</li>
-                            </ul>
+                            </ul><MaterialSources/>
                             <Button to={`${langPrefix}/what-is-tencel`} variant="secondary" size="medium" className="mt-8">
                                 {t('materialsPage.tencel.cta')} <span className="inline-block rtl:rotate-180">&rarr;</span>
                             </Button>

@@ -1311,5 +1311,13 @@
     "TWL-LUX-18LBS-WHT-04": "Illustration pour la référence TWL-LUX-18LBS-WHT-04. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
     "BC-C100-406S-01": "Illustration pour la référence BC-C100-406S-01. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis.",
     "BC-CAD-500S-02": "Illustration pour la référence BC-CAD-500S-02. Vérifiez les dimensions, la matière, le motif et les pièces incluses dans la fiche produit et le devis."
+  },
+  "paginationCopy": {
+    "page": "Page",
+    "label": "Page {page}"
+  },
+  "referenceSources": {
+    "title": "Sources et lectures complémentaires",
+    "note": "Ces informations générales portent sur les fibres et les méthodes d’essai. Vérifiez la composition et les éventuelles certifications de l’article dans la documentation du fournisseur."
   }
 }

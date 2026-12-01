@@ -1401,5 +1401,13 @@
         ]
       }
     }
+  },
+  "paginationCopy": {
+    "page": "Halaman",
+    "label": "Halaman {page}"
+  },
+  "referenceSources": {
+    "title": "Sumber dan bacaan lanjut",
+    "note": "Maklumat umum tentang gentian dan kaedah ujian. Sahkan komposisi serta pensijilan produk melalui dokumen pembekal."
   }
 }

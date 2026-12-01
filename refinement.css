@@ -289,3 +289,6 @@ html:lang(ja) .legacy-site{font-family:'Noto Sans JP',sans-serif}html:lang(ko) .
 .why-us-card{display:flex;flex-direction:column;min-inline-size:0}.why-us-image{margin:0 0 24px}.why-us-image img{display:block;width:100%;height:auto;aspect-ratio:5/3;object-fit:cover;border-radius:12px}.why-us-image figcaption{font-size:.8rem;margin-top:8px}
 
 .legacy-site footer .border-t p{color:#4a413a}.language-control .language-options a{text-decoration:none;min-height:44px}
+
+.pagination a[aria-disabled="true"]{opacity:.45;cursor:default}
+.material-sources a{text-decoration:underline;overflow-wrap:anywhere}

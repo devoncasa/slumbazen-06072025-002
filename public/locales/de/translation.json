@@ -1401,5 +1401,13 @@
         ]
       }
     }
+  },
+  "paginationCopy": {
+    "page": "Seite",
+    "label": "Seite {page}"
+  },
+  "referenceSources": {
+    "title": "Quellen und weiterführende Informationen",
+    "note": "Allgemeine Informationen zu Fasern und Prüfverfahren. Prüfen Sie Zusammensetzung und mögliche Zertifizierungen des Artikels anhand der Lieferantenunterlagen."
   }
 }

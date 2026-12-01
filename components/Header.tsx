@@ -165,7 +165,7 @@ const Header: React.FC = () => {
               <img src="/assets/slumbazen-wordmark-360.webp" srcSet="/assets/slumbazen-wordmark-360.webp 360w, /assets/slumbazen-wordmark-720.webp 720w" sizes="(max-width:420px) 145px, 180px" alt="Slumba ZEN" width={1997} height={788} className="brand-wordmark" />
             </Link>
 
-            <nav className="hidden min-[1440px]:flex items-center space-x-2 rtl:space-x-reverse" aria-label={t('nav.mainNavigation')}>
+            <nav className="desktop-site-nav hidden min-[1440px]:flex items-center" aria-label={t('nav.mainNavigation')}>
               {navItems.map((item) => {
                 const itemPath = item.to === '/' ? langPrefix : `${langPrefix}${item.to}`;
                 const isActive = (item.to && activePath === itemPath) || 

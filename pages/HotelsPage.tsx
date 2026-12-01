@@ -58,9 +58,9 @@ const InfoCard: React.FC<{ titleKey: string; children: React.ReactNode; classNam
 const HotelInfoTable: React.FC<{ headerKeys: string[]; data: (string | React.ReactElement)[][]; captionKey?: string }> = ({ headerKeys, data, captionKey }) => {
   const { t } = useTranslation();
   return (
-    <div role="region" tabIndex={0} aria-label={t(captionKey || headerKeys[0])} className="data-table-shell overflow-x-auto rounded-xl shadow-xl border border-neutral-200/80">
+    <div role="region" tabIndex={0} aria-label={t(captionKey || headerKeys[0])} className="data-table-shell rounded-xl shadow-xl border border-neutral-200/80">
       
-      <table className="content-table min-w-full bg-white/80 backdrop-blur-sm text-base">
+      <table role="table" className="content-table min-w-full bg-white/80 backdrop-blur-sm text-base">
         <thead className="bg-brand-secondary/70 text-brand-dark">
           <tr>
             {headerKeys.map(headerKey => (
@@ -68,11 +68,11 @@ const HotelInfoTable: React.FC<{ headerKeys: string[]; data: (string | React.Rea
             ))}
           </tr>
         </thead>
-        <tbody className="text-neutral-700">
+        <tbody role="rowgroup" className="text-neutral-700">
           {data.map((row, rowIndex) => (
-            <tr key={rowIndex} className={`${rowIndex === 0 ? '' : 'border-t'} border-neutral-200 hover:bg-brand-light/70 transition-colors duration-200`}>
+            <tr role="row" key={rowIndex} className={`${rowIndex === 0 ? '' : 'border-t'} border-neutral-200 hover:bg-brand-light/70 transition-colors duration-200`}>
               {row.map((cell, cellIndex) => (
-                <td key={cellIndex} className="py-5 px-6">
+                <td role="cell" key={cellIndex} data-label={t(headerKeys[cellIndex])} className="py-5 px-6">
                   {typeof cell === 'string' && (cell.startsWith('hotelsPage.')) ? t(cell) : cell}
                 </td>
               ))}

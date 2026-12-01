@@ -1,4 +1,8 @@
 const families: Record<string, string> = {
+  lo: 'Noto+Sans+Lao:wght@400;500;600;700',
+  ja: 'Noto+Sans+JP:wght@400;500;600;700',
+  ko: 'Noto+Sans+KR:wght@400;500;600;700',
+  'zh-hant': 'Noto+Sans+TC:wght@400;500;600;700',
   zh: 'Noto+Sans+SC:wght@400;600',
   ar: 'Noto+Sans+Arabic:wght@400;600',
   hi: 'Noto+Sans+Devanagari:wght@400;600',

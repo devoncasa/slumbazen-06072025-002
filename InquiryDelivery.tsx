@@ -1,4 +1,4 @@
-import {registerEuropeanLocales} from './localeResources';
+import {registerDictionaryLocales} from './localeResources';
 import React,{useRef,useState} from 'react';
 export const deliveryWords:Record<string,string[]>={
 en:['Send your enquiry','Your name','Email for our reply','Send enquiry','Sending…','Your enquiry was received. This is not an order confirmation. Availability, price and delivery timing still require confirmation.','We could not confirm receipt. Your details are still here; please try again or copy the message and contact us.','We use the contact details and requirements you provide to respond to this enquiry. The message is processed and stored through our website host, Netlify. Please avoid including sensitive information.','Complete the quantities above before sending.','Back to SlumbaZEN','Continue browsing'],
@@ -23,4 +23,4 @@ export default function InquiryDelivery({lang,message,valid,contact,onContactCha
  </form></div>;
 }
 
-registerEuropeanLocales(deliveryWords,'delivery');
+registerDictionaryLocales(deliveryWords,'delivery');

@@ -1,3 +1,4 @@
+import {localeDictionary} from '../localeResources';
 
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
@@ -94,6 +95,8 @@ const hospitalityGalleryCopy: Record<string, { title: string; intro: string; ite
       { title: 'ผ้าขนหนูในห้องน้ำ', alt: 'ผ้าขนหนูสีขาวพับวางบนเคาน์เตอร์หินในห้องน้ำโรงแรม', description: 'เลือกขนาดและปริมาณให้สอดคล้องกับการใช้งานและรอบซักของที่พัก' },
     ],
   },
+  lo: {title:'ເຄື່ອງນອນໃນບັນຍາກາດທີ່ພັກ',intro:'ພາບປະກອບການໃຊ້ເຄື່ອງນອນ ແລະ ຜ້າຫ້ອງນ້ຳ. ບໍ່ແມ່ນພາບໂຄງການໂຮງແຮມທີ່ລະບຸຊື່ ຫຼື ສິນຄ້າຮຸ່ນສະເພາະ.',items:[{title:'ຫ້ອງພັກພ້ອມຕ້ອນຮັບ',alt:'ຫ້ອງໂຮງແຮມໂທນອຸ່ນ ຕຽງສີຂາວ ແລະ ແສງທຳມະຊາດ',description:'ພິຈາລະນາເນື້ອຜ້າ ສີ ແລະ ຂະໜາດໃນຫ້ອງ.'},{title:'ຈັດຕຽງໃຫ້ຮຽບຮ້ອຍ',alt:'ມືພະນັກງານສອດຜ້າປູສີຂາວໃຕ້ເສື່ອນອນ',description:'ເລືອກຕາມຂະໜາດຕຽງ ແລະ ວິທີຈັດຕຽງຈິງ.'},{title:'ຜ້າໃຊ້ໃນຫ້ອງນ້ຳ',alt:'ຜ້າຂົນໜູສີຂາວພັບເທິງເຄົາເຕີຫີນໃນຫ້ອງນ້ຳໂຮງແຮມ',description:'ເລືອກຂະໜາດ ແລະ ຈຳນວນໃຫ້ເໝາະກັບແຂກ ແລະ ຮອບຊັກ.'}]},
+  vi: {title:'Đồ vải trong không gian lưu trú',intro:'Ảnh minh họa cách dùng đồ giường và khăn tại cơ sở lưu trú, chưa phải dự án khách sạn hay mã hàng cụ thể.',items:[{title:'Phòng sẵn sàng đón khách',alt:'Phòng khách sạn ấm áp với giường trắng và ánh sáng tự nhiên',description:'Cân nhắc bề mặt, màu và tỷ lệ đồ vải trong phòng.'},{title:'Chuẩn bị giường',alt:'Tay nhân viên buồng giắt ga trắng dưới đệm',description:'Chọn theo kích thước giường và quy trình làm phòng thực tế.'},{title:'Khăn trong phòng tắm',alt:'Khăn trắng gấp trên mặt đá trong phòng tắm khách sạn',description:'Chọn kích thước và số lượng theo nhu cầu khách và chu kỳ giặt.'}]},
   nl: {
     title:'Textiel in uw gastenverblijf',
     intro:'Sfeerbeelden tonen hoe beddengoed en badtextiel in een accommodatie worden gebruikt. Ze stellen geen benoemd hotelproject of specifiek catalogusartikel voor.',
@@ -153,7 +156,7 @@ const hospitalityGalleryCopy: Record<string, { title: string; intro: string; ite
 export default function HotelsPage() {
   const { t, i18n } = useTranslation();
   const langPrefix = `/${i18n.language}`;
-  const galleryCopy = hospitalityGalleryCopy[i18n.language] || hospitalityGalleryCopy.en;
+  const galleryCopy = localeDictionary(i18n.language)._site?.ui?.hospitality || hospitalityGalleryCopy[i18n.language] || hospitalityGalleryCopy.en;
   const siteName = "Slumbazen";
   const pageTitle = t('seo.hotels.title', { siteName });
   const pageDescription = t('seo.hotels.description');

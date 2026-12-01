@@ -1,0 +1,1405 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "bedding": "Perlengkapan Tidur & Lainnya",
+    "towels": "Handuk Hotel",
+    "learn": "Informasi Teknis",
+    "shopItems": {
+      "collections": "Koleksi Utama",
+      "gallery": "Katalog Utama",
+      "whiteSheets": "Seprai Putih",
+      "premiumColors": "Pilihan Warna",
+      "beddingSets": "Set Perlengkapan Tidur Lengkap"
+    },
+    "learnItems": {
+      "materials": "Informasi Jenis Kain",
+      "whatIsTencel": "Apa itu Tencel™?",
+      "sizes": "Pilihan Ukuran",
+      "blog": "Artikel"
+    },
+    "hotelB2B": "Untuk Hotel & Mitra (B2B)",
+    "shippingWarranty": "Pengiriman & Garansi",
+    "contact": "Hubungi Kami",
+    "openMenu": "Buka menu utama",
+    "closeMenu": "Tutup menu",
+    "mainNavigation": "Navigasi utama",
+    "mobileNavigation": "Menu",
+    "languageSwitcher": "Pilihan bahasa",
+    "blog": "Jurnal linen",
+    "collections": "Koleksi",
+    "languageError": "Bahasa belum dapat dimuat. Coba lagi atau buka tautan di tab baru."
+  },
+  "footer": {
+    "companyName": "Slumba ZEN",
+    "companyNameRich": "Slumba ZEN",
+    "contactUs": "Hubungi Kami",
+    "allRightsReserved": "Hak cipta dilindungi",
+    "sitemapLinks": {
+      "collections": "Koleksi",
+      "materials": "Bahan",
+      "hotels": "Untuk Hotel & B2B",
+      "gallery": "Galeri",
+      "delivery": "Pengiriman & Garansi",
+      "contact": "Hubungi Kami"
+    },
+    "exploreTitle": "Jelajahi",
+    "aboutUsSnippet": "Tekstil pilihan untuk kamar tidur yang menenangkan dan ruang yang nyaman untuk menyambut tamu. Jelajahi katalog dan tanyakan detail yang Anda perlukan.",
+    "followOnFacebook": "Ikuti kami di Facebook",
+    "followOnInstagram": "Ikuti kami di Instagram",
+    "followOnTikTok": "Ikuti kami di TikTok",
+    "followOnYouTube": "Ikuti kami di YouTube",
+    "followOnTwitter": "Ikuti kami di Twitter",
+    "followOnLinkedIn": "Ikuti kami di LinkedIn",
+    "followOnPinterest": "Ikuti kami di Pinterest"
+  },
+  "galleryPage": {
+    "title": "Galeri Produk",
+    "description": "Jelajahi tekstur, warna, dan inspirasi penataan perlengkapan tidur, lalu bandingkan ukuran serta detail produk katalog yang Anda minati.",
+    "filterTitle": "Filter Sesuai Kebutuhan Anda",
+    "filterProductType": "Jenis Produk:",
+    "filterFabric": "Jenis Kain:",
+    "filterSize": "Ukuran:",
+    "filterTC": "Kerapatan Benang:",
+    "filterPrice": "Kisaran Harga (THB):",
+    "productTypes": {
+      "all": "Semua Jenis",
+      "fittedSheet": "Seprai Karet",
+      "flatSheet": "Seprai Datar",
+      "duvetCover": "Sarung Duvet",
+      "pillowCase": "Sarung Bantal",
+      "bolsterCase": "Sarung Guling",
+      "beddingSet": "Set Perlengkapan Tidur",
+      "towel": "Handuk",
+      "title": "Jenis produk"
+    },
+    "fabricTypes": {
+      "all": "Semua Kain",
+      "softTex": "Soft-Tex",
+      "cotton100": "Katun 100%",
+      "cottonAntiDust": "Katun",
+      "cvc50": "CVC 50/50",
+      "cvc60": "CVC 60/40",
+      "cottonTowel": "Handuk Katun",
+      "title": "Bahan"
+    },
+    "sizes": {
+      "all": "Semua Ukuran",
+      "s35_10": "3.5 ft (tebal kasur 10 inci)",
+      "q50_10": "5 ft (tebal kasur 10 inci)",
+      "k60_12": "6 ft (tebal kasur 12 inci)",
+      "flat_s35": "72\" × 110\" (untuk 3.5 ft)",
+      "flat_q50": "90\" × 110\" (untuk 5 ft)",
+      "flat_k60": "110\" × 110\" (untuk 6 ft)",
+      "duvet_s35": "70\" × 90\" (untuk 3.5 ft)",
+      "duvet_q50": "90\" × 90\" (untuk 5 ft)",
+      "duvet_k60": "100\" × 90\" (untuk 6 ft)",
+      "pillow_std": "Sarung Bantal Standar",
+      "bolster_14x44": "14″ × 44″",
+      "bolster_27x40": "27″ × 40″",
+      "towel_std": "27\" × 54\"",
+      "towel_large": "30\" × 60\"",
+      "title": "Ukuran"
+    },
+    "tcRanges": {
+      "all": "Semua Tingkat",
+      "low": "400",
+      "medium": "500",
+      "high": "600+",
+      "title": "Kerapatan benang"
+    },
+    "resultsInfoPaginated": "Menampilkan {{count}} dari {{total}} produk (Halaman {{currentPage}} dari {{totalPages}})",
+    "noResults": {
+      "title": "Tidak ada produk yang sesuai",
+      "description": "Coba ubah filter Anda.",
+      "button": "Atur ulang filter"
+    },
+    "noProductsFound": "Produk Tidak Ditemukan",
+    "noProductsSuggestion": "Coba sesuaikan filter pencarian Anda.",
+    "clearFilters": "Hapus Filter",
+    "prevPage": "Sebelumnya",
+    "nextPage": "Berikutnya",
+    "paginationLabel": "Navigasi halaman hasil",
+    "paginationNav": "Halaman {{currentPage}} dari {{totalPages}}",
+    "filtersTitle": "Filter",
+    "resetFilters": "Atur ulang filter",
+    "resultsFound": "{{count}} produk",
+    "priceRange": {
+      "title": "Harga"
+    }
+  },
+  "beddingSetCard": {
+    "specFabric": "Kain",
+    "specTC": "Kerapatan benang",
+    "specWeight": "Berat",
+    "specSize": "Ukuran",
+    "productType": "Jenis",
+    "specPattern": "Motif",
+    "contactToOrder": "Hubungi untuk Memesan",
+    "showMore": "Baca Selengkapnya",
+    "showLess": "Tampilkan Lebih Sedikit"
+  },
+  "product": {
+    "tcUnitFormat": "{{count}} benang per inci persegi",
+    "weightUnitFormat": "{{count}} lb per lusin",
+    "per_dozen": "lusin"
+  },
+  "deliveryWarrantyPage": {
+    "mainTitle": "Kebijakan Pengiriman & Garansi",
+    "shippingPolicyTitle": "📦 Kebijakan Pengiriman",
+    "domesticShippingTitle": "🚚 Pengiriman Domestik (Thailand)",
+    "domesticTimeTitle": "Waktu Pengiriman",
+    "domesticTimeDesc": "Pastikan perkiraan waktu pengiriman dalam penawaran sesuai dengan produk, jumlah, dan tujuan pengiriman.",
+    "domesticServicesTitle": "Layanan Pengiriman",
+    "domesticServicesDesc": "Pastikan jasa pengiriman dan metode pembayaran yang didukung sebelum memesan.",
+    "domesticFreeShippingTitle": "Gratis Ongkos Kirim",
+    "domesticFreeShippingDesc": "Tanyakan ongkos kirim dan ketentuan gratis ongkos kirim yang mungkin berlaku untuk pesanan Anda sebelum membayar.",
+    "domesticPackagingTitle": "Kemasan",
+    "domesticPackagingDesc": "Pastikan kemasan sesuai dengan produk dan tujuan pengiriman. Gambar editorial tidak menampilkan kemasan toko yang sebenarnya.",
+    "internationalShippingTitle": "✈️ Pengiriman Internasional",
+    "internationalCountriesTitle": "Negara Tujuan Pengiriman",
+    "internationalCountriesDesc": "Berikan negara, kota, dan kode pos agar ketersediaan layanan serta batasannya dapat diperiksa.",
+    "internationalCompaniesTitle": "Perusahaan Pengiriman",
+    "internationalCompaniesDesc": "Pastikan jasa pengiriman, metode pelacakan, dan tanggung jawab atas prosedur di negara tujuan tercantum dalam penawaran.",
+    "internationalCostTitle": "Biaya Pengiriman",
+    "internationalCostDesc": "Minta rincian total harga barang, ongkos kirim, pajak, dan biaya terkait sebelum membayar.",
+    "internationalDocsTitle": "Dokumen Pengiriman",
+    "internationalDocsDesc": "Sebutkan dokumen yang diperlukan dan detail importir agar ketersediaan dokumen dapat dikonfirmasi.",
+    "warrantyPolicyTitle": "✅ Kebijakan Garansi dan Pengembalian",
+    "returnExchangePolicyTitle": "Kebijakan Penukaran/Pengembalian",
+    "returnPeriodTitle": "Batas Waktu Pengajuan Penukaran/Pengembalian",
+    "returnPeriodDesc": "Pastikan batas waktu pelaporan yang berlaku untuk pesanan tercantum dalam penawaran atau ketentuan tertulis.",
+    "returnConditionsTitle": "Syarat Penukaran/Pengembalian",
+    "returnCondition1": "Dokumentasikan kondisi produk saat diterima.",
+    "returnCondition2": "Tanyakan terlebih dahulu sebelum mencuci atau menggunakan produk selama masalah sedang ditinjau.",
+    "returnCondition3": "Simpan kemasan, label, dan detail pesanan untuk penilaian.",
+    "returnReasonTitle": "Catatan",
+    "returnReasonDesc": "Laporkan masalah beserta nomor referensi pesanan dan foto agar ketentuan yang berlaku dapat diperiksa.",
+    "returnProcessTitle": "Proses Penukaran/Pengembalian",
+    "returnProcessStep1": "Hubungi tim kami, jelaskan masalahnya, dan lampirkan foto produk yang jelas.",
+    "returnProcessStep2": "Tunggu tim kami meninjau produk dan memberi tahu hasilnya.",
+    "returnProcessStep3": "Pastikan hasil penilaian, tanggung jawab ongkos kirim pengembalian, serta metode dan waktu pengembalian dana disepakati secara tertulis.",
+    "careInstructionsTitle": "🧼 Petunjuk Perawatan Produk",
+    "careWashTitle": "Pencucian",
+    "careWashDesc": "Gunakan program dan suhu pencucian yang tertera pada label perawatan produk.",
+    "careBleachTitle": "Pemutih",
+    "careBleachDesc": "Gunakan pemutih hanya jika diizinkan pada label perawatan, dan jangan mencampur bahan kimia sendiri.",
+    "careDryTitle": "Pengeringan",
+    "careDryDesc": "Keringkan sesuai label perawatan dan hindari menyimpan tekstil dalam keadaan lembap.",
+    "careIronTitle": "Penyetrikaan",
+    "careIronDesc": "Periksa simbol setrika dan tingkat panas yang sesuai dengan komposisi kain.",
+    "moreQuestionsTitle": "📲 Masih Ada Pertanyaan?",
+    "moreQuestionsDesc": "Telepon +66 81 851 9922 untuk membahas pesanan Anda.",
+    "commitmentText": "🌟 Kami berupaya mendukung kenyamanan istirahat Anda melalui produk yang sesuai kebutuhan dan layanan purnajual yang membantu."
+  },
+  "contactPage": {
+    "mainTitle": "Hubungi Slumba ZEN",
+    "subtitle": "Kami siap membantu Anda, baik untuk pertanyaan produk, permintaan penawaran B2B, maupun rencana kunjungan ke ruang pamer kami.",
+    "detailsTitle": "Informasi Kontak dan Lokasi",
+    "legalNameEntity": "Slumba ZEN",
+    "addressLabel": "Alamat",
+    "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Silom District, Bangrak, Bangkok 10500 THAILAND",
+    "structuredAddress": {
+      "streetAddress": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road",
+      "addressLocality": "Bangrak",
+      "addressRegion": "Bangkok",
+      "postalCode": "10500",
+      "addressCountry": "TH"
+    },
+    "phoneWhatsAppLabel": "Telepon / WhatsApp",
+    "phone1": "+66 81 851 9922",
+    "lineLabel": "ID LINE",
+    "lineId": "kris.bkk",
+    "emailLabel": "Email",
+    "emailValue": "info@slumbazen.com",
+    "hoursLabel": "Jam Operasional",
+    "hoursValue": "Senin - Sabtu: 08.00 - 21.00; Minggu: 09.00 - 18.00",
+    "mapTitle": "Temukan Kami di Sini",
+    "mapAriaLabel": "Lihat lokasi kami di Google Maps",
+    "callLabel": "Telepon"
+  },
+  "homePage": {
+    "missionQuote": "Perlengkapan tidur dan handuk untuk rumah serta perhotelan",
+    "missionExplanation": "Jelajahi seprai karet, sarung bantal, sarung duvet, dan handuk berdasarkan ukuran serta spesifikasi. Bandingkan produk katalog dan kirimkan detailnya kepada SlumbaZEN untuk mendapatkan penawaran.",
+    "hero": {
+      "title": "Perlengkapan tidur pilihan untuk istirahat yang lebih tenang",
+      "subtitle": "Tekstil pilihan untuk kamar tidur yang menenangkan dan ruang yang nyaman untuk menyambut tamu. Jelajahi katalog dan tanyakan detail yang Anda perlukan.",
+      "ctaButton": "Jelajahi Semua Koleksi"
+    },
+    "visualShowcase": {
+      "alt1": "Set perlengkapan tidur putih ditata rapi di atas tempat tidur",
+      "alt2": "Perlengkapan tidur abu-abu dalam kamar tidur modern",
+      "alt3": "Tampilan dekat seprai krem yang memperlihatkan tekstur kain",
+      "alt4": "Kamar tidur modern dengan perlengkapan tidur biru bergaya hotel",
+      "alt5": "Tempat tidur yang ditata elegan dengan selimut tambahan yang tebal",
+      "alt6": "Kamar tidur minimalis dengan perlengkapan tidur bernuansa putih dan abu-abu",
+      "alt7": "Tampilan dekat tempat tidur dengan beberapa lapis tekstil",
+      "alt8": "Perlengkapan tidur putih dekoratif di kamar yang terang dan lapang",
+      "alt9": "Tampilan dekat tekstur kain bergaya linen hotel",
+      "alt10": "Tempat tidur yang ditata dengan beragam bantal tebal"
+    },
+    "brandStory": {
+      "mainTitle": "Seni Beristirahat... di Rumah Anda Sendiri",
+      "intro_p1": "Slumba ZEN berangkat dari keyakinan sederhana: tidur yang memulihkan adalah bagian penting dari hidup yang seimbang. Kami memadukan makna 'Slumber' dan 'Zen' untuk menghadirkan ketenangan di kamar tidur Anda.",
+      "intro_p2": "Mulailah dari ukuran dan tampilan yang Anda butuhkan. Jelajahi seprai putih polos atau bergaris, perlengkapan satuan, dan handuk; kirimkan pertanyaan terperinci saat Anda siap.",
+      "quality_title": "Kualitas Dimulai dari Setiap Serat",
+      "quality_intro": "Katun adalah jenis serat; polos dan bergaris menjelaskan tampilan kain. CVC adalah kategori campuran, sehingga proporsi katun/poliester perlu diperiksa untuk setiap produk. “Soft-Tex” adalah nama katalog dan tidak menetapkan komposisi serat. Bandingkan produk dengan dasar yang sama menggunakan spesifikasi pemasok dan sampel fisik bila tersedia.",
+      "quality_point1": "Bandingkan rasa kain saat disentuh dan sirkulasi udaranya menggunakan sampel.",
+      "quality_point2": "Sesuaikan proses perawatan dengan kain dan penggunaannya.",
+      "quality_point3": "Periksa ukuran, jahitan, dan detail produk sebelum memesan."
+    },
+    "whyUs": {
+      "mainTitle": "★ Mengapa Memilih Slumba ZEN?",
+      "subTitle": "Tekstil pilihan untuk kamar tidur yang menenangkan dan ruang yang nyaman untuk menyambut tamu. Jelajahi katalog dan tanyakan detail yang Anda perlukan.",
+      "item1": {
+        "title": "1. Mengenal katun",
+        "description": "Katun adalah jenis serat; polos dan bergaris menjelaskan tampilan kain. CVC adalah kategori campuran, sehingga proporsi katun/poliester perlu diperiksa untuk setiap produk. “Soft-Tex” adalah nama katalog dan tidak menetapkan komposisi serat. Bandingkan produk dengan dasar yang sama menggunakan spesifikasi pemasok dan sampel fisik bila tersedia.",
+        "linkText": "Pelajari Katun",
+        "image": {
+          "title": "Perlengkapan tidur katun di kamar hotel",
+          "alt": "Perlengkapan tidur hotel putih dengan tampilan dof menyerupai katun, dilihat serong dari ujung tempat tidur",
+          "description": "Ilustrasi kamar hotel dengan kain berpermukaan dof, lipatan alami, dan sudut seprai yang diselipkan. Pastikan komposisi serat serta konstruksi produk yang sebenarnya."
+        }
+      },
+      "item2": {
+        "title": "2. Tencel™ Lyocell: Mengenal kelembutan serat",
+        "description": "TENCEL™ adalah merek serat selulosa milik Lenzing, termasuk Lyocell dan Modal. Nama serat saja tidak menjelaskan campuran, tenunan, atau kebutuhan perawatan kain jadi. Tanyakan komposisi yang tepat dan informasi pendukung produk sebelum memilih perlengkapan tidur. Informasi serat secara umum tidak mengonfirmasi produk atau sertifikasi SlumbaZEN.",
+        "linkText": "Apa itu Tencel™?",
+        "image": {
+          "title": "Jatuh kain menyerupai Lyocell di kamar hotel",
+          "alt": "Perlengkapan tidur berwarna pucat dengan lipatan lembut di tempat tidur hotel di samping jendela terang",
+          "description": "Ilustrasi kamar hotel untuk panduan Lyocell. Jatuh kain yang lembut tidak membuktikan kandungan serat TENCEL™ atau sertifikasi produk."
+        }
+      },
+      "item3": {
+        "title": "3. Bandingkan Soft-Tex & CVC",
+        "description": "Katun adalah jenis serat; polos dan bergaris menjelaskan tampilan kain. CVC adalah kategori campuran, sehingga proporsi katun/poliester perlu diperiksa untuk setiap produk. “Soft-Tex” adalah nama katalog dan tidak menetapkan komposisi serat. Bandingkan produk dengan dasar yang sama menggunakan spesifikasi pemasok dan sampel fisik bila tersedia.",
+        "linkText": "Jelajahi Soft-Tex & CVC",
+        "image": {
+          "title": "Pilihan kain hotel polos dan bergaris",
+          "alt": "Seprai putih polos terlipat di atas perlengkapan tidur bergaris halus dalam kamar hotel dengan pencahayaan hangat",
+          "description": "Ilustrasi kamar hotel untuk membandingkan pilihan kain dalam katalog. Tampilan saja tidak menetapkan komposisi Soft-Tex atau campuran CVC."
+        }
+      },
+      "item4": {
+        "title": "4. Detail Kualitas & Informasi yang Jelas",
+        "description": "Kerapatan benang didasarkan pada jumlah benang lusi dan pakan pada panjang yang ditetapkan. Informasinya perlu mencakup metode penghitungan dan satuan. Dasar pengukuran yang berbeda tidak dapat dibandingkan hanya dengan mengubah angka. Mintalah spesifikasi asli pemasok untuk produk yang Anda minati.",
+        "linkText": "Pahami Kualitas Kain",
+        "image": {
+          "title": "Memeriksa detail perlengkapan tidur hotel",
+          "alt": "Petugas tata graha hotel memeriksa kelim dan jahitan sarung bantal putih di samping tempat tidur",
+          "description": "Ilustrasi kamar hotel yang menunjukkan pemeriksaan jahitan dan penyelesaian kain. Gunakan spesifikasi produk serta metode penghitungan pemasok untuk membandingkan kualitas kain."
+        }
+      },
+      "ctaButton": "Lihat Semua Detail Kain",
+      "imageCaption": "Ilustrasi kamar hotel"
+    },
+    "problems": {
+      "mainTitle": "Pilih sesuai kenyamanan dan penggunaan sehari-hari",
+      "item1": {
+        "problem": "Kain kasar yang terasa mengganggu",
+        "solution": "Rasakan sampel kain dan periksa komposisi produk yang Anda inginkan."
+      },
+      "item2": {
+        "problem": "Malam yang panas, pengap, dan berkeringat",
+        "solution": "Pertimbangkan serat, tenunan, berat kain, dan kondisi kamar secara bersamaan."
+      },
+      "item3": {
+        "problem": "Seprai mudah terlepas",
+        "solution": "Ukur lebar, panjang, dan ketebalan total kasur, termasuk alas tambahan. Bandingkan ketiganya dengan seprai karet yang dipilih. Katalog saat ini mencantumkan ketebalan kasur 10 dan 12 inci; tidak semua seprai cocok untuk ketebalan 14 inci. Sarung bantal, sarung guling, dan sarung duvet memerlukan pengukuran tersendiri."
+      },
+      "item4": {
+        "problem": "Warna cepat pudar",
+        "solution": "Periksa pilihan warna yang tersedia dan label perawatan sebelum memesan."
+      }
+    },
+    "discoverWorld": {
+      "mainTitle": "Jelajahi Dunia Slumba ZEN",
+      "item1": {
+        "title": "Jenis Kain Kami",
+        "description": "Kenali katun, Tencel™, dan pilihan kain lainnya.",
+        "buttonText": "Lihat Informasi Kain"
+      },
+      "item2": {
+        "title": "Galeri Inspirasi",
+        "description": "Jelajahi gambar perlengkapan tidur dan detail katalog.",
+        "buttonText": "Jelajahi Galeri"
+      },
+      "item3": {
+        "title": "Untuk Bisnis B2B",
+        "description": "Pilihan perlengkapan tidur untuk hotel dan mitra usaha.",
+        "buttonText": "Lihat Penawaran B2B"
+      },
+      "item4": {
+        "title": "Hubungi Kami",
+        "description": "Sampaikan kebutuhan Anda dan referensi produk yang sedang Anda pertimbangkan.",
+        "buttonText": "Hubungi untuk Bertanya"
+      }
+    },
+    "consultation": {
+      "title": "Diskusikan kebutuhan perlengkapan tidur Anda",
+      "description": "Jelaskan jenis properti, jumlah kamar, jumlah setiap perlengkapan, ukuran tempat tidur, kain pilihan, dan tujuan pengiriman. Pilih permintaan penawaran atau pertanyaan sampel di bawah. Ketersediaan, jumlah minimum, ketentuan sampel, dan waktu pengiriman perlu dikonfirmasi sebelum ada kesepakatan.",
+      "ctaButton1": "Hubungi untuk Penawaran",
+      "ctaButton2": "Jelajahi Produk"
+    }
+  },
+  "collectionsPage": {
+    "mainTitle": "Pilih Berdasarkan Kategori Produk",
+    "mainDescription": "Jelajahi perlengkapan tidur putih, perlengkapan satuan, perencanaan set, dan tekstil kamar mandi. Pilih kategori untuk melihat detail dan pilihan pertanyaan.",
+    "categoryWhite": {
+      "title": "Seprai Putih",
+      "description": "Tampilan klasik yang mudah dipadukan, menghadirkan suasana bersih, nyaman, dan elegan.",
+      "buttonText": "Jelajahi Seprai Putih"
+    },
+    "categoryColors": {
+      "title": "Pertanyaan tentang warna",
+      "description": "Katalog saat ini memuat produk berwarna putih. Beri tahu warna, ukuran, dan jumlah yang Anda inginkan agar pilihan yang sesuai dapat diperiksa. Pertanyaan ini tidak mengonfirmasi stok warna atau layanan produksi sesuai pesanan.",
+      "buttonText": "Siapkan pertanyaan"
+    },
+    "categorySets": {
+      "title": "Set Perlengkapan Tidur Lengkap",
+      "description": "Pilih perlengkapan satuan sesuai kebutuhan: seprai karet, sarung bantal, dan sarung duvet terpisah bila diperlukan. Minta konfirmasi tertulis untuk setiap isi set, ukuran, dan total harga sebelum memesan. Sarung duvet tidak termasuk isi duvet.",
+      "buttonText": "Lihat detail"
+    },
+    "cta": {
+      "title": "Masih Ragu? Kenali Kain Kami Lebih Jauh",
+      "description": "Pelajari karakteristik setiap kain untuk membantu Anda memilih.",
+      "button": "Buka Panduan Kain"
+    }
+  },
+  "materialsPage": {
+    "mainTitle": "Panduan Kain Perlengkapan Tidur",
+    "mainDescription": "Bedakan jenis serat, tampilan, dan kerapatan benang. Kenali katun, CVC, serta nama katalog Soft-Tex, berikut spesifikasi yang perlu ditanyakan sebelum memilih.",
+    "qualityVsPrice": {
+      "title": "Bandingkan kain dengan spesifikasi yang jelas",
+      "p1": "Katun adalah jenis serat; polos dan bergaris menjelaskan tampilan kain. CVC adalah kategori campuran, sehingga proporsi katun/poliester perlu diperiksa untuk setiap produk. “Soft-Tex” adalah nama katalog dan tidak menetapkan komposisi serat. Bandingkan produk dengan dasar yang sama menggunakan spesifikasi pemasok dan sampel fisik bila tersedia.",
+      "p2": "Kerapatan benang didasarkan pada jumlah benang lusi dan pakan pada panjang yang ditetapkan. Informasinya perlu mencakup metode penghitungan dan satuan. Dasar pengukuran yang berbeda tidak dapat dibandingkan hanya dengan mengubah angka. Mintalah spesifikasi asli pemasok untuk produk yang Anda minati.",
+      "p3": "Kerapatan dengan satuan atau metode penghitungan berbeda tidak sebaiknya dibandingkan langsung. Mintalah spesifikasi asli pemasok sebelum menarik kesimpulan.",
+      "p4": "Sertifikasi harus didukung dokumen untuk produk yang bersangkutan. Informasi serat secara umum bukan sertifikasi produk SlumbaZEN.",
+      "p5": "Ukur lebar, panjang, dan ketebalan total kasur, termasuk alas tambahan. Bandingkan ketiganya dengan seprai karet yang dipilih. Katalog saat ini mencantumkan ketebalan kasur 10 dan 12 inci; tidak semua seprai cocok untuk ketebalan 14 inci. Sarung bantal, sarung guling, dan sarung duvet memerlukan pengukuran tersendiri.",
+      "p6": "Bandingkan harga bersama kebutuhan penggunaan, pencucian, dan penggantian dari waktu ke waktu."
+    },
+    "cotton": {
+      "title": "Katun — mengenal kainnya",
+      "intro": "Katun adalah serat alami. Kinerja kain jadi bergantung pada kualitas serat, benang, tenunan, dan proses penyelesaian. Pastikan komposisi serta konstruksi setiap produk.",
+      "advantagesTitle": "Hal yang perlu dibandingkan saat memilih katun",
+      "advantage1": "Bandingkan sirkulasi udara menggunakan sampel kain jadi dengan mempertimbangkan campuran, tenunan, dan kondisi ruangan.",
+      "advantage2": "Periksa komposisi serat, jangan hanya mengandalkan nama dagang.",
+      "advantage3": "Periksa toleransi penyusutan dan label perawatan produk.",
+      "advantage4": "Rasakan sampel untuk memilih tekstur dan kenyamanan yang Anda sukai.",
+      "cta": "Jelajahi produk katun"
+    },
+    "softTex": {
+      "title": "Soft-Tex — bandingkan rasa kain dan perawatannya",
+      "description": "Katun adalah jenis serat; polos dan bergaris menjelaskan tampilan kain. CVC adalah kategori campuran, sehingga proporsi katun/poliester perlu diperiksa untuk setiap produk. “Soft-Tex” adalah nama katalog dan tidak menetapkan komposisi serat. Bandingkan produk dengan dasar yang sama menggunakan spesifikasi pemasok dan sampel fisik bila tersedia.",
+      "advantagesTitle": "Hal yang perlu dinilai pada sampel Soft-Tex",
+      "advantage1": "Nilai sampel untuk menemukan kelembutan yang Anda sukai.",
+      "advantage2": "Tanyakan proses pencucian dan kebutuhan penyetrikaan produk.",
+      "advantage3": "Periksa hasil pengeringan menggunakan sistem pencucian yang sebenarnya.",
+      "advantage4": "Bandingkan biaya pembelian, perawatan, dan penggantian secara bersamaan."
+    },
+    "cvc": {
+      "title": "CVC - Pertimbangkan Kenyamanan dan Ketahanan",
+      "description": "Katun adalah jenis serat; polos dan bergaris menjelaskan tampilan kain. CVC adalah kategori campuran, sehingga proporsi katun/poliester perlu diperiksa untuk setiap produk. “Soft-Tex” adalah nama katalog dan tidak menetapkan komposisi serat. Bandingkan produk dengan dasar yang sama menggunakan spesifikasi pemasok dan sampel fisik bila tersedia.",
+      "advantagesTitle": "Hal yang perlu diperiksa pada CVC:",
+      "advantage1": "Pastikan proporsi campuran untuk produk yang dipilih.",
+      "advantage2": "Bandingkan kerutan, pencucian, dan pengeringan menggunakan sampel.",
+      "advantage3": "Periksa label perawatan dan informasi ketahanan warna yang tersedia.",
+      "advantage4": "Nilai kesesuaian untuk pencucian berulang dan anggaran penggantian."
+    },
+    "tencel": {
+      "title": "TENCEL™ Lyocell — rasa kain dan jatuhnya kain",
+      "description": "TENCEL™ adalah merek serat selulosa milik Lenzing, termasuk Lyocell dan Modal. Nama serat saja tidak menjelaskan campuran, tenunan, atau kebutuhan perawatan kain jadi. Tanyakan komposisi yang tepat dan informasi pendukung produk sebelum memilih perlengkapan tidur. Informasi serat secara umum tidak mengonfirmasi produk atau sertifikasi SlumbaZEN.",
+      "advantage1": "Bandingkan kehalusan, kelembutan, dan jatuhnya kain pada sampel kain jadi.",
+      "advantage2": "Nilai sirkulasi udara dan kenyamanan terkait kelembapan bersama campuran, tenunan, dan kondisi ruangan.",
+      "advantage3": "Mintalah bukti pengujian sebelum menganggap kain jadi memiliki kemampuan antibakteri.",
+      "advantage4": "Kenyamanan pada kulit berbeda-beda; nilai sampel sebelum memilih.",
+      "cta": "Mengenal TENCEL™"
+    },
+    "misconceptions": {
+      "title": "Kesalahpahaman Umum tentang Perlengkapan Tidur",
+      "item1": {
+        "title": "'Kerapatan Benang Lebih Tinggi Selalu Lebih Baik?'",
+        "content": "Tidak selalu. Kualitas kain tidak hanya ditentukan oleh kerapatan, tetapi juga oleh faktor lain:",
+        "point1": "Panjang dan kualitas serat berperan, tetapi label katun serat panjang saja tidak menjamin kualitas kain jadi.",
+        "point2": "Kerapatan benang didasarkan pada jumlah benang lusi dan pakan pada panjang yang ditetapkan. Informasinya perlu mencakup metode penghitungan dan satuan. Dasar pengukuran yang berbeda tidak dapat dibandingkan hanya dengan mengubah angka. Mintalah spesifikasi asli pemasok untuk produk yang Anda minati."
+      },
+      "item2": {
+        "title": "'Apakah Tencel Sama dengan Sutra Buatan?'",
+        "content": "TENCEL™ adalah merek serat selulosa milik Lenzing, termasuk Lyocell dan Modal. Nama serat saja tidak menjelaskan campuran, tenunan, atau kebutuhan perawatan kain jadi. Tanyakan komposisi yang tepat dan informasi pendukung produk sebelum memilih perlengkapan tidur. Informasi serat secara umum tidak mengonfirmasi produk atau sertifikasi SlumbaZEN."
+      },
+      "item3": {
+        "title": "'Apakah Seprai Putih Mudah Bernoda dan Sulit Dirawat?'",
+        "content": "Warna putih memiliki beberapa kelebihan yang dapat dipertimbangkan:",
+        "point1": "Noda lebih mudah terlihat pada kain putih, tetapi warna saja tidak menjamin kebersihan. Pencucian dan penyimpanan tetap penting.",
+        "point2": "Gunakan pemutih hanya jika diizinkan pada label perawatan dan oleh pemasok."
+      }
+    },
+    "shopTips": {
+      "title": "✨ Tips Memilih Perlengkapan Tidur ✨",
+      "tip1": {
+        "segment1": "Jangan menilai kain hanya dari gambar atau angka kerapatan! Jika ragu, ",
+        "link": "konsultasikan dengan tim kami",
+        "segment2": " untuk menanyakan kain dan ketebalannya sebelum memutuskan, terutama untuk pesanan besar."
+      },
+      "tip2": "Bandingkan kualitas serat dan konstruksi kain, lalu nilai sampel setelah dicuci untuk memeriksa pilling, serat lepas, dan kenyamanan. Mintalah informasi pengujian produk yang relevan jika tersedia.",
+      "tip3": "Tenunan sateen biasanya memiliki permukaan halus yang sedikit mengilap; percale biasanya terasa lebih tegas dan segar. Bandingkan kain jadi, termasuk campuran dan penyempurnaannya, untuk memilih rasa yang Anda sukai.",
+      "tip4": "Tanyakan cara menghitung benang berlapis karena metode penghitungan dapat menghasilkan angka berbeda. Nilai kualitas serat, tenunan, dan rasa kain bersama jumlah benang.",
+      "tip5": "Pertimbangkan ketebalan kasur: pilih seprai karet dengan kedalaman sudut yang sesuai agar terpasang dengan baik dan tidak mudah terlepas."
+    },
+    "faq": {
+      "title": "Pertanyaan yang Sering Diajukan (FAQ)",
+      "item1": {
+        "q": "Apa perbedaan seprai hotel dan seprai biasa?",
+        "a": "Pemilihan untuk hotel perlu mempertimbangkan pencucian berulang, konsistensi ukuran, penyimpanan, dan anggaran penggantian. Periksa kinerja sebenarnya menggunakan sampel dan dokumen produk."
+      },
+      "item2": {
+        "q": "Jenis katun apa yang paling sesuai untuk hotel?",
+        "a": "Pilih berdasarkan spesifikasi kain jadi, sampel, label perawatan, dan proses pencucian Anda. Asal katun atau label benang sisir saja tidak membuktikan ketahanan atau ketahanan terhadap bulu kain. Mintalah informasi pengujian produk sebelum membandingkan kinerjanya."
+      },
+      "item3": {
+        "q": "Apakah ada seprai yang tidak perlu disetrika?",
+        "a": "Kerutan bergantung pada komposisi, tenunan, dan penyelesaian, bukan nama serat saja. Tanyakan petunjuk perawatan untuk produk yang bersangkutan."
+      },
+      "item4": {
+        "q": "Bagaimana merawat berbagai jenis seprai?",
+        "a": "Ikuti petunjuk perawatan pada label produk atau tanyakan kepada kami. Jika label mengizinkan, gunakan air dingin atau hangat hingga 40°C, putaran rendah, serta pengeringan teduh atau suhu rendah. Hindari pemutih klorin pada kain berwarna."
+      }
+    }
+  },
+  "whatIsTencelPage": {
+    "mainTitle": "Mengenal TENCEL™",
+    "mainDescription": "TENCEL™ adalah merek serat selulosa milik Lenzing, termasuk Lyocell dan Modal. Nama serat saja tidak menjelaskan campuran, tenunan, atau kebutuhan perawatan kain jadi. Tanyakan komposisi yang tepat dan informasi pendukung produk sebelum memilih perlengkapan tidur. Informasi serat secara umum tidak mengonfirmasi produk atau sertifikasi SlumbaZEN.",
+    "introSection": {
+      "title": "Apa itu Tencel™ dan Apa Karakteristiknya?"
+    },
+    "whatIsIt": {
+      "intro": "Tencel™ adalah merek serat Lyocell dan Modal yang diproduksi oleh perusahaan Austria, Lenzing AG. Berikut informasi dasar mengenai asal dan proses produksinya:",
+      "point1": "Serat selulosa ini dibuat dari pulp kayu. Periksa jenis serat dan dokumen produsen.",
+      "point2": "Lenzing menjelaskan produksi TENCEL™ Lyocell sebagai proses siklus tertutup. Informasi serat ini tidak menetapkan asal atau sertifikasi setiap produk jadi.",
+      "point3": "Komposisi, tenunan, dan penyelesaian memengaruhi kain jadi, jadi periksa informasi khusus untuk setiap produk."
+    },
+    "featuresTitle": "Karakteristik Kain Tencel™ yang Perlu Dikenali",
+    "features": {
+      "item1": {
+        "title": "Rasa permukaan dan jatuhnya kain",
+        "description": "Rasakan sampel kain jadi untuk menilai kehalusan, kelembutan, dan jatuhnya kain. Bandingkan rasanya pada kulit sebelum memilih."
+      },
+      "item2": {
+        "title": "Sirkulasi udara dan kenyamanan",
+        "description": "Serat selulosa berinteraksi dengan kelembapan, sedangkan kenyamanan penggunaan juga bergantung pada komposisi, tenunan, dan kondisi kamar."
+      },
+      "item3": {
+        "title": "Perawatan dan kebersihan",
+        "description": "Jangan menganggap produk memiliki kemampuan antibakteri atau antitungau tanpa pengujian khusus produk. Ikuti label perawatan untuk pencucian dan penyimpanan."
+      },
+      "item4": {
+        "title": "Nilai kenyamanan pada kulit menggunakan sampel",
+        "description": "Kenyamanan pada kulit berbeda menurut orang dan kain. Nilai sampel dan pastikan komposisinya sebelum memilih."
+      },
+      "item5": {
+        "title": "Warna dan perawatan kain jadi",
+        "description": "Periksa warna yang tersedia, petunjuk pencucian, dan informasi ketahanan warna untuk produk jadi, alih-alih menyimpulkannya dari nama serat."
+      }
+    },
+    "care": {
+      "title": "Merawat Kain Tencel™ Anda",
+      "intro": "Untuk menjaga kondisi kain Tencel™ Anda, sesuaikan perawatan dengan label produk:",
+      "item1": "Cuci dengan suhu dan program yang diizinkan pada label perawatan; hindari gesekan yang tidak perlu.",
+      "item2": "Gunakan detergen yang sesuai dengan kain; gunakan pemutih hanya jika diizinkan pada label.",
+      "item3": "Gunakan mesin pengering atau jemur sesuai label, lalu pastikan kering sepenuhnya sebelum disimpan.",
+      "item4": "Pastikan suhu dan cara menyetrika; jangan menganggap satu pengaturan sesuai untuk semua campuran kain."
+    }
+  },
+  "hotelsPage": {
+    "mainTitle": "Perlengkapan Tidur untuk Hotel & Mitra B2B",
+    "mainDescription": "Jelaskan jenis properti, jumlah kamar, jumlah setiap perlengkapan, ukuran tempat tidur, kain pilihan, dan tujuan pengiriman. Pilih permintaan penawaran atau pertanyaan sampel di bawah. Ketersediaan, jumlah minimum, ketentuan sampel, dan waktu pengiriman perlu dikonfirmasi sebelum ada kesepakatan.",
+    "whyChooseUs": {
+      "title": "Rencanakan perlengkapan tidur untuk usaha perhotelan Anda",
+      "slideshowAlt": "Galeri B2B – ilustrasi suasana hotel mewah",
+      "card1": {
+        "title": "Penggunaan dan pencucian",
+        "content": "Jelaskan penggunaan dan sistem pencucian Anda untuk membandingkan kain serta kebutuhan perawatan yang sesuai."
+      },
+      "card2": {
+        "title": "✓ Membandingkan Pilihan",
+        "content": "Katun adalah jenis serat; polos dan bergaris menjelaskan tampilan kain. CVC adalah kategori campuran, sehingga proporsi katun/poliester perlu diperiksa untuk setiap produk. “Soft-Tex” adalah nama katalog dan tidak menetapkan komposisi serat. Bandingkan produk dengan dasar yang sama menggunakan spesifikasi pemasok dan sampel fisik bila tersedia.",
+        "link": "Lihat Semua Jenis Kain"
+      },
+      "card3": {
+        "title": "Penawaran dengan rincian lengkap",
+        "content": "Pastikan SKU, jumlah, satuan harga, pengiriman, dan pajak yang berlaku sebelum membayar."
+      },
+      "card4": {
+        "title": "Ukuran dan kebutuhan proyek",
+        "content": "Kirimkan kebutuhan ukuran, warna, atau bordir agar kelayakannya dapat diperiksa. Pertanyaan tidak mengonfirmasi ketersediaan layanan atau kemampuan produksi."
+      },
+      "card5": {
+        "title": "✓ Konsultasi",
+        "content": "Jelaskan jenis properti, jumlah kamar, jumlah setiap perlengkapan, ukuran tempat tidur, kain pilihan, dan tujuan pengiriman. Pilih permintaan penawaran atau pertanyaan sampel di bawah. Ketersediaan, jumlah minimum, ketentuan sampel, dan waktu pengiriman perlu dikonfirmasi sebelum ada kesepakatan."
+      },
+      "card6": {
+        "title": "Tanyakan sampel kain",
+        "content": "Tanyakan ketersediaan, biaya, dan ketentuan sampel sebelum pengiriman. Sampel tidak otomatis gratis.",
+        "button": "Minta Sampel untuk B2B"
+      }
+    },
+    "expertAdvice": {
+      "title": "Memilih linen untuk properti Anda",
+      "header1": "Jenis Hotel/Penggunaan",
+      "header2": "Langkah awal pemilihan",
+      "header3": "Pertimbangan",
+      "row1": {
+        "useCase": "Hotel Butik / Hotel Kecil",
+        "recommendation": "Mulai dari katun atau CVC, lalu bandingkan sampel",
+        "reason": "Untuk jumlah kamar yang lebih kecil, bandingkan tampilan sampel dengan desain kamar dan pastikan cara memesan perlengkapan pengganti secara satuan."
+      },
+      "row2": {
+        "useCase": "Hotel Tepi Pantai / Resor",
+        "recommendation": "Bandingkan rasa kain dan kebutuhan pengeringannya",
+        "reason": "Diskusikan proses pencucian dan pengeringan Anda dengan pemasok, lalu uji sampel dalam kondisi tersebut sebelum memilih kain."
+      },
+      "row3": {
+        "useCase": "Hotel Kota Bintang 3–4",
+        "recommendation": "Bandingkan kain polos dan bergaris sesuai anggaran",
+        "reason": "Catat ukuran tempat tidur dan perlengkapan per kamar, lalu bandingkan penawaran lengkap dengan jumlah dan satuan penjualan yang sama."
+      },
+      "row4": {
+        "useCase": "Hotel Mewah Bintang 5 / Kamar VIP",
+        "recommendation": "Bandingkan rasa, tenunan, dan perawatan sampel",
+        "reason": "Periksa sampel fisik untuk tampilan permukaan, rasa saat disentuh, dan penyelesaian kain; pastikan perawatannya sesuai dengan proses pencucian Anda."
+      },
+      "row5": {
+        "useCase": "Apartemen Berlayanan / Asrama Premium",
+        "recommendation": "Pertimbangkan pencucian berulang dan biaya penggantian",
+        "reason": "Pastikan referensi pembelian ulang, ukuran, dan jumlah per kemasan agar pembelian pengganti konsisten dengan linen yang ada."
+      }
+    },
+    "cta": {
+      "title": "Pertanyaan untuk hotel & bisnis",
+      "description": "Jelaskan jenis properti, jumlah kamar, jumlah setiap perlengkapan, ukuran tempat tidur, kain pilihan, dan tujuan pengiriman. Pilih permintaan penawaran atau pertanyaan sampel di bawah. Ketersediaan, jumlah minimum, ketentuan sampel, dan waktu pengiriman perlu dikonfirmasi sebelum ada kesepakatan.",
+      "button1": "Minta Penawaran B2B",
+      "button2": "Telepon untuk Konsultasi: 081-851-9922"
+    }
+  },
+  "whiteSheetsPage": {
+    "mainTitle": "Koleksi Seprai Putih: Elegan Sepanjang Waktu",
+    "mainDescription": "Jelajahi seprai karet dan seprai datar putih, ukuran, bahan, serta harga katalog. Ukur kasur beserta alas tambahannya sebelum memilih.",
+    "featuredTitle": "Pilihan Seprai Putih untuk Kamar Tidur Anda",
+    "benefitsTitle": "Mengapa Memilih Seprai Putih?",
+    "benefit1": "Klasik Sepanjang Waktu: Putih mudah dipadukan dengan berbagai gaya dekorasi kamar tidur.",
+    "benefit2": "Kesan Bersih dan Segar: Seprai putih memberi kesan terang dan lapang untuk suasana istirahat yang nyaman.",
+    "benefit3": "Elegan dan Sederhana: Tampilan putih banyak digunakan di hotel dan dapat menonjolkan detail penataan kamar.",
+    "benefit4": "Mudah Dipadukan: Selaraskan dengan warna perlengkapan tidur, sarung bantal, dan dekorasi lain untuk menciptakan tampilan yang Anda sukai.",
+    "viewAllInGallery": "Lihat Semua Seprai Putih di Galeri",
+    "ctaTitle": "Temukan Perlengkapan Tidur Putih di Slumba ZEN",
+    "ctaButtonContact": "Konsultasikan dengan Tim Kami",
+    "ctaButtonCollections": "Lihat Semua Koleksi"
+  },
+  "premiumColorsPage": {
+    "mainTitle": "Pertanyaan tentang warna",
+    "mainDescription": "Katalog saat ini memuat produk berwarna putih. Beri tahu warna, ukuran, dan jumlah yang Anda inginkan agar pilihan yang sesuai dapat diperiksa. Pertanyaan ini tidak mengonfirmasi stok warna atau layanan produksi sesuai pesanan.",
+    "featuredTitle": "Pertimbangkan Warna Perlengkapan Tidur untuk Kamar Anda",
+    "benefitsTitle": "Rencanakan Nuansa Warna Kamar Tidur Anda",
+    "benefit1": "Ciptakan Suasana Pribadi: Pilih warna yang mencerminkan gaya dan suasana yang Anda inginkan.",
+    "benefit2": "Tambahkan Dimensi: Warna gelap dapat memberi kesan hangat dan akrab, sedangkan warna terang dapat membuat kamar terasa lebih lapang.",
+    "benefit3": "Padukan Dekorasi: Rencanakan warna seprai bersama tirai, karpet, dan dekorasi lainnya.",
+    "benefit4": "Tunjukkan Selera Anda: Pilih warna yang sesuai dengan preferensi Anda untuk ruang istirahat yang terasa personal.",
+    "viewAllInGallery": "Jelajahi katalog",
+    "ctaTitle": "Tanyakan Warna yang Sesuai dengan Gaya Anda",
+    "ctaButtonContact": "Tanyakan Pilihan Warna Lain",
+    "ctaButtonCollections": "Lihat Semua Koleksi"
+  },
+  "beddingSetsPage": {
+    "mainTitle": "Pilih perlengkapan untuk set tempat tidur Anda",
+    "mainDescription": "Mulai dari seprai yang pas, lalu pilih sarung bantal dan sarung duvet yang Anda butuhkan. Minta jumlah setiap perlengkapan dicantumkan dalam penawaran.",
+    "featuredTitle": "Rencanakan Set Perlengkapan Tidur untuk Kamar Anda",
+    "benefitsTitle": "Pilih perlengkapan untuk set tempat tidur Anda",
+    "benefit1": "Tentukan jumlah setiap perlengkapan sebelum memastikan harga.",
+    "benefit2": "Periksa kesesuaian kain, warna, dan motif untuk setiap perlengkapan.",
+    "benefit3": "Bandingkan total harga untuk isi set yang telah dikonfirmasi. Tidak ada diskon atau garansi otomatis yang tersirat.",
+    "componentsTitle": "Pilih perlengkapan dan pastikan isi penawaran",
+    "component1": "Seprai karet — pilih ukuran dan ketebalan kasur",
+    "component2": "Sarung bantal — pastikan ukuran dan jumlah",
+    "component4": "Sarung duvet — tanyakan secara terpisah bila diperlukan; isi duvet tidak termasuk secara otomatis",
+    "viewAllInGallery": "Lihat Semua Pilihan Set di Galeri",
+    "ctaTitle": "Temukan Set Perlengkapan Tidur yang Sesuai",
+    "ctaDescription": "Pilih perlengkapan satuan sesuai kebutuhan: seprai karet, sarung bantal, dan sarung duvet terpisah bila diperlukan. Minta konfirmasi tertulis untuk setiap isi set, ukuran, dan total harga sebelum memesan. Sarung duvet tidak termasuk isi duvet.",
+    "ctaButtonContact": "Konsultasikan dengan Tim Kami",
+    "ctaButtonCollections": "Lihat Semua Koleksi"
+  },
+  "sizesPage": {
+    "mainTitle": "Panduan Ukuran Perlengkapan Tidur",
+    "mainDescription": "Gunakan panduan ukuran untuk membandingkan perlengkapan tidur dengan tempat tidur Anda. Kenali ukuran seprai yang umum dicantumkan di Thailand, lalu pastikan kecocokan setiap produk.",
+    "standardSizesTitle": "Ukuran Perlengkapan Tidur",
+    "sizeTable": {
+      "header1": "Jenis",
+      "header2": "Ukuran",
+      "header3": "Dimensi (inci/cm)",
+      "header4": "Detail",
+      "footerNote": "Ukur lebar, panjang, dan ketebalan total kasur, termasuk alas tambahan. Bandingkan ketiganya dengan seprai karet yang dipilih. Katalog saat ini mencantumkan ketebalan kasur 10 dan 12 inci; tidak semua seprai cocok untuk ketebalan 14 inci. Sarung bantal, sarung guling, dan sarung duvet memerlukan pengukuran tersendiri.",
+      "row1": {
+        "category": "Seprai karet",
+        "size": "3.5 ft",
+        "dimensions": "Lebar 42 inci; tebal kasur 10 inci",
+        "details": "Pastikan panjang produk yang dipilih"
+      },
+      "row2": {
+        "category": "Seprai karet",
+        "size": "5 ft",
+        "dimensions": "Lebar 60 inci; tebal kasur 10 inci",
+        "details": "Sertakan alas tambahan saat mengukur ketebalan"
+      },
+      "row3": {
+        "category": "Seprai karet",
+        "size": "6 ft",
+        "dimensions": "Lebar 72 inci; tebal kasur 12 inci",
+        "details": "Tidak semua seprai cocok untuk ketebalan 14 inci"
+      },
+      "row4": {
+        "category": "Sarung bantal",
+        "size": "Standar",
+        "dimensions": "20 × 30 inci",
+        "details": "Pastikan model penutup dan ukuran bantal"
+      },
+      "row5": {
+        "category": "Seprai datar",
+        "size": "3.5 ft",
+        "dimensions": "72 × 110 inci",
+        "details": "Ukuran kain, bukan ukuran kasur"
+      },
+      "row6": {
+        "category": "Sarung guling",
+        "size": "Sesuai SKU",
+        "dimensions": "14 × 44 / 27 × 40 inci",
+        "details": "Pastikan ukuran kain saat dibentangkan atau keliling; bukan diameter"
+      },
+      "row7": {
+        "category": "Sarung duvet",
+        "size": "3.5 ft",
+        "dimensions": "70 × 90 inci",
+        "details": "Isi duvet tidak otomatis termasuk"
+      },
+      "row8": {
+        "category": "Seprai datar",
+        "size": "5 ft",
+        "dimensions": "90 × 110 inci",
+        "details": "Sisakan kain untuk diselipkan di bawah kasur"
+      },
+      "row9": {
+        "category": "Sarung duvet",
+        "size": "5 ft",
+        "dimensions": "90 × 90 inci",
+        "details": "Sesuaikan dengan isi duvet yang sebenarnya"
+      },
+      "row10": {
+        "category": "Sarung duvet",
+        "size": "6 ft",
+        "dimensions": "100 × 90 inci",
+        "details": "Pastikan arah lebar dan panjang"
+      },
+      "row11": {
+        "category": "Seprai datar",
+        "size": "6 ft",
+        "dimensions": "110 × 110 inci",
+        "details": "Ukuran kain, bukan ukuran kasur"
+      },
+      "row12": {
+        "category": "Handuk mandi",
+        "size": "Sesuai varian",
+        "dimensions": "27 × 54 / 30 × 60 inci",
+        "details": "Pastikan berat per lusin dan satuan harga sebelum memesan"
+      }
+    },
+    "mattressDepth": {
+      "title": "Mengapa Ketebalan Kasur Penting?",
+      "p1": "Agar seprai karet terpasang dengan baik, ukur ketebalan kasur Anda dengan cermat.",
+      "p2": "Ukur lebar, panjang, dan ketebalan total kasur, termasuk alas tambahan. Bandingkan ketiganya dengan seprai karet yang dipilih. Katalog saat ini mencantumkan ketebalan kasur 10 dan 12 inci; tidak semua seprai cocok untuk ketebalan 14 inci. Sarung bantal, sarung guling, dan sarung duvet memerlukan pengukuran tersendiri.",
+      "example": "Contoh: kasur setebal 12 inci tidak sebaiknya memakai seprai yang hanya ditentukan untuk ketebalan 10 inci."
+    },
+    "customSizes": {
+      "title": "Memerlukan Ukuran Khusus?",
+      "description": "Kirimkan lebar, panjang, dan ketebalan agar pilihan yang sesuai dapat diperiksa. Pertanyaan tidak mengonfirmasi layanan produksi ukuran khusus.",
+      "ctaButton": "Tanyakan Ukuran Khusus"
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Perlengkapan tidur dan handuk untuk rumah serta perhotelan",
+      "description": "Jelajahi seprai karet, sarung bantal, sarung duvet, dan handuk berdasarkan ukuran serta spesifikasi. Bandingkan produk katalog dan kirimkan detailnya kepada SlumbaZEN untuk mendapatkan penawaran.",
+      "keywords": "Perlengkapan tidur dan handuk untuk rumah serta perhotelan"
+    },
+    "collections": {
+      "title": "Pilih perlengkapan tidur berdasarkan jenis produk",
+      "description": "Jelajahi seprai putih, pilih perlengkapan satuan untuk set tempat tidur, atau lihat handuk kamar tamu. Gunakan panduan ukuran dan kain untuk menyiapkan pertanyaan Anda.",
+      "keywords": "Pilih perlengkapan tidur berdasarkan jenis produk"
+    },
+    "materials": {
+      "title": "Panduan katun, CVC, dan kain perlengkapan tidur",
+      "description": "Bedakan jenis serat, tampilan, dan kerapatan benang. Kenali katun, CVC, serta nama katalog Soft-Tex, berikut spesifikasi yang perlu ditanyakan sebelum memilih.",
+      "keywords": "Panduan katun, CVC, dan kain perlengkapan tidur"
+    },
+    "hotels": {
+      "title": "Minta penawaran perlengkapan tidur dan handuk untuk hotel",
+      "description": "Siapkan jumlah kamar, ukuran tempat tidur, jenis linen, jumlah, dan tujuan pengiriman. Pilih permintaan penawaran atau pertanyaan sampel dan kirimkan kebutuhan Anda kepada SlumbaZEN.",
+      "keywords": "Minta penawaran perlengkapan tidur dan handuk untuk hotel"
+    },
+    "gallery": {
+      "title": "Katalog perlengkapan tidur dan handuk",
+      "description": "Cari berdasarkan SKU, bahan, atau ukuran, gunakan filter katalog, dan bandingkan hingga tiga produk. Siapkan pertanyaan produk terperinci bersama SlumbaZEN.",
+      "keywords": "Katalog perlengkapan tidur dan handuk"
+    },
+    "sizes": {
+      "title": "Ukur kasur dan bandingkan ukuran perlengkapan tidur",
+      "description": "Ukur lebar, panjang, dan ketebalan termasuk alas tambahan. Periksa kedalaman sudut 10 atau 12 inci berdasarkan SKU, serta ukuran sarung bantal, sarung guling, dan sarung duvet dalam katalog.",
+      "keywords": "Ukur kasur dan bandingkan ukuran perlengkapan tidur"
+    },
+    "whatIsTencel": {
+      "title": "Mengenal TENCEL™ dan kain perlengkapan tidur jadi",
+      "description": "Pelajari nama serat TENCEL™ dan perbedaan antara informasi serat secara umum dan produk jadi. Periksa komposisi serta label perawatan sebelum memesan.",
+      "keywords": "Mengenal TENCEL™ dan kain perlengkapan tidur jadi"
+    },
+    "deliveryWarranty": {
+      "title": "Pengiriman, pengembalian, dan perawatan pesanan",
+      "description": "Tinjau detail yang perlu dipastikan sebelum pembayaran, termasuk ongkos kirim, perkiraan waktu pengiriman, dan ketentuan pengembalian. Simpan dokumen untuk pertanyaan terkait pesanan.",
+      "keywords": "Pengiriman, pengembalian, dan perawatan pesanan"
+    },
+    "contact": {
+      "title": "Hubungi SlumbaZEN untuk penawaran produk",
+      "description": "Diskusikan seprai dan handuk dengan menyertakan SKU, ukuran, dan jumlah yang Anda perlukan. Lihat nomor telepon dan lokasi, lalu atur kunjungan sebelum berangkat.",
+      "keywords": "Hubungi SlumbaZEN untuk penawaran produk"
+    },
+    "whiteSheets": {
+      "title": "Seprai putih polos dan bergaris",
+      "description": "Jelajahi seprai karet dan seprai datar putih, ukuran, bahan, serta harga katalog. Ukur kasur beserta alas tambahannya sebelum memilih.",
+      "keywords": "Seprai putih polos dan bergaris"
+    },
+    "premiumColors": {
+      "title": "Tanyakan pilihan warna perlengkapan tidur",
+      "description": "Katalog saat ini memuat produk putih. Beri tahu SlumbaZEN warna, ukuran, dan jumlah yang Anda perlukan agar pilihan yang sesuai dapat diperiksa sebelum penawaran.",
+      "keywords": "Tanyakan pilihan warna perlengkapan tidur"
+    },
+    "beddingSets": {
+      "title": "Pilih seprai, sarung bantal, dan sarung duvet bersama",
+      "description": "Pilih perlengkapan tidur satuan sesuai kebutuhan. Cocokkan setiap ukuran dan minta isi, jumlah, serta total harga dikonfirmasi dalam penawaran Anda.",
+      "keywords": "Pilih seprai, sarung bantal, dan sarung duvet bersama"
+    },
+    "towels": {
+      "title": "Handuk mandi dan keset kamar mandi hotel",
+      "description": "Bandingkan ukuran handuk mandi dan keset kamar mandi, berat yang tercantum, serta hal yang perlu ditanyakan mengenai satuan berat. Baca panduan pencucian pertama dan perawatan untuk kamar tamu.",
+      "keywords": "Handuk mandi dan keset kamar mandi hotel"
+    },
+    "blog": {
+      "title": "Panduan praktis seprai dan handuk perhotelan",
+      "description": "Baca panduan perawatan seprai, pahami katun dan kerapatan benang, serta pilih handuk untuk kamar tamu. Ikuti tautan ke panduan dan produk katalog terkait.",
+      "keywords": "Panduan praktis seprai dan handuk perhotelan"
+    },
+    "beddingFinder": {
+      "title": "Temukan seprai berdasarkan ukuran kasur Anda",
+      "description": "Masukkan lebar, ketebalan total, dan panjang kasur, lalu pilih bahan serta tampilan kain. Sertakan pengukuran Anda dalam pertanyaan agar toko dapat memeriksanya.",
+      "keywords": "Temukan seprai berdasarkan ukuran kasur Anda"
+    },
+    "sheetCare": {
+      "title": "Cara merawat seprai Anda",
+      "description": "Mulai dari label perawatan, pilah cucian, pilih detergen dan suhu yang sesuai, lalu keringkan sepenuhnya sebelum disimpan. Ketahui hal yang perlu ditanyakan sebelum membeli.",
+      "keywords": "Cara merawat seprai Anda",
+      "headings": [
+        "Pilah cucian dan baca label perawatan",
+        "Pilih detergen dan suhu",
+        "Keringkan sepenuhnya sebelum disimpan"
+      ]
+    },
+    "cottonFabrics": {
+      "title": "Katun, tenunan, dan kerapatan benang",
+      "description": "Pahami serat dan tenunan, bandingkan satuan serta metode penghitungan kerapatan benang, lalu pertimbangkan ukuran, perawatan, dan sampel saat memilih perlengkapan tidur.",
+      "keywords": "Katun, tenunan, dan kerapatan benang",
+      "headings": [
+        "Serat dan tenunan menjelaskan hal yang berbeda",
+        "Bandingkan satuan dan metode penghitungan benang",
+        "Periksa ukuran, perawatan, dan sampel"
+      ]
+    },
+    "hospitalityTowels": {
+      "title": "Memilih handuk untuk kamar tamu",
+      "description": "Pilih berdasarkan ukuran, penggunaan, dan kapasitas pencucian. Pahami satuan pon per lusin serta GSM, lalu siapkan informasi yang diperlukan untuk penawaran handuk.",
+      "keywords": "Memilih handuk untuk kamar tamu",
+      "headings": [
+        "Mulai dari ukuran dan penggunaan",
+        "Pahami pon per lusin dan GSM",
+        "Siapkan kebutuhan untuk penawaran Anda"
+      ]
+    }
+  },
+  "towelsPage": {
+    "mainTitle": "Handuk Hotel",
+    "mainDescription": "Bandingkan ukuran handuk mandi dan keset kamar mandi, berat yang tercantum, serta hal yang perlu ditanyakan mengenai satuan berat. Baca panduan pencucian pertama dan perawatan untuk kamar tamu.",
+    "suitability": "Kesesuaian Penggunaan",
+    "bathTowel": {
+      "name": "Handuk Mandi Hotel",
+      "description": "Pilih handuk mandi berdasarkan ukuran, berat, konstruksi bulu handuk, dan proses pencucian. Pastikan komposisi serta berat produk yang bersangkutan sebelum memesan.",
+      "techTip": "Tips: Pilihan berat handuk perlu disesuaikan dengan kapasitas pencucian hotel.",
+      "variant1_name": "Berat Standar",
+      "variant1_spec": "Ukuran 27″ × 54″, 12 lb — pastikan dasar penimbangan dan ukuran sebelum memesan",
+      "variant1_suitability": "Hotel kelas menengah dengan pergantian tamu tinggi",
+      "variant2_name": "Ketebalan Sedang",
+      "variant2_spec": "Ukuran 27″ × 54″, 14 lb — pastikan dasar penimbangan dan ukuran sebelum memesan",
+      "variant2_suitability": "Hotel yang menginginkan kesan lebih premium",
+      "variant3_name": "Ukuran Besar yang Nyaman",
+      "variant3_spec": "Ukuran 30″ × 60″, 16 lb — pastikan dasar penimbangan dan ukuran sebelum memesan",
+      "variant3_suitability": "Hotel dengan tamu internasional",
+      "variant4_name": "Pilihan Tebal",
+      "variant4_spec": "Ukuran 30″ × 60″, 18 lb — pastikan dasar penimbangan dan ukuran sebelum memesan",
+      "variant4_suitability": "Bandingkan ketebalan dengan kapasitas pengeringan"
+    },
+    "bathMat": {
+      "name": "Keset Kamar Mandi Hotel",
+      "description": "Keset kamar mandi menyerap air setelah mandi dan sebaiknya dicuci terpisah dari handuk. Jangan menganggap keset katun memiliki sifat antiselip tanpa informasi pendukung.",
+      "techTip": "Tips: Untuk kebersihan, cuci keset kamar mandi terpisah dari handuk.",
+      "variant1_name": "Keset Sambutan Jacquard",
+      "variant1_spec": "Ukuran 18″ × 28″, 8 lb — pastikan dasar penimbangan dan ukuran sebelum memesan",
+      "variant1_suitability": "Berbagai kelas hotel"
+    },
+    "firstWash": {
+      "title": "Panduan Pencucian Pertama dan Penggunaan Handuk Hotel",
+      "intro": "Untuk menyiapkan handuk hotel sebelum digunakan dan membantu menjaga kondisinya, ikuti panduan berikut bersama label perawatan produk:",
+      "step1_title": "1. Cuci Sebelum Penggunaan Pertama",
+      "step1_reason": "Cuci sebelum penggunaan pertama sesuai label perawatan untuk menghilangkan serat lepas serta sisa proses produksi atau penyimpanan.",
+      "step1_practice_item1": "Gunakan suhu yang diizinkan pada label perawatan dan oleh pemasok.",
+      "step1_practice_item2": "Hindari pelembut pada pencucian pertama karena dapat melapisi serat dan mengurangi daya serap.",
+      "step1_practice_item3": "Sesuaikan takaran detergen dengan kondisi air dan muatan mesin. Jangan pernah mencampur cuka dengan pemutih.",
+      "step2_title": "2. Cuci Terpisah dari Kain Lain",
+      "step2_item1": "Cuci handuk terpisah dari pakaian, seprai, atau barang dengan ritsleting/kancing untuk mengurangi gesekan yang dapat melepaskan serat.",
+      "step2_item2": "Hindari mencuci bersama kain berwarna gelap agar warna tidak luntur ke handuk putih.",
+      "step3_title": "3. Hindari Pemutih atau Detergen yang Keras",
+      "step3_item1": "Gunakan detergen lembut, tanpa enzim atau berbusa rendah, yang sesuai dengan serat katun dan label perawatan.",
+      "step3_item2": "Gunakan pemutih hanya jika diizinkan pada label perawatan dan oleh pemasok.",
+      "step4_title": "4. Pengeringan yang Tepat",
+      "step4_item1": "Gunakan metode dan suhu pengeringan yang diizinkan oleh label perawatan produk tersebut dan pemasok.",
+      "step4_item2": "Jika menggunakan mesin pengering, periksa apakah bola pengering sesuai untuk produk dan mesin Anda agar bulu handuk tidak menggumpal.",
+      "step5_title": "5. Perawatan Jangka Panjang",
+      "step5_item1": "Atur jadwal pencucian sesuai penggunaan dan prosedur kebersihan properti.",
+      "step5_item2": "Hindari menjemur di tempat lembap atau di bawah sinar matahari terik terlalu lama; sesuaikan pengeringan dengan label perawatan untuk menjaga kondisi kain.",
+      "step6_title": "6. Hindari Muatan Mesin Cuci Berlebih",
+      "step6_item1": "Jangan memasukkan terlalu banyak handuk ke mesin cuci. Muatan berlebih menghambat pembilasan dan dapat meninggalkan detergen yang membuat handuk kaku serta kurang menyerap. Sesuaikan muatan dengan kapasitas mesin.",
+      "step7_title": "7. Periksa dan Tangani Noda Sebelum Mencuci",
+      "step7_item1": "Periksa noda, misalnya riasan atau minyak, sebelum mencuci. Tangani dengan penghilang noda yang sesuai. Noda dapat semakin sulit dihilangkan setelah pencucian, terutama jika dikeringkan dengan panas.",
+      "step8_title": "8. Pelipatan dan Penyimpanan yang Tepat",
+      "step8_item1": "Lipat handuk setelah kering sepenuhnya untuk mengurangi kerutan. Simpan di lemari linen yang kering dan berventilasi. Hindari kantong plastik yang dapat memerangkap kelembapan dan memicu jamur.",
+      "step9_title": "9. Rotasikan Persediaan Handuk",
+      "step9_item1": "Untuk hotel dan penggunaan intensif, rotasikan persediaan handuk secara berkala agar pemakaian lebih merata dan tidak hanya terpusat pada beberapa handuk.",
+      "step10_title": "10. Menangani Handuk Kaku atau Berbau Apek",
+      "step10_item1": "Jika handuk menjadi kaku atau apek, periksa takaran detergen, pembilasan, dan pengeringan. Tanyakan kepada pemasok sebelum menggunakan bahan kimia atau siklus perawatan khusus.",
+      "conclusion": "Pencucian pertama yang sesuai membantu menghilangkan residu dan menyiapkan handuk untuk digunakan. Ikuti label perawatan dan nilai daya serap setelah dicuci serta dikeringkan."
+    },
+    "careInstructions": {
+      "title": "Petunjuk Perawatan Handuk",
+      "tip1": {
+        "title": "Cuci pada suhu yang tertera di label perawatan",
+        "explanation": "Pisahkan warna dan jenis tekstil. Sesuaikan takaran detergen dengan mesin dan kondisi air."
+      },
+      "tip2": {
+        "title": "Periksa ketentuan pemutih dan pencerah optik",
+        "explanation": "Bahan kimia yang tidak sesuai dapat merusak serat katun. Pilih detergen lembut yang sesuai dengan label perawatan, dan gunakan pemutih atau pencerah optik hanya jika diizinkan oleh produsen."
+      },
+      "tip3": {
+        "title": "Keringkan sesuai label perawatan produk",
+        "explanation": "Periksa metode dan suhu pengeringan yang diizinkan. Keringkan handuk sepenuhnya sebelum disimpan dan konfirmasikan kesesuaiannya dengan pemasok sebelum menggunakan siklus laundry hotel."
+      },
+      "tip4": {
+        "title": "Hindari pelembut karena dapat mengurangi daya serap",
+        "explanation": "Pelembut dapat melapisi serat dan mengurangi daya serap. Ikuti panduan produsen dan jangan mencampur bahan kimia sendiri."
+      },
+      "tip5": {
+        "title": "Periksa kondisi dan rencanakan penggantian",
+        "explanation": "Nilai noda permanen, keausan, kerusakan, dan hasil pencucian. Tidak ada satu jadwal penggantian yang sesuai untuk semua hotel."
+      }
+    }
+  },
+  "contactOrder": {
+    "title": "Pertanyaan Produk",
+    "productName": "Nama Produk",
+    "productId": "ID Produk",
+    "price": "Harga",
+    "specsTitle": "Spesifikasi",
+    "fabric": "Kain",
+    "density": "Kerapatan benang",
+    "weight": "Berat",
+    "size": "Ukuran",
+    "productImage": "Gambar Produk",
+    "noImage": "Gambar tidak tersedia"
+  },
+  "blogPage": {
+    "mainTitle": "Artikel",
+    "mainDescription": "Tips, pengetahuan, dan inspirasi untuk istirahat yang nyaman. Baca panduan perawatan perlengkapan tidur hotel.",
+    "category": "Perawatan Perlengkapan Tidur",
+    "comingSoon": "Artikel Akan Segera Hadir",
+    "post1": {
+      "title": "Cara Mencuci Seprai Bergaya Hotel di Rumah agar Tetap Lembut",
+      "summary": "Panduan bertahap bagi pelanggan Slumba ZEN mengenai pencucian seprai. Membahas suhu air, pilihan detergen, dan cara pengeringan yang perlu disesuaikan dengan label perawatan kain.",
+      "keywords": "mencuci seprai hotel, menjaga kelembutan seprai, perawatan perlengkapan tidur, petunjuk perawatan slumbazen"
+    },
+    "post2": {
+      "title": "Mengenal Kain Katun untuk Perlengkapan Tidur Hotel di Thailand",
+      "summary": "Artikel pengenalan kain katun, kerapatan benang, dan tenunan. Pelajari detail yang perlu dibandingkan saat memilih perlengkapan tidur Slumba ZEN.",
+      "keywords": "jenis katun hotel, katun untuk seprai, katun Thailand dan Mesir, penjelasan kerapatan benang"
+    },
+    "post3": {
+      "title": "Daftar Pertimbangan Memilih Handuk untuk Airbnb atau Hotel Butik",
+      "summary": "Panduan praktis memilih handuk bagi pengelola akomodasi. Membahas ketahanan, daya serap, dan kesan tamu sebagai hal yang perlu diperiksa sebelum membeli.",
+      "keywords": "handuk untuk airbnb, handuk komersial, handuk katun, perlengkapan perhotelan Thailand"
+    }
+  },
+  "productImageNotes": {
+    "FS-S35-ST370P-001": "Seprai Karet · Soft-Tex · Polos · 3.5 ft (tebal kasur 10 inci) · 370 benang per inci persegi. Ukur kasur atau isi perlengkapan yang benar-benar Anda gunakan sebelum memilih ukuran; sebutan tempat tidur dapat berbeda antarwilayah.",
+    "FS-S35-ST370S-002": "Seprai Karet · Soft-Tex · Bergaris · 3.5 ft (tebal kasur 10 inci) · 370 benang per inci persegi. Untuk pembelian pengganti, bandingkan bahan dan penyelesaian dengan linen Anda yang ada di bawah pencahayaan yang sama.",
+    "FS-S35-C260S-003": "Seprai Karet · Katun · Bergaris · 3.5 ft (tebal kasur 10 inci) · 260 benang per inci persegi. Saat menentukan jumlah, pisahkan kebutuhan perlengkapan setiap tempat tidur dari persediaan cadangan.",
+    "FS-S35-C230P-004": "Seprai Karet · Katun · Polos · 3.5 ft (tebal kasur 10 inci) · 230 benang per inci persegi. Mintalah label perawatan produk ini dan cocokkan petunjuknya dengan peralatan pencucian serta pengeringan Anda.",
+    "FS-S35-C260P-005": "Seprai Karet · Katun · Polos · 3.5 ft (tebal kasur 10 inci) · 260 benang per inci persegi. Simpan SKU dan ukuran dalam catatan pembelian agar lebih mudah menanyakan produk pengganti nantinya.",
+    "FS-S35-C260S-006": "Seprai Karet · Katun · Bergaris · 3.5 ft (tebal kasur 10 inci) · 260 benang per inci persegi. Ukur kembali setelah menambahkan alas kasur atau mengganti isi perlengkapan; kecocokan sebelumnya mungkin perlu diperiksa lagi.",
+    "FS-S35-C310P-007": "Seprai Karet · Katun · Polos · 3.5 ft (tebal kasur 10 inci) · 310 benang per inci persegi. Nilai sampel kain fisik bersama tabel spesifikasi jika tekstur dan penyelesaian menjadi pertimbangan.",
+    "FS-S35-C310S-008": "Seprai Karet · Katun · Bergaris · 3.5 ft (tebal kasur 10 inci) · 310 benang per inci persegi. Rencanakan persediaan cadangan sesuai pergantian linen dan waktu yang diperlukan untuk mengeringkan setiap muatan cucian.",
+    "FS-S35-CVC50-195P-009": "Seprai Karet · Campuran CVC · Polos · 3.5 ft (tebal kasur 10 inci) · 195 benang per inci persegi. Saat memadukan beberapa perlengkapan, pastikan bahan dan motif setiap produk satuan.",
+    "FS-S35-CVC60-260S-010": "Seprai Karet · Campuran CVC · Bergaris · 3.5 ft (tebal kasur 10 inci) · 260 benang per inci persegi. Sebelum membayar, periksa jumlah, satuan penjualan, dan ongkos kirim dalam penawaran terperinci.",
+    "FS-Q50-ST370P-011": "Seprai Karet · Soft-Tex · Polos · 5 ft (tebal kasur 10 inci) · 370 benang per inci persegi. Ukur kasur atau isi perlengkapan yang benar-benar Anda gunakan sebelum memilih ukuran; sebutan tempat tidur dapat berbeda antarwilayah.",
+    "FS-Q50-ST370S-012": "Seprai Karet · Soft-Tex · Bergaris · 5 ft (tebal kasur 10 inci) · 370 benang per inci persegi. Untuk pembelian pengganti, bandingkan bahan dan penyelesaian dengan linen Anda yang ada di bawah pencahayaan yang sama.",
+    "FS-Q50-C260S-013": "Seprai Karet · Katun · Bergaris · 5 ft (tebal kasur 10 inci) · 260 benang per inci persegi. Saat menentukan jumlah, pisahkan kebutuhan perlengkapan setiap tempat tidur dari persediaan cadangan.",
+    "FS-Q50-C230P-014": "Seprai Karet · Katun · Polos · 5 ft (tebal kasur 10 inci) · 230 benang per inci persegi. Mintalah label perawatan produk ini dan cocokkan petunjuknya dengan peralatan pencucian serta pengeringan Anda.",
+    "FS-Q50-C260P-015": "Seprai Karet · Katun · Polos · 5 ft (tebal kasur 10 inci) · 260 benang per inci persegi. Simpan SKU dan ukuran dalam catatan pembelian agar lebih mudah menanyakan produk pengganti nantinya.",
+    "FS-Q50-C260S-016": "Seprai Karet · Katun · Bergaris · 5 ft (tebal kasur 10 inci) · 260 benang per inci persegi. Ukur kembali setelah menambahkan alas kasur atau mengganti isi perlengkapan; kecocokan sebelumnya mungkin perlu diperiksa lagi.",
+    "FS-Q50-C310P-017": "Seprai Karet · Katun · Polos · 5 ft (tebal kasur 10 inci) · 310 benang per inci persegi. Nilai sampel kain fisik bersama tabel spesifikasi jika tekstur dan penyelesaian menjadi pertimbangan.",
+    "FS-Q50-C310S-018": "Seprai Karet · Katun · Bergaris · 5 ft (tebal kasur 10 inci) · 310 benang per inci persegi. Rencanakan persediaan cadangan sesuai pergantian linen dan waktu yang diperlukan untuk mengeringkan setiap muatan cucian.",
+    "FS-Q50-CVC50-195P-019": "Seprai Karet · Campuran CVC · Polos · 5 ft (tebal kasur 10 inci) · 195 benang per inci persegi. Saat memadukan beberapa perlengkapan, pastikan bahan dan motif setiap produk satuan.",
+    "FS-Q50-CVC60-260S-020": "Seprai Karet · Campuran CVC · Bergaris · 5 ft (tebal kasur 10 inci) · 260 benang per inci persegi. Sebelum membayar, periksa jumlah, satuan penjualan, dan ongkos kirim dalam penawaran terperinci.",
+    "FS-K60-ST370P-021": "Seprai Karet · Soft-Tex · Polos · 6 ft (tebal kasur 12 inci) · 370 benang per inci persegi. Ukur kasur atau isi perlengkapan yang benar-benar Anda gunakan sebelum memilih ukuran; sebutan tempat tidur dapat berbeda antarwilayah.",
+    "FS-K60-ST370S-022": "Seprai Karet · Soft-Tex · Bergaris · 6 ft (tebal kasur 12 inci) · 370 benang per inci persegi. Untuk pembelian pengganti, bandingkan bahan dan penyelesaian dengan linen Anda yang ada di bawah pencahayaan yang sama.",
+    "FS-K60-C260S-023": "Seprai Karet · Katun · Bergaris · 6 ft (tebal kasur 12 inci) · 260 benang per inci persegi. Saat menentukan jumlah, pisahkan kebutuhan perlengkapan setiap tempat tidur dari persediaan cadangan.",
+    "FS-K60-C230P-024": "Seprai Karet · Katun · Polos · 6 ft (tebal kasur 12 inci) · 230 benang per inci persegi. Mintalah label perawatan produk ini dan cocokkan petunjuknya dengan peralatan pencucian serta pengeringan Anda.",
+    "FS-K60-C260P-025": "Seprai Karet · Katun · Polos · 6 ft (tebal kasur 12 inci) · 260 benang per inci persegi. Simpan SKU dan ukuran dalam catatan pembelian agar lebih mudah menanyakan produk pengganti nantinya.",
+    "FS-K60-C260S-026": "Seprai Karet · Katun · Bergaris · 6 ft (tebal kasur 12 inci) · 260 benang per inci persegi. Ukur kembali setelah menambahkan alas kasur atau mengganti isi perlengkapan; kecocokan sebelumnya mungkin perlu diperiksa lagi.",
+    "FS-K60-C310P-027": "Seprai Karet · Katun · Polos · 6 ft (tebal kasur 12 inci) · 310 benang per inci persegi. Nilai sampel kain fisik bersama tabel spesifikasi jika tekstur dan penyelesaian menjadi pertimbangan.",
+    "FS-K60-C310S-028": "Seprai Karet · Katun · Bergaris · 6 ft (tebal kasur 12 inci) · 310 benang per inci persegi. Rencanakan persediaan cadangan sesuai pergantian linen dan waktu yang diperlukan untuk mengeringkan setiap muatan cucian.",
+    "FS-K60-CVC50-195P-029": "Seprai Karet · Campuran CVC · Polos · 6 ft (tebal kasur 12 inci) · 195 benang per inci persegi. Saat memadukan beberapa perlengkapan, pastikan bahan dan motif setiap produk satuan.",
+    "FS-K60-CVC60-260S-030": "Seprai Karet · Campuran CVC · Bergaris · 6 ft (tebal kasur 12 inci) · 260 benang per inci persegi. Sebelum membayar, periksa jumlah, satuan penjualan, dan ongkos kirim dalam penawaran terperinci.",
+    "FL-S35-ST370P-031": "Seprai Datar · Soft-Tex · Polos · 72 × 110 inci · 370 benang per inci persegi. Ukur kasur atau isi perlengkapan yang benar-benar Anda gunakan sebelum memilih ukuran; sebutan tempat tidur dapat berbeda antarwilayah.",
+    "DC-K60-CVC60-260S-090": "Sarung Duvet · Campuran CVC · Bergaris · 100 × 90 inci · 260 benang per inci persegi. Ukur kasur atau isi perlengkapan yang benar-benar Anda gunakan sebelum memilih ukuran; sebutan tempat tidur dapat berbeda antarwilayah.",
+    "PC-STD-ST370P-091": "Sarung Bantal · Soft-Tex · Polos · 20 × 30 inci · 370 benang per inci persegi. Ukur kasur atau isi perlengkapan yang benar-benar Anda gunakan sebelum memilih ukuran; sebutan tempat tidur dapat berbeda antarwilayah.",
+    "PC-STD-ST370S-092": "Sarung Bantal · Soft-Tex · Bergaris · 20 × 30 inci · 370 benang per inci persegi. Untuk pembelian pengganti, bandingkan bahan dan penyelesaian dengan linen Anda yang ada di bawah pencahayaan yang sama.",
+    "PC-STD-C260S-093": "Sarung Bantal · Katun · Bergaris · 20 × 30 inci · 260 benang per inci persegi. Saat menentukan jumlah, pisahkan kebutuhan perlengkapan setiap tempat tidur dari persediaan cadangan.",
+    "PC-STD-C230P-094": "Sarung Bantal · Katun · Polos · 20 × 30 inci · 230 benang per inci persegi. Mintalah label perawatan produk ini dan cocokkan petunjuknya dengan peralatan pencucian serta pengeringan Anda.",
+    "PC-STD-C260P-095": "Sarung Bantal · Katun · Polos · 20 × 30 inci · 260 benang per inci persegi. Simpan SKU dan ukuran dalam catatan pembelian agar lebih mudah menanyakan produk pengganti nantinya.",
+    "PC-STD-C260S-096": "Sarung Bantal · Katun · Bergaris · 20 × 30 inci · 260 benang per inci persegi. Ukur kembali setelah menambahkan alas kasur atau mengganti isi perlengkapan; kecocokan sebelumnya mungkin perlu diperiksa lagi.",
+    "PC-STD-C310P-097": "Sarung Bantal · Katun · Polos · 20 × 30 inci · 310 benang per inci persegi. Nilai sampel kain fisik bersama tabel spesifikasi jika tekstur dan penyelesaian menjadi pertimbangan.",
+    "PC-STD-C310S-098": "Sarung Bantal · Katun · Bergaris · 20 × 30 inci · 310 benang per inci persegi. Rencanakan persediaan cadangan sesuai pergantian linen dan waktu yang diperlukan untuk mengeringkan setiap muatan cucian.",
+    "PC-STD-CVC50-195P-099": "Sarung Bantal · Campuran CVC · Polos · 20 × 30 inci · 195 benang per inci persegi. Saat memadukan beberapa perlengkapan, pastikan bahan dan motif setiap produk satuan.",
+    "PC-STD-CVC60-260S-100": "Sarung Bantal · Campuran CVC · Bergaris · 20 × 30 inci · 260 benang per inci persegi. Sebelum membayar, periksa jumlah, satuan penjualan, dan ongkos kirim dalam penawaran terperinci.",
+    "FL-S35-ST370S-101": "Seprai Datar · Soft-Tex · Bergaris · 72 × 110 inci · 370 benang per inci persegi. Untuk pembelian pengganti, bandingkan bahan dan penyelesaian dengan linen Anda yang ada di bawah pencahayaan yang sama.",
+    "FL-S35-C260S-102": "Seprai Datar · Katun · Bergaris · 72 × 110 inci · 260 benang per inci persegi. Saat menentukan jumlah, pisahkan kebutuhan perlengkapan setiap tempat tidur dari persediaan cadangan.",
+    "FL-S35-C230P-103": "Seprai Datar · Katun · Polos · 72 × 110 inci · 230 benang per inci persegi. Mintalah label perawatan produk ini dan cocokkan petunjuknya dengan peralatan pencucian serta pengeringan Anda.",
+    "FL-S35-C260P-104": "Seprai Datar · Katun · Polos · 72 × 110 inci · 260 benang per inci persegi. Simpan SKU dan ukuran dalam catatan pembelian agar lebih mudah menanyakan produk pengganti nantinya.",
+    "FL-S35-C260S-105": "Seprai Datar · Katun · Bergaris · 72 × 110 inci · 260 benang per inci persegi. Ukur kembali setelah menambahkan alas kasur atau mengganti isi perlengkapan; kecocokan sebelumnya mungkin perlu diperiksa lagi.",
+    "FL-S35-C310P-106": "Seprai Datar · Katun · Polos · 72 × 110 inci · 310 benang per inci persegi. Nilai sampel kain fisik bersama tabel spesifikasi jika tekstur dan penyelesaian menjadi pertimbangan.",
+    "FL-S35-C310S-107": "Seprai Datar · Katun · Bergaris · 72 × 110 inci · 310 benang per inci persegi. Rencanakan persediaan cadangan sesuai pergantian linen dan waktu yang diperlukan untuk mengeringkan setiap muatan cucian.",
+    "FL-S35-CVC50P-108": "Seprai Datar · Campuran CVC · Polos · 72 × 110 inci · 195 benang per inci persegi. Saat memadukan beberapa perlengkapan, pastikan bahan dan motif setiap produk satuan.",
+    "FL-S35-CVC60S-109": "Seprai Datar · Campuran CVC · Bergaris · 72 × 110 inci · 260 benang per inci persegi. Sebelum membayar, periksa jumlah, satuan penjualan, dan ongkos kirim dalam penawaran terperinci.",
+    "FL-Q50-ST370P-110": "Seprai Datar · Soft-Tex · Polos · 90 × 110 inci · 370 benang per inci persegi. Ukur kasur atau isi perlengkapan yang benar-benar Anda gunakan sebelum memilih ukuran; sebutan tempat tidur dapat berbeda antarwilayah.",
+    "FL-Q50-ST370S-111": "Seprai Datar · Soft-Tex · Bergaris · 90 × 110 inci · 370 benang per inci persegi. Untuk pembelian pengganti, bandingkan bahan dan penyelesaian dengan linen Anda yang ada di bawah pencahayaan yang sama.",
+    "FL-Q50-C260S-112": "Seprai Datar · Katun · Bergaris · 90 × 110 inci · 260 benang per inci persegi. Saat menentukan jumlah, pisahkan kebutuhan perlengkapan setiap tempat tidur dari persediaan cadangan.",
+    "FL-Q50-C230P-113": "Seprai Datar · Katun · Polos · 90 × 110 inci · 230 benang per inci persegi. Mintalah label perawatan produk ini dan cocokkan petunjuknya dengan peralatan pencucian serta pengeringan Anda.",
+    "FL-Q50-C260P-114": "Seprai Datar · Katun · Polos · 90 × 110 inci · 260 benang per inci persegi. Simpan SKU dan ukuran dalam catatan pembelian agar lebih mudah menanyakan produk pengganti nantinya.",
+    "FL-Q50-C260S-115": "Seprai Datar · Katun · Bergaris · 90 × 110 inci · 260 benang per inci persegi. Ukur kembali setelah menambahkan alas kasur atau mengganti isi perlengkapan; kecocokan sebelumnya mungkin perlu diperiksa lagi.",
+    "FL-Q50-C310P-116": "Seprai Datar · Katun · Polos · 90 × 110 inci · 310 benang per inci persegi. Nilai sampel kain fisik bersama tabel spesifikasi jika tekstur dan penyelesaian menjadi pertimbangan.",
+    "FL-Q50-C310S-117": "Seprai Datar · Katun · Bergaris · 90 × 110 inci · 310 benang per inci persegi. Rencanakan persediaan cadangan sesuai pergantian linen dan waktu yang diperlukan untuk mengeringkan setiap muatan cucian.",
+    "FL-Q50-CVC50P-118": "Seprai Datar · Campuran CVC · Polos · 90 × 110 inci · 195 benang per inci persegi. Saat memadukan beberapa perlengkapan, pastikan bahan dan motif setiap produk satuan.",
+    "FL-Q50-CVC60S-119": "Seprai Datar · Campuran CVC · Bergaris · 90 × 110 inci · 260 benang per inci persegi. Sebelum membayar, periksa jumlah, satuan penjualan, dan ongkos kirim dalam penawaran terperinci.",
+    "FL-K60-ST370P-120": "Seprai Datar · Soft-Tex · Polos · 110 × 110 inci · 370 benang per inci persegi. Ukur kasur atau isi perlengkapan yang benar-benar Anda gunakan sebelum memilih ukuran; sebutan tempat tidur dapat berbeda antarwilayah.",
+    "FL-K60-ST370S-121": "Seprai Datar · Soft-Tex · Bergaris · 110 × 110 inci · 370 benang per inci persegi. Untuk pembelian pengganti, bandingkan bahan dan penyelesaian dengan linen Anda yang ada di bawah pencahayaan yang sama.",
+    "FL-K60-C260S-122": "Seprai Datar · Katun · Bergaris · 110 × 110 inci · 260 benang per inci persegi. Saat menentukan jumlah, pisahkan kebutuhan perlengkapan setiap tempat tidur dari persediaan cadangan.",
+    "FL-K60-C230P-123": "Seprai Datar · Katun · Polos · 110 × 110 inci · 230 benang per inci persegi. Mintalah label perawatan produk ini dan cocokkan petunjuknya dengan peralatan pencucian serta pengeringan Anda.",
+    "FL-K60-C260P-124": "Seprai Datar · Katun · Polos · 110 × 110 inci · 260 benang per inci persegi. Simpan SKU dan ukuran dalam catatan pembelian agar lebih mudah menanyakan produk pengganti nantinya.",
+    "FL-K60-C260S-125": "Seprai Datar · Katun · Bergaris · 110 × 110 inci · 260 benang per inci persegi. Ukur kembali setelah menambahkan alas kasur atau mengganti isi perlengkapan; kecocokan sebelumnya mungkin perlu diperiksa lagi.",
+    "FL-K60-C310P-126": "Seprai Datar · Katun · Polos · 110 × 110 inci · 310 benang per inci persegi. Nilai sampel kain fisik bersama tabel spesifikasi jika tekstur dan penyelesaian menjadi pertimbangan.",
+    "FL-K60-C310S-127": "Seprai Datar · Katun · Bergaris · 110 × 110 inci · 310 benang per inci persegi. Rencanakan persediaan cadangan sesuai pergantian linen dan waktu yang diperlukan untuk mengeringkan setiap muatan cucian.",
+    "FL-K60-CVC50P-128": "Seprai Datar · Campuran CVC · Polos · 110 × 110 inci · 195 benang per inci persegi. Saat memadukan beberapa perlengkapan, pastikan bahan dan motif setiap produk satuan.",
+    "FL-K60-CVC60S-129": "Seprai Datar · Campuran CVC · Bergaris · 110 × 110 inci · 260 benang per inci persegi. Sebelum membayar, periksa jumlah, satuan penjualan, dan ongkos kirim dalam penawaran terperinci.",
+    "DC-S35-ST370P-130": "Sarung Duvet · Soft-Tex · Polos · 70 × 90 inci · 370 benang per inci persegi. Untuk pembelian pengganti, bandingkan bahan dan penyelesaian dengan linen Anda yang ada di bawah pencahayaan yang sama.",
+    "DC-S35-ST370S-131": "Sarung Duvet · Soft-Tex · Bergaris · 70 × 90 inci · 370 benang per inci persegi. Saat menentukan jumlah, pisahkan kebutuhan perlengkapan setiap tempat tidur dari persediaan cadangan.",
+    "DC-S35-C260S-132": "Sarung Duvet · Katun · Bergaris · 70 × 90 inci · 260 benang per inci persegi. Mintalah label perawatan produk ini dan cocokkan petunjuknya dengan peralatan pencucian serta pengeringan Anda.",
+    "DC-S35-C230P-133": "Sarung Duvet · Katun · Polos · 70 × 90 inci · 230 benang per inci persegi. Simpan SKU dan ukuran dalam catatan pembelian agar lebih mudah menanyakan produk pengganti nantinya.",
+    "DC-S35-C260P-134": "Sarung Duvet · Katun · Polos · 70 × 90 inci · 260 benang per inci persegi. Ukur kembali setelah menambahkan alas kasur atau mengganti isi perlengkapan; kecocokan sebelumnya mungkin perlu diperiksa lagi.",
+    "DC-S35-C260S-135": "Sarung Duvet · Katun · Bergaris · 70 × 90 inci · 260 benang per inci persegi. Nilai sampel kain fisik bersama tabel spesifikasi jika tekstur dan penyelesaian menjadi pertimbangan.",
+    "DC-S35-C310P-136": "Sarung Duvet · Katun · Polos · 70 × 90 inci · 310 benang per inci persegi. Rencanakan persediaan cadangan sesuai pergantian linen dan waktu yang diperlukan untuk mengeringkan setiap muatan cucian.",
+    "DC-S35-C310S-137": "Sarung Duvet · Katun · Bergaris · 70 × 90 inci · 310 benang per inci persegi. Saat memadukan beberapa perlengkapan, pastikan bahan dan motif setiap produk satuan.",
+    "DC-S35-CVC50P-138": "Sarung Duvet · Campuran CVC · Polos · 70 × 90 inci · 195 benang per inci persegi. Sebelum membayar, periksa jumlah, satuan penjualan, dan ongkos kirim dalam penawaran terperinci.",
+    "DC-S35-CVC60S-139": "Sarung Duvet · Campuran CVC · Bergaris · 70 × 90 inci · 260 benang per inci persegi. Ukur kasur atau isi perlengkapan yang benar-benar Anda gunakan sebelum memilih ukuran; sebutan tempat tidur dapat berbeda antarwilayah.",
+    "DC-Q50-ST370P-140": "Sarung Duvet · Soft-Tex · Polos · 90 × 90 inci · 370 benang per inci persegi. Untuk pembelian pengganti, bandingkan bahan dan penyelesaian dengan linen Anda yang ada di bawah pencahayaan yang sama.",
+    "DC-Q50-ST370S-141": "Sarung Duvet · Soft-Tex · Bergaris · 90 × 90 inci · 370 benang per inci persegi. Saat menentukan jumlah, pisahkan kebutuhan perlengkapan setiap tempat tidur dari persediaan cadangan.",
+    "DC-Q50-C260S-142": "Sarung Duvet · Katun · Bergaris · 90 × 90 inci · 260 benang per inci persegi. Mintalah label perawatan produk ini dan cocokkan petunjuknya dengan peralatan pencucian serta pengeringan Anda.",
+    "DC-Q50-C230P-143": "Sarung Duvet · Katun · Polos · 90 × 90 inci · 230 benang per inci persegi. Simpan SKU dan ukuran dalam catatan pembelian agar lebih mudah menanyakan produk pengganti nantinya.",
+    "DC-Q50-C260P-144": "Sarung Duvet · Katun · Polos · 90 × 90 inci · 260 benang per inci persegi. Ukur kembali setelah menambahkan alas kasur atau mengganti isi perlengkapan; kecocokan sebelumnya mungkin perlu diperiksa lagi.",
+    "DC-Q50-C260S-145": "Sarung Duvet · Katun · Bergaris · 90 × 90 inci · 260 benang per inci persegi. Nilai sampel kain fisik bersama tabel spesifikasi jika tekstur dan penyelesaian menjadi pertimbangan.",
+    "DC-Q50-C310P-146": "Sarung Duvet · Katun · Polos · 90 × 90 inci · 310 benang per inci persegi. Rencanakan persediaan cadangan sesuai pergantian linen dan waktu yang diperlukan untuk mengeringkan setiap muatan cucian.",
+    "DC-Q50-C310S-147": "Sarung Duvet · Katun · Bergaris · 90 × 90 inci · 310 benang per inci persegi. Saat memadukan beberapa perlengkapan, pastikan bahan dan motif setiap produk satuan.",
+    "DC-Q50-CVC50P-148": "Sarung Duvet · Campuran CVC · Polos · 90 × 90 inci · 195 benang per inci persegi. Sebelum membayar, periksa jumlah, satuan penjualan, dan ongkos kirim dalam penawaran terperinci.",
+    "DC-Q50-CVC60S-149": "Sarung Duvet · Campuran CVC · Bergaris · 90 × 90 inci · 260 benang per inci persegi. Ukur kasur atau isi perlengkapan yang benar-benar Anda gunakan sebelum memilih ukuran; sebutan tempat tidur dapat berbeda antarwilayah.",
+    "DC-K60-ST370P-150": "Sarung Duvet · Soft-Tex · Polos · 100 × 90 inci · 370 benang per inci persegi. Untuk pembelian pengganti, bandingkan bahan dan penyelesaian dengan linen Anda yang ada di bawah pencahayaan yang sama.",
+    "DC-K60-ST370S-151": "Sarung Duvet · Soft-Tex · Bergaris · 100 × 90 inci · 370 benang per inci persegi. Saat menentukan jumlah, pisahkan kebutuhan perlengkapan setiap tempat tidur dari persediaan cadangan.",
+    "DC-K60-C260S-152": "Sarung Duvet · Katun · Bergaris · 100 × 90 inci · 260 benang per inci persegi. Mintalah label perawatan produk ini dan cocokkan petunjuknya dengan peralatan pencucian serta pengeringan Anda.",
+    "DC-K60-C230P-153": "Sarung Duvet · Katun · Polos · 100 × 90 inci · 230 benang per inci persegi. Simpan SKU dan ukuran dalam catatan pembelian agar lebih mudah menanyakan produk pengganti nantinya.",
+    "DC-K60-C260P-154": "Sarung Duvet · Katun · Polos · 100 × 90 inci · 260 benang per inci persegi. Ukur kembali setelah menambahkan alas kasur atau mengganti isi perlengkapan; kecocokan sebelumnya mungkin perlu diperiksa lagi.",
+    "DC-K60-C260S-155": "Sarung Duvet · Katun · Bergaris · 100 × 90 inci · 260 benang per inci persegi. Nilai sampel kain fisik bersama tabel spesifikasi jika tekstur dan penyelesaian menjadi pertimbangan.",
+    "DC-K60-C310P-156": "Sarung Duvet · Katun · Polos · 100 × 90 inci · 310 benang per inci persegi. Rencanakan persediaan cadangan sesuai pergantian linen dan waktu yang diperlukan untuk mengeringkan setiap muatan cucian.",
+    "DC-K60-C310S-157": "Sarung Duvet · Katun · Bergaris · 100 × 90 inci · 310 benang per inci persegi. Saat memadukan beberapa perlengkapan, pastikan bahan dan motif setiap produk satuan.",
+    "DC-K60-CVC50P-158": "Sarung Duvet · Campuran CVC · Polos · 100 × 90 inci · 195 benang per inci persegi. Sebelum membayar, periksa jumlah, satuan penjualan, dan ongkos kirim dalam penawaran terperinci.",
+    "TWL-STD-12LBS-WHT-01": "Handuk · Handuk katun · Polos · 27 × 54 inci. Pastikan ukuran, dasar penimbangan, satuan penjualan, dan petunjuk perawatan produk ini sebelum memesan.",
+    "TWL-MED-14LBS-WHT-02": "Handuk · Handuk katun · Polos · 27 × 54 inci. Pastikan ukuran, dasar penimbangan, satuan penjualan, dan petunjuk perawatan produk ini sebelum memesan.",
+    "TWL-LRG-16LBS-WHT-03": "Handuk · Handuk katun · Polos · 30 × 60 inci. Pastikan ukuran, dasar penimbangan, satuan penjualan, dan petunjuk perawatan produk ini sebelum memesan.",
+    "TWL-LUX-18LBS-WHT-04": "Handuk · Handuk katun · Polos · 30 × 60 inci. Pastikan ukuran, dasar penimbangan, satuan penjualan, dan petunjuk perawatan produk ini sebelum memesan.",
+    "BC-C100-406S-01": "Sarung Guling · Katun · Bergaris · 14 × 44 inci · 406 benang per inci persegi. Ukur kasur atau isi perlengkapan yang benar-benar Anda gunakan sebelum memilih ukuran; sebutan tempat tidur dapat berbeda antarwilayah.",
+    "BC-CAD-500S-02": "Sarung Guling · Katun · Bergaris · 27 × 40 inci · 500 benang per inci persegi. Untuk pembelian pengganti, bandingkan bahan dan penyelesaian dengan linen Anda yang ada di bawah pencahayaan yang sama."
+  },
+  "selectionGuide": {
+    "fitTitle": "Apakah seprai karet ini cocok untuk kasur Anda?",
+    "fitIntro": "Ukur ketiga dimensi, termasuk alas tambahan, sebelum membandingkan seprai dalam katalog.",
+    "width": "Lebar",
+    "length": "Panjang",
+    "depth": "Ketebalan termasuk alas tambahan",
+    "fitNote": "Label 3.5, 5, dan 6 ft menunjukkan lebar. Periksa panjang dan ketebalan total secara terpisah.",
+    "fitAction": "Cari seprai berdasarkan pengukuran Anda",
+    "diagram": "Diagram posisi pengukuran lebar, panjang, dan ketebalan kasur",
+    "setTitle": "Pilih perlengkapan untuk set tempat tidur Anda",
+    "setIntro": "Mulai dari seprai yang pas, lalu pilih sarung bantal dan sarung duvet yang Anda butuhkan. Minta jumlah setiap perlengkapan dicantumkan dalam penawaran.",
+    "sheet": "Pilih seprai karet",
+    "pillow": "Pilih sarung bantal",
+    "duvet": "Pilih sarung duvet",
+    "sheetNote": "Sesuaikan dengan ukuran kasur dan ketebalan total termasuk alas tambahan.",
+    "pillowNote": "Ukur setiap bantal dan tentukan jumlah sarung yang diperlukan.",
+    "duvetNote": "Sesuaikan dengan isi duvet Anda. Sarung dan isi duvet adalah produk terpisah.",
+    "browse": "Jelajahi pilihan",
+    "setAction": "Beri tahu perlengkapan dan jumlah yang diperlukan",
+    "setNote": "Gambar garis mengilustrasikan jenis perlengkapan. Isi set dan harga memerlukan penawaran yang telah dikonfirmasi.",
+    "towelTitle": "Pilih handuk sesuai penggunaannya",
+    "towelIntro": "Bandingkan ukuran saat dibentangkan, berat yang tercantum, dan kebutuhan pencucian, lalu periksa sampel fisik.",
+    "texture": "Lihat lebih dekat bulu handuk terry dan kelimnya",
+    "textureNote": "Ilustrasi tekstur terry, bukan foto SKU tertentu. Periksa sampel sebenarnya sebelum memilih.",
+    "towelAction": "Bandingkan handuk mandi dan keset kamar mandi",
+    "careAction": "Baca panduan pencucian pertama",
+    "steps": "Pilih perlengkapan tidur"
+  },
+  "_site": {
+    "copy": {
+      "nav": [
+        "Beranda",
+        "Koleksi",
+        "Katalog",
+        "Bahan",
+        "Ukuran",
+        "Hotel & B2B",
+        "Kontak"
+      ],
+      "titles": [
+        "Istirahat yang direncanakan dengan cermat",
+        "Pilih perlengkapan tidur Anda",
+        "Katalog perlengkapan tidur",
+        "Seprai putih",
+        "Pertanyaan tentang warna",
+        "Susun set perlengkapan tidur Anda",
+        "Handuk perhotelan",
+        "Panduan praktis kain",
+        "Mengenal TENCEL™",
+        "Ukur agar lebih pas",
+        "Pertanyaan untuk hotel & bisnis",
+        "Pengiriman, pengembalian & perawatan",
+        "Bicara dengan SlumbaZEN",
+        "Jurnal linen"
+      ],
+      "intro": "Tekstil pilihan untuk kamar tidur yang menenangkan dan ruang yang nyaman untuk menyambut tamu. Jelajahi katalog dan tanyakan detail yang Anda perlukan.",
+      "shop": "Jelajahi katalog",
+      "enquire": "Siapkan pertanyaan",
+      "copy": "Salin detail pertanyaan",
+      "copied": "Tersalin",
+      "email": "Buka pertanyaan melalui email",
+      "request": "Jenis permintaan",
+      "quote": "Penawaran harga",
+      "sample": "Pertanyaan sampel",
+      "quantity": "Jumlah",
+      "requirements": "Ukuran, jumlah, bahan pilihan, tujuan, dan waktu pengiriman",
+      "availability": "Harga katalog yang tersimpan ditampilkan dalam THB. Pastikan harga terkini, satuan penjualan, ketersediaan, dan spesifikasi akhir sebelum memesan.",
+      "representative": "Foto katalog digunakan untuk beberapa produk; pastikan produk dan penyelesaian yang tepat sebelum memesan.",
+      "illustration": "Foto editorial ilustratif",
+      "all": "Semua",
+      "filter": "Filter produk",
+      "reset": "Atur ulang",
+      "results": "produk",
+      "empty": "Tidak ada produk yang sesuai. Coba filter lain.",
+      "type": "Jenis produk",
+      "material": "Bahan",
+      "size": "Ukuran",
+      "color": "Warna",
+      "white": "Putih",
+      "plain": "Polos",
+      "striped": "Bergaris",
+      "price": "Harga (THB)",
+      "details": "Lihat detail",
+      "back": "Kembali ke katalog",
+      "next": "Berikutnya",
+      "previous": "Sebelumnya",
+      "homeText": "Mulailah dari ukuran dan tampilan yang Anda butuhkan. Jelajahi seprai putih polos atau bergaris, perlengkapan satuan, dan handuk; kirimkan pertanyaan terperinci saat Anda siap.",
+      "colorText": "Katalog saat ini memuat produk berwarna putih. Beri tahu warna, ukuran, dan jumlah yang Anda inginkan agar pilihan yang sesuai dapat diperiksa. Pertanyaan ini tidak mengonfirmasi stok warna atau layanan produksi sesuai pesanan.",
+      "setText": "Pilih perlengkapan satuan sesuai kebutuhan: seprai karet, sarung bantal, dan sarung duvet terpisah bila diperlukan. Minta konfirmasi tertulis untuk setiap isi set, ukuran, dan total harga sebelum memesan. Sarung duvet tidak termasuk isi duvet.",
+      "towelText": "Bandingkan ukuran handuk dengan penggunaan dan proses pencucian Anda. Berat dalam pon per lusin menunjukkan berat dua belas handuk sekaligus, bukan GSM. Mintalah konfirmasi dasar penimbangan, jumlah, satuan harga, dan ukuran produk yang bersangkutan.",
+      "fabricText": "Katun adalah jenis serat; polos dan bergaris menjelaskan tampilan kain. CVC adalah kategori campuran, sehingga proporsi katun/poliester perlu diperiksa untuk setiap produk. “Soft-Tex” adalah nama katalog dan tidak menetapkan komposisi serat. Bandingkan produk dengan dasar yang sama menggunakan spesifikasi pemasok dan sampel fisik bila tersedia.",
+      "threadText": "Kerapatan benang didasarkan pada jumlah benang lusi dan pakan pada panjang yang ditetapkan. Informasinya perlu mencakup metode penghitungan dan satuan. Dasar pengukuran yang berbeda tidak dapat dibandingkan hanya dengan mengubah angka. Mintalah spesifikasi asli pemasok untuk produk yang Anda minati.",
+      "tencelText": "TENCEL™ adalah merek serat selulosa milik Lenzing, termasuk Lyocell dan Modal. Nama serat saja tidak menjelaskan campuran, tenunan, atau kebutuhan perawatan kain jadi. Tanyakan komposisi yang tepat dan informasi pendukung produk sebelum memilih perlengkapan tidur. Informasi serat secara umum tidak mengonfirmasi produk atau sertifikasi SlumbaZEN.",
+      "sizesText": "Ukur lebar, panjang, dan ketebalan total kasur, termasuk alas tambahan. Bandingkan ketiganya dengan seprai karet yang dipilih. Katalog saat ini mencantumkan ketebalan kasur 10 dan 12 inci; tidak semua seprai cocok untuk ketebalan 14 inci. Sarung bantal, sarung guling, dan sarung duvet memerlukan pengukuran tersendiri.",
+      "width": "Lebar",
+      "length": "Panjang",
+      "depth": "Ketebalan kasur",
+      "b2bText": "Jelaskan jenis properti, jumlah kamar, jumlah setiap perlengkapan, ukuran tempat tidur, kain pilihan, dan tujuan pengiriman. Pilih permintaan penawaran atau pertanyaan sampel di bawah. Ketersediaan, jumlah minimum, ketentuan sampel, dan waktu pengiriman perlu dikonfirmasi sebelum ada kesepakatan.",
+      "policyText": "Sebelum membayar, minta penawaran terperinci yang mengonfirmasi ongkos kirim, ketentuan gratis ongkos kirim bila ada, perkiraan pengiriman, ketentuan produk khusus, dan garansi yang berlaku. Untuk pengembalian, minta konfirmasi tertulis mengenai kelayakan, tanggung jawab ongkos kirim, serta metode dan waktu pengembalian dana. Simpan penawaran dan hubungi kami dengan referensi pesanan serta foto jika produk tiba dalam kondisi rusak.",
+      "contactText": "Gunakan informasi kontak di bawah untuk membahas produk atau penawaran. Pastikan rencana kunjungan dan pengambilan barang sebelum berangkat.",
+      "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Bangrak, Bangkok 10500, Thailand",
+      "map": "Cari alamat ini di Google Maps",
+      "phone": "Telepon",
+      "articles": [
+        "Cara merawat seprai Anda",
+        "Katun, tenunan, dan kerapatan benang",
+        "Memilih handuk untuk kamar tamu"
+      ],
+      "care": [
+        "Mulai dari label perawatan. Pisahkan kain putih dari kain berwarna dan pisahkan seprai dari barang dengan ritsleting atau pengait yang dapat menyangkut kain. Segera tangani noda dengan cara yang sesuai untuk tekstil; jangan mencampur bahan kimia pembersih.",
+        "Gunakan takaran detergen yang sesuai dengan muatan dan kondisi air setempat. Sisakan ruang yang cukup untuk pembilasan. Ikuti label untuk suhu, pemutih, dan pengaturan pengeringan; setiap kain dapat memerlukan perlakuan berbeda.",
+        "Keringkan sepenuhnya sebelum dilipat dan simpan di tempat yang bersih serta kering. Rotasikan pemakaian linen dan periksa kelim serta karet. Tanyakan petunjuk perawatan untuk produk yang tepat saat mengajukan pertanyaan."
+      ],
+      "cotton": [
+        "Label serat dan tenunan menjelaskan hal yang berbeda. Katun menunjukkan serat, sedangkan tenunan menjelaskan cara benang saling terjalin. Tampilan bergaris saja tidak menetapkan komposisi atau kerapatan benang.",
+        "Bandingkan spesifikasi pemasok dengan metode pengukuran yang sama. Kerapatan benang menggabungkan jumlah benang lusi dan pakan pada panjang tertentu; satuan yang dilaporkan dan cara menghitung benang rangkap perlu diperhatikan. Angka yang lebih besar saja bukan jaminan kualitas.",
+        "Pertimbangkan kenyamanan, pencucian, dan kecocokan ukuran secara bersamaan. Minta informasi campuran, tenunan, ukuran, dan label perawatan yang tepat, lalu nilai sampel yang sesuai bila tersedia. Periksa sarung bantal dan seprai secara terpisah saat menyusun set."
+      ],
+      "towels": [
+        "Mulai dari penggunaan: mengeringkan tangan, mandi, dan pergantian tamu membutuhkan ukuran serta penanganan yang berbeda. Sesuaikan handuk dengan rak penyimpanan, peralatan pencucian, dan kapasitas pengeringan Anda.",
+        "Pon per lusin adalah satuan berat kelompok: beratnya berlaku untuk dua belas handuk. GSM adalah massa per meter persegi. Konversi keduanya memerlukan ukuran setiap handuk dan dasar penimbangan yang disepakati; jangan membandingkan angkanya secara langsung.",
+        "Untuk penawaran, sebutkan ukuran, jumlah, penggunaan, dan tujuan pengiriman. Tanyakan apakah harga per buah atau per lusin dan pastikan petunjuk perawatan. Uji hasil pencucian dan pengeringan dengan sampel yang sesuai bila tersedia."
+      ],
+      "published": "Diterbitkan",
+      "notFound": "Halaman tidak ditemukan",
+      "sendNote": "Salin dan tinjau detailnya, lalu telepon kami untuk membahas pertanyaan Anda. Membuka pilihan kontak tidak membuat pesanan."
+    },
+    "materialComparison": [
+      "Bandingkan nama bahan",
+      "Informasi yang dijelaskan oleh label",
+      "Nama serat; pastikan komposisi produk jadi.",
+      "Kategori campuran katun/poliester; pastikan proporsinya.",
+      "Nama katalog; komposisi memerlukan konfirmasi tersendiri.",
+      "Merek yang mencakup serat Lyocell dan Modal; pastikan serat serta campuran yang digunakan."
+    ],
+    "delivery": [
+      "Kirim pertanyaan Anda",
+      "Nama Anda",
+      "Email untuk balasan kami",
+      "Kirim pertanyaan",
+      "Mengirim…",
+      "Pertanyaan Anda telah diterima. Ini bukan konfirmasi pesanan. Ketersediaan, harga, dan waktu pengiriman masih perlu dikonfirmasi.",
+      "Kami belum dapat memastikan penerimaan pesan. Detail Anda masih tersimpan di sini; coba lagi atau salin pesan dan hubungi kami.",
+      "Kami menggunakan informasi kontak dan kebutuhan yang Anda berikan untuk menjawab pertanyaan ini. Pesan diproses dan disimpan melalui penyedia hosting situs kami, Netlify. Hindari menyertakan informasi sensitif.",
+      "Lengkapi jumlah di atas sebelum mengirim.",
+      "Kembali ke SlumbaZEN",
+      "Lanjutkan menjelajah"
+    ],
+    "photography": {
+      "short": "Ilustrasi penataan",
+      "detail": "Ilustrasi penataan kamar, bukan foto SKU yang tepat ini. Gunakan spesifikasi yang tercantum untuk membandingkan."
+    },
+    "shopping": {
+      "finder": "Temukan perlengkapan tidur Anda",
+      "finderIntro": "Mulai dari ukuran yang Anda ketahui. Bandingkan pilihan katalog, lalu pastikan spesifikasi lainnya sebelum memesan.",
+      "width": "Lebar nominal kasur",
+      "depth": "Ketebalan kasur + alas tambahan (cm)",
+      "family": "Kelompok bahan",
+      "finish": "Tampilan",
+      "any": "Apa saja",
+      "show": "Cari pilihan",
+      "match": "Pilihan katalog",
+      "matchNote": "Produk ini merupakan pilihan awal, belum dipastikan cocok. Panjang kasur, ukuran jadi, dan toleransi produksi masih perlu dikonfirmasi.",
+      "noMatch": "Tidak ada produk katalog yang sesuai dengan pilihan ini. Sesuaikan pilihan Anda atau sertakan pengukuran Anda dalam pertanyaan.",
+      "compare": "Bandingkan",
+      "selected": "Dipilih",
+      "remove": "Hapus",
+      "clear": "Hapus semua",
+      "compareTitle": "Perbandingan Anda",
+      "compareIntro": "Bandingkan hingga tiga produk menggunakan kolom katalog yang sama. Spesifikasi yang belum tercantum masih perlu dikonfirmasi.",
+      "limit": "Anda dapat membandingkan hingga tiga produk. Hapus satu untuk menambahkan produk lain.",
+      "close": "Tutup",
+      "quoteSelected": "Siapkan pertanyaan untuk produk ini",
+      "recentClear": "Hapus riwayat produk yang dilihat",
+      "sessionNote": "Pilihan tersimpan di tab peramban ini selama sesi berlangsung. Anda dapat menghapusnya kapan saja.",
+      "property": "Jenis properti",
+      "rooms": "Jumlah kamar",
+      "destination": "Tujuan pengiriman",
+      "timing": "Tanggal pengiriman yang diinginkan",
+      "dimensions": "Ukuran / spesifikasi yang diperlukan",
+      "optional": "Opsional",
+      "hotel": "Hotel",
+      "resort": "Resor",
+      "apartment": "Apartemen berlayanan",
+      "home": "Rumah",
+      "other": "Lainnya",
+      "choose": "Pilih",
+      "search": "Cari di katalog",
+      "searchPlaceholder": "SKU atau nama produk",
+      "clearDraft": "Hapus draf pertanyaan",
+      "draftNote": "Tinjau atau salin pesan Anda, lalu kirimkan melalui formulir di bawah. Pertanyaan tidak membuat pesanan.",
+      "selection": "Produk yang dipilih",
+      "quantityError": "Masukkan bilangan bulat antara 1 dan 1.000.000.",
+      "copyError": "Penyalinan tidak tersedia. Pilih dan salin pesan di bawah.",
+      "heroKicker": "Kenyamanan yang menenangkan",
+      "heroTitle": "Hadirkan ruang untuk istirahat.",
+      "heroIntro": "Perlengkapan tidur pilihan untuk kamar Anda dan ruang tempat Anda menyambut tamu. Jelajahi detail yang membantu Anda memilih dengan yakin.",
+      "heroShop": "Jelajahi koleksi",
+      "heroHotel": "Untuk hotel & perhotelan",
+      "heroAlt": "Ilustrasi kamar tidur dengan perlengkapan tidur putih gading dalam cahaya pagi yang lembut",
+      "finderAlt": "Ilustrasi sampel perlengkapan tidur terlipat dan pita ukur",
+      "widthMatch": "Lebar katalog sesuai dengan pilihan Anda",
+      "depthMatch": "Ketebalan kasur yang tercantum mencakup pengukuran Anda",
+      "category": "Jenis produk",
+      "viewAll": "Lihat semua hasil yang sesuai",
+      "confirmed": "Periksa detailnya",
+      "prepare": "Siapkan pertanyaan Anda",
+      "emptyCompare": "Pilih produk dari katalog untuk mulai membandingkan.",
+      "fitNote": "Ukur lebar, panjang, dan ketebalan termasuk alas tambahan. Nama ukuran tempat tidur setempat saja tidak memastikan kecocokan.",
+      "finderLength": "Panjang kasur (cm)",
+      "finderLengthNote": "Panjang ini akan disertakan dalam pertanyaan Anda. Pastikan panjang seprai yang sebenarnya sebelum memesan pilihan mana pun.",
+      "comparisonScroll": "Gulir ke samping untuk melihat produk lainnya."
+    },
+    "spec": {
+      "specs": "Spesifikasi produk",
+      "recommendation": "Catatan untuk produk ini",
+      "width": "Lebar",
+      "length": "Panjang",
+      "nominal": "Lebar nominal kasur",
+      "fit": "Ketebalan kasur yang ditentukan",
+      "size": "Ukuran yang tercantum dalam katalog",
+      "thread": "Kerapatan benang",
+      "threadPending": "Tanyakan jumlah benang per inci persegi dan metode penghitungan pemasok sebelum memesan.",
+      "weight": "Berat yang tercantum",
+      "weightPending": "Pastikan apakah berat ini per lusin (12 handuk) atau menggunakan satuan lain sebelum memesan. Angka ini bukan GSM.",
+      "confirm": "Mohon pastikan",
+      "inch": "inci",
+      "cm": "cm",
+      "lb": "lb",
+      "care": "Kebutuhan perawatan",
+      "careText": "Ikuti label perawatan untuk proses pencucian, suhu, dan cara pengeringan produk yang bersangkutan. Periksa kesesuaiannya sebelum digunakan dalam sistem pencucian hotel.",
+      "contents": "Isi dan jumlah penjualan",
+      "pack": "Halaman ini menjelaskan jenis produk. Pastikan jumlah per kemasan penjualan dan setiap isi yang disertakan dalam penawaran.",
+      "questions": "Pertanyaan sebelum memilih",
+      "qSize": "Berapa ukuran produk ini?",
+      "qCount": "Apakah dasar kerapatan benang atau berat handuk sudah dikonfirmasi?",
+      "qSet": "Apa yang termasuk dan bagaimana cara memesan?",
+      "pillow": "Periksa model penutup dan ukuran bantal sebelum memilih.",
+      "bolster": "Pastikan apakah ukuran menunjukkan kain saat dibentangkan atau keliling; jangan menganggapnya sebagai diameter.",
+      "related": "Bandingkan produk terkait",
+      "viewImage": "Perbesar foto",
+      "close": "Tutup foto",
+      "guide": "Di halaman ini",
+      "top": "Kembali ke atas",
+      "recent": "Baru dilihat"
+    },
+    "catalogue": {
+      "price": "Harga katalog",
+      "salesUnit": "Satuan penjualan",
+      "salesPending": "Pastikan apakah harga berlaku per buah, kemasan, atau lusin.",
+      "note": "Detail yang perlu dipastikan",
+      "pillowNote": "Katalog mencantumkan 20 × 30 × 6 inci. Pastikan arti ukuran 6 inci sebelum mencocokkannya dengan bantal.",
+      "fittedNote": "Ukuran nominal menunjukkan lebar kasur. Ukur panjang kasur dan ketebalan total termasuk alas tambahan, lalu pastikan ukuran jadi seprai.",
+      "countBasis": "Angka kerapatan berasal dari katalog, dengan satuan per inci persegi yang telah dikonfirmasi pemilik. Tanyakan metode penghitungan pemasok saat membandingkan produk."
+    },
+    "productLabels": {
+      "Fitted Sheet": "Seprai Karet",
+      "Flat Sheet": "Seprai Datar",
+      "Duvet Cover": "Sarung Duvet",
+      "Pillow Case": "Sarung Bantal",
+      "Bolster Case": "Sarung Guling",
+      "Bedding Set": "Set Perlengkapan Tidur",
+      "Towel": "Handuk",
+      "Soft-Tex": "Soft-Tex",
+      "Cotton": "Katun",
+      "Cotton towel": "Handuk katun",
+      "CVC blend": "Campuran CVC",
+      "Plain": "Polos",
+      "Striped": "Bergaris",
+      "White": "Putih",
+      "Standard Pillowcase": "Sarung Bantal Standar",
+      "3.5 ft (10\" depth)": "3.5 ft (tebal kasur 10 inci)",
+      "5 ft (10\" depth)": "5 ft (tebal kasur 10 inci)",
+      "6 ft (12\" depth)": "6 ft (tebal kasur 12 inci)"
+    },
+    "productUnits": {
+      "for": "untuk",
+      "ft": "ft",
+      "inch": "inci",
+      "depth": "tebal kasur"
+    },
+    "productTemplates": {
+      "description": "{{type}} {{size}}, {{pattern}}, dalam kelompok bahan {{material}}. Referensi {{sku}}.",
+      "meta": "{{type}} {{size}} · {{material}} · {{pattern}}. Lihat spesifikasi dan minta penawaran untuk {{sku}}.",
+      "reference": "Sertakan referensi {{sku}} dalam pertanyaan Anda.",
+      "tips": {
+        "fittedSheet": "Ukur lebar, panjang, dan ketebalan total kasur termasuk alas tambahan. Minta kami memastikan kecocokannya.",
+        "flatSheet": "Bandingkan ukuran kain dengan kasur Anda dan sisakan ruang untuk menyelipkan seprai di bawah kasur.",
+        "duvetCover": "Sesuaikan dengan isi duvet yang sebenarnya dan tanyakan model penutupnya. Isi duvet tidak termasuk.",
+        "pillowCase": "Periksa ukuran bantal dan tanyakan arti ukuran ketiga dalam katalog.",
+        "bolsterCase": "Pastikan apakah ukuran menunjukkan kain saat dibentangkan atau keliling; jangan menganggapnya sebagai diameter.",
+        "towel": "Pastikan berat per lusin dan satuan penjualan. Lb per lusin bukan GSM."
+      }
+    },
+    "ui": {
+      "routeLoading": "Memuat halaman…",
+      "routeError": "Halaman ini tidak dapat dimuat. Silakan coba lagi.",
+      "retry": "Coba lagi",
+      "toolsError": "Fitur halaman tidak dapat dimuat. Silakan muat ulang halaman ini.",
+      "pagination": "Navigasi halaman hasil",
+      "footer": [
+        "Titik kontak Bangkok · Jewelry Trade Center",
+        "Buka di Google Maps",
+        "Hubungi melalui WhatsApp"
+      ],
+      "attributes": [
+        "Tenunan dan tampilan",
+        "Polos dan bergaris menjelaskan tampilan permukaan; keduanya tidak menetapkan tenunan percale atau sateen. Tanyakan konstruksi produk yang bersangkutan.",
+        "Bandingkan karakteristik"
+      ],
+      "originalGallery": [
+        "Jelajahi galeri gambar asli",
+        "Gambar referensi dipertahankan dari situs asli. Pastikan produk dan penyelesaian yang sebenarnya sebelum memesan."
+      ],
+      "heroCaption": "Ilustrasi suasana",
+      "contact": {
+        "eyebrow": "Kenyamanan dimulai dari percakapan",
+        "heroAlt": "Cahaya siang hangat menyinari tempat tidur putih gading dan sampel kain di meja kayu",
+        "detailAlt": "Perlengkapan tidur terlipat dan pita ukur di atas meja kayu",
+        "detailTitle": "Mari bahas ukuran, kain, dan penggunaan sehari-hari",
+        "detailText": "Sampaikan ukuran kasur, jumlah, dan rencana penggunaan, atau kode produk yang sedang Anda pertimbangkan, agar kami dapat membantu memeriksa detail dan menyiapkan penawaran yang sesuai.",
+        "caption": "Ilustrasi suasana"
+      },
+      "hospitality": {
+        "title": "Mempertimbangkan ruang perhotelan",
+        "intro": "Gambar editorial untuk membantu membayangkan pilihan perlengkapan tidur dan linen kamar mandi dalam konteks akomodasi tamu. Gambar ini merupakan ilustrasi, bukan proyek hotel tertentu atau foto SKU produk tertentu.",
+        "items": [
+          {
+            "title": "Kamar tamu yang siap menyambut",
+            "alt": "Kamar hotel bernuansa hangat dengan tempat tidur putih yang rapi dan cahaya alami dari jendela",
+            "description": "Pertimbangkan keselarasan tekstur, warna, dan skala tekstil dengan kamar."
+          },
+          {
+            "title": "Menyiapkan tempat tidur",
+            "alt": "Tangan petugas kamar menyelipkan seprai datar putih di bawah kasur",
+            "description": "Pilih linen dengan mempertimbangkan ukuran tempat tidur dan rutinitas penataan yang sebenarnya."
+          },
+          {
+            "title": "Penggunaan linen kamar mandi",
+            "alt": "Handuk putih terlipat di atas meja wastafel batu dalam kamar mandi hotel",
+            "description": "Sesuaikan ukuran dan jumlah dengan penggunaan tamu serta siklus pencucian."
+          }
+        ]
+      }
+    }
+  }
+}

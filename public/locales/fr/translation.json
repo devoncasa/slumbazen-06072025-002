@@ -26,7 +26,8 @@
     "mobileNavigation": "Menu",
     "languageSwitcher": "Choisir la langue",
     "blog": "Le carnet du linge",
-    "collections": "Collections"
+    "collections": "Collections",
+    "languageError": "La langue n’a pas pu se charger. Réessayez ou ouvrez le lien dans un nouvel onglet."
   },
   "footer": {
     "companyName": "Slumba ZEN",
@@ -252,24 +253,45 @@
       "item1": {
         "title": "1. Comprendre le coton",
         "description": "Le coton désigne une fibre, tandis qu’uni et rayé décrivent l’aspect du tissu. Le CVC est un mélange dont les proportions de coton et de polyester doivent être confirmées pour chaque référence. Soft-Tex est une appellation du catalogue qui ne précise pas la composition. Comparez les fiches du fournisseur et, si possible, un échantillon.",
-        "linkText": "En savoir plus sur le coton"
+        "linkText": "En savoir plus sur le coton",
+        "image": {
+          "title": "Comprendre le coton",
+          "alt": "Linge de lit blanc au fini mat évoquant le coton, vu en diagonale depuis le pied d’un lit d’hôtel",
+          "description": "Linge de lit blanc au fini mat évoquant le coton, vu en diagonale depuis le pied d’un lit d’hôtel. Scène d’hôtel illustrative. Confirmez la composition, la construction et les performances dans la fiche de chaque référence."
+        }
       },
       "item2": {
         "title": "2. La douceur du TENCEL™ Lyocell",
         "description": "TENCEL™ est une marque de Lenzing pour des fibres cellulosiques, dont le Lyocell et le Modal. Le nom de la fibre ne précise ni le mélange, ni le tissage, ni l’entretien du tissu fini. Demandez la fiche du produit. Ces informations générales ne valent pas certification d’un article SlumbaZEN.",
-        "linkText": "Qu’est-ce que le TENCEL™ ?"
+        "linkText": "Qu’est-ce que le TENCEL™ ?",
+        "image": {
+          "title": "La douceur du TENCEL™ Lyocell",
+          "alt": "Linge clair aux plis souples sur un lit d’hôtel près d’une fenêtre lumineuse",
+          "description": "Linge clair aux plis souples sur un lit d’hôtel près d’une fenêtre lumineuse. Scène d’hôtel illustrative. Confirmez la composition, la construction et les performances dans la fiche de chaque référence."
+        }
       },
       "item3": {
         "title": "3. Comparer Soft-Tex et CVC",
         "description": "Le coton désigne une fibre, tandis qu’uni et rayé décrivent l’aspect du tissu. Le CVC est un mélange dont les proportions de coton et de polyester doivent être confirmées pour chaque référence. Soft-Tex est une appellation du catalogue qui ne précise pas la composition. Comparez les fiches du fournisseur et, si possible, un échantillon.",
-        "linkText": "Découvrir Soft-Tex et CVC"
+        "linkText": "Découvrir Soft-Tex et CVC",
+        "image": {
+          "title": "Comparer Soft-Tex et CVC",
+          "alt": "Drap blanc uni plié sur du linge finement rayé dans une chambre d’hôtel à la lumière chaude",
+          "description": "Drap blanc uni plié sur du linge finement rayé dans une chambre d’hôtel à la lumière chaude. Scène d’hôtel illustrative. Confirmez la composition, la construction et les performances dans la fiche de chaque référence."
+        }
       },
       "item4": {
         "title": "4. Des caractéristiques vérifiables",
         "description": "La densité de fils repose sur le comptage des fils de chaîne et de trame selon une longueur donnée. Comparez uniquement des unités et des méthodes identiques. Demandez la fiche d’origine du fournisseur.",
-        "linkText": "Comprendre la qualité d’un tissu"
+        "linkText": "Comprendre la qualité d’un tissu",
+        "image": {
+          "title": "Des caractéristiques vérifiables",
+          "alt": "Employée d’étage vérifiant l’ourlet et les coutures d’une taie blanche au bord du lit",
+          "description": "Employée d’étage vérifiant l’ourlet et les coutures d’une taie blanche au bord du lit. Scène d’hôtel illustrative. Confirmez la composition, la construction et les performances dans la fiche de chaque référence."
+        }
       },
-      "ctaButton": "Voir le guide des matières"
+      "ctaButton": "Voir le guide des matières",
+      "imageCaption": "Scène d’hôtel illustrative"
     },
     "problems": {
       "mainTitle": "Choisir selon le confort et l’usage",
@@ -360,16 +382,16 @@
       "title": "Comprendre les tissus en coton",
       "intro": "Le coton est une fibre naturelle. La qualité du tissu dépend aussi du fil, du tissage et des finitions. Vérifiez la composition et la construction de chaque article.",
       "advantagesTitle": "Quels critères comparer pour le coton ?",
-      "advantage1": "Évaluez la respirabilité pour un usage en climat chaud et humide.",
+      "advantage1": "Comparez la respirabilité sur un échantillon de tissu fini, en tenant compte du mélange, du tissage et des conditions de la chambre.",
       "advantage2": "Vérifiez la composition plutôt que de vous fier au nom commercial.",
       "advantage3": "Vérifiez la tolérance au rétrécissement et l’étiquette d’entretien.",
-      "advantage4": "Appréciez sur échantillon le confort naturel recherché.",
+      "advantage4": "Touchez un échantillon pour choisir la texture et le confort qui vous conviennent.",
       "cta": "Voir les articles en coton"
     },
     "softTex": {
-      "title": "L’appellation Soft-Tex",
+      "title": "Soft-Tex — comparer le toucher et l’entretien",
       "description": "Le coton désigne une fibre, tandis qu’uni et rayé décrivent l’aspect du tissu. Le CVC est un mélange dont les proportions de coton et de polyester doivent être confirmées pour chaque référence. Soft-Tex est une appellation du catalogue qui ne précise pas la composition. Comparez les fiches du fournisseur et, si possible, un échantillon.",
-      "advantagesTitle": "Que vérifier pour le Soft-Tex ?",
+      "advantagesTitle": "Points à évaluer sur un échantillon Soft-Tex",
       "advantage1": "Évaluez la douceur souhaitée sur un échantillon.",
       "advantage2": "Demandez les consignes de lavage et de repassage de l’article.",
       "advantage3": "Testez le séchage avec votre équipement de blanchisserie.",
@@ -385,10 +407,10 @@
       "advantage4": "Évaluez la résistance aux lavages répétés et le budget de renouvellement."
     },
     "tencel": {
-      "title": "TENCEL™ Lyocell et confort",
+      "title": "TENCEL™ Lyocell — toucher et tombé",
       "description": "TENCEL™ est une marque de Lenzing pour des fibres cellulosiques, dont le Lyocell et le Modal. Le nom de la fibre ne précise ni le mélange, ni le tissage, ni l’entretien du tissu fini. Demandez la fiche du produit. Ces informations générales ne valent pas certification d’un article SlumbaZEN.",
-      "advantage1": "Appréciez le toucher lisse et doux sur un échantillon.",
-      "advantage2": "Évaluez la respirabilité et la gestion de l’humidité du tissu fini.",
+      "advantage1": "Comparez le lissé, la douceur et le tombé sur un échantillon de tissu fini.",
+      "advantage2": "Évaluez la respirabilité et le confort lié à l’humidité selon le mélange, le tissage et les conditions de la chambre.",
       "advantage3": "Demandez des essais avant de supposer une propriété antibactérienne.",
       "advantage4": "Le confort cutané varie. Examinez un échantillon avant de choisir.",
       "cta": "Comprendre le TENCEL™"
@@ -398,7 +420,7 @@
       "item1": {
         "title": "Une densité de fils plus élevée est-elle toujours préférable ?",
         "content": "Non. La fibre, le fil, le tissage et les finitions comptent aussi.",
-        "point1": "Évaluer la qualité de la fibre, notamment la longueur des fibres de coton.",
+        "point1": "La longueur et la qualité des fibres comptent, mais la seule mention de coton à longues fibres ne garantit pas la qualité du tissu fini.",
         "point2": "La densité de fils repose sur le comptage des fils de chaîne et de trame selon une longueur donnée. Comparez uniquement des unités et des méthodes identiques. Demandez la fiche d’origine du fournisseur."
       },
       "item2": {
@@ -419,9 +441,9 @@
         "link": "demandez conseil à notre équipe",
         "segment2": " pour vérifier la composition et l’épaisseur, surtout pour une commande importante."
       },
-      "tip2": "Vérifiez la qualité du fil et le boulochage après un lavage d’essai. Le nom de la fibre ne suffit pas à prévoir la durée de vie.",
-      "tip3": "Le satin de coton offre généralement un toucher lisse et une légère brillance. La percale présente plutôt un toucher frais, mat et craquant. Comparez sur échantillon.",
-      "tip4": "Une valeur élevée peut provenir du comptage des fils retors. Demandez la méthode de comptage et examinez aussi la fibre, le tissage et le poids du tissu.",
+      "tip2": "Comparez la qualité des fibres et la construction du tissu, puis évaluez un échantillon après lavage pour observer boulochage, peluches et confort. Demandez les essais pertinents du produit lorsqu’ils sont disponibles.",
+      "tip3": "Le satin présente souvent une surface lisse et légèrement brillante ; la percale offre souvent un toucher plus net. Comparez le tissu fini, notamment son mélange et ses finitions, pour choisir le toucher souhaité.",
+      "tip4": "Demandez comment les fils retors sont comptés : les méthodes peuvent produire des nombres différents. Évaluez la qualité des fibres, le tissage et le toucher avec le nombre de fils.",
       "tip5": "Choisissez un bonnet de drap-housse adapté à l’épaisseur totale du matelas, surmatelas compris."
     },
     "faq": {
@@ -459,11 +481,11 @@
     "featuresTitle": "Les propriétés à examiner",
     "features": {
       "item1": {
-        "title": "Un toucher lisse et doux",
-        "description": "Appréciez la douceur et la souplesse du tissu sur un échantillon."
+        "title": "Toucher de surface et tombé",
+        "description": "Touchez un échantillon de tissu fini pour évaluer son lissé, sa douceur et son tombé. Comparez la sensation sur votre peau avant de choisir."
       },
       "item2": {
-        "title": "Respirabilité et confort nocturne",
+        "title": "Respirabilité et confort",
         "description": "Les fibres cellulosiques interagissent avec l’humidité. Le confort dépend aussi du mélange, du tissage et des conditions de la chambre."
       },
       "item3": {
@@ -471,7 +493,7 @@
         "description": "Ne supposez pas d’effet antibactérien ou anti-acariens sans essais propres au produit. Respectez l’étiquette pour le lavage et le stockage."
       },
       "item4": {
-        "title": "Le confort des peaux sensibles",
+        "title": "Évaluer le confort sur la peau avec un échantillon",
         "description": "Le confort varie selon la personne et le tissu. Examinez un échantillon et vérifiez la composition."
       },
       "item5": {
@@ -851,7 +873,7 @@
       "step3_item1": "Choisissez une lessive douce adaptée au coton et à votre machine.",
       "step3_item2": "N’utilisez un agent blanchissant que si l’étiquette et le fournisseur l’autorisent.",
       "step4_title": "4. Bien sécher",
-      "step4_item1": "Respectez la température de séchage autorisée pour limiter le rétrécissement et la raideur.",
+      "step4_item1": "Utilisez la méthode et la température de séchage autorisées par l’étiquette d’entretien de cet article et le fournisseur.",
       "step4_item2": "Des balles de séchage peuvent aider à assouplir les fibres si elles conviennent à l’article et au sèche-linge.",
       "step5_title": "5. Entretenir dans la durée",
       "step5_item1": "Planifiez le lavage selon l’usage et les procédures d’hygiène de l’établissement.",
@@ -866,7 +888,7 @@
       "step9_item1": "Faites tourner le stock régulièrement pour répartir l’usure au lieu d’utiliser toujours les mêmes serviettes.",
       "step10_title": "10. Serviettes rêches ou malodorantes",
       "step10_item1": "Vérifiez le dosage, le rinçage et le séchage. Consultez le fournisseur avant tout produit ou cycle de traitement particulier.",
-      "conclusion": "✅ Un premier lavage adapté, un bon rinçage et un séchage complet favorisent l’absorption et un entretien soigné du stock."
+      "conclusion": "Un premier lavage adapté aide à éliminer les résidus et prépare les serviettes à l’usage. Suivez l’étiquette d’entretien et évaluez l’absorption après lavage et séchage."
     },
     "careInstructions": {
       "title": "Entretenir les serviettes",
@@ -879,8 +901,8 @@
         "explanation": "Les produits agressifs peuvent altérer le coton. Utilisez une lessive douce et respectez l’étiquette et les conseils du fournisseur."
       },
       "tip3": {
-        "title": "Sécher à basse température ou à l’air libre",
-        "explanation": "Respectez la température autorisée. Le séchage à l’air peut économiser de l’énergie. Veillez toujours à un séchage complet."
+        "title": "Sécher selon l’étiquette d’entretien de l’article",
+        "explanation": "Vérifiez la méthode et la température de séchage autorisées. Séchez complètement les serviettes avant de les ranger et confirmez leur compatibilité avec le fournisseur avant d’utiliser un cycle de blanchisserie hôtelière."
       },
       "tip4": {
         "title": "L’adoucissant peut réduire l’absorption",

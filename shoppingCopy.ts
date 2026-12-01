@@ -1,4 +1,4 @@
-import {registerEuropeanLocales} from './localeResources';
+import {registerDictionaryLocales} from './localeResources';
 const keys = ['finder','finderIntro','width','depth','family','finish','any','show','match','matchNote','noMatch','compare','selected','remove','clear','compareTitle','compareIntro','limit','close','quoteSelected','recentClear','sessionNote','property','rooms','destination','timing','dimensions','optional','hotel','resort','apartment','home','other','choose','search','searchPlaceholder','clearDraft','draftNote','selection','quantityError','copyError','heroKicker','heroTitle','heroIntro','heroShop','heroHotel','heroAlt','finderAlt','widthMatch','depthMatch','category','viewAll','confirmed','prepare','emptyCompare','fitNote','finderLength','finderLengthNote','comparisonScroll'] as const;
 type ShoppingWords = Record<typeof keys[number],string>;
 const values:Record<string,string[]> = {
@@ -27,4 +27,4 @@ const comparisonScroll:Record<string,string>={th:'เลื่อนตารา
 for(const [lang,words] of Object.entries(values))words.push(comparisonScroll[lang]);
 export const shoppingCopy:Record<string,ShoppingWords> = Object.fromEntries(Object.entries(values).map(([lang,v])=>{if(v.length!==keys.length)throw Error('Shopping translation mismatch: '+lang);return [lang,Object.fromEntries(keys.map((k,i)=>[k,v[i]])) as ShoppingWords]}));
 
-registerEuropeanLocales(shoppingCopy,'shopping');
+registerDictionaryLocales(shoppingCopy,'shopping');

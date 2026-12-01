@@ -355,3 +355,35 @@ and the Bangkok organization. Materials FAQ schema uses the visible translated
 questions and answers. There are no new environment variables. Run npm run check
 and npm run check:release-artifact before release. To undo this release, revert
 the localization commit and let Netlify rebuild the verified correction.
+
+### Sixteen localized versions and revised catalogue prices
+
+The `/lo/`, `/vi/`, `/de/`, `/ja/`, `/ko/`, `/id/`, `/ms/`, `/es/` and
+`/zh-hant/` versions join Thai, English, Simplified Chinese, Arabic, Hindi,
+Dutch and French. All 16 versions retain the same 124 routes and 106 SKU IDs.
+Traditional Chinese uses `zh-Hant` in HTML/hreflang and `/zh-hant/` in URLs;
+explicit URLs take precedence over saved/browser preferences. Taiwan/Hong Kong
+browser preferences resolve to this script version. Japanese, Korean,
+Traditional Chinese and Lao load their matching Noto families; Vietnamese uses
+the local Sarabun Vietnamese subset. The language menu scrolls vertically.
+
+All 106 published catalogue price literals were increased by the owner-approved
+85% on 1 December 2026, using decimal arithmetic and two-decimal THB output.
+`docs/catalogue-price-update-2026-12-01.csv` records the previous and revised
+values for review. No markup calculator is shipped in the client. Sales units,
+shipping, taxes, stock and quotation confirmation requirements remain as stated.
+Revert the price changes and formatter together to roll back this revision.
+
+The four homepage fabric cards use generated hotel-room illustrations, with
+5:3 responsive WebP files, translated image titles/alt/descriptions and
+ImageObject metadata. The illustrations do not verify fibre composition,
+certification or a particular SKU. Their originals are retained separately;
+`asset-source/home-*.json` restores the optimized website variants during build.
+
+The 16-version audit found unrestricted Sarabun subset declarations. The
+replacement weight stylesheets include Unicode ranges, allowing browsers to
+select matching Thai, Vietnamese, Latin and Latin-extended glyph subsets.
+The same built stylesheet changed from 15,919 to 16,280 gzip bytes (+361) during
+this fix; the explicit CSS ceiling is now 16,500 bytes. Main entry JavaScript
+remains under its unchanged 120,000-byte gzip ceiling. These are local artifact
+measurements, not field CWV or a measured LCP improvement.

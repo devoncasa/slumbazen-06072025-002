@@ -1,0 +1,1315 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "bedding": "Chăn ga gối",
+    "towels": "Khăn khách sạn",
+    "learn": "Cẩm nang chất liệu",
+    "shopItems": {
+      "collections": "Bộ sưu tập",
+      "gallery": "Danh mục sản phẩm",
+      "whiteSheets": "Ga trắng",
+      "premiumColors": "Hỏi về màu sắc",
+      "beddingSets": "Chọn bộ chăn ga"
+    },
+    "learnItems": {
+      "materials": "Chọn chất liệu",
+      "whatIsTencel": "TENCEL™ là gì?",
+      "sizes": "Hướng dẫn kích thước",
+      "blog": "Bài viết"
+    },
+    "hotelB2B": "Khách sạn & doanh nghiệp",
+    "shippingWarranty": "Giao hàng & bảo hành",
+    "contact": "Liên hệ",
+    "openMenu": "Mở menu chính",
+    "closeMenu": "Đóng menu",
+    "mainNavigation": "Điều hướng chính",
+    "mobileNavigation": "Menu",
+    "languageSwitcher": "Chọn ngôn ngữ",
+    "blog": "Chuyện chăn ga và đồ vải",
+    "collections": "Bộ sưu tập",
+    "languageError": "Chưa tải được ngôn ngữ. Hãy thử lại hoặc mở liên kết trong thẻ mới."
+  },
+  "footer": {
+    "companyName": "Slumba ZEN",
+    "companyNameRich": "Slumba ZEN",
+    "contactUs": "Liên hệ",
+    "allRightsReserved": "Bảo lưu mọi quyền",
+    "sitemapLinks": {
+      "collections": "Bộ sưu tập",
+      "materials": "Chất liệu",
+      "hotels": "Khách sạn & doanh nghiệp",
+      "gallery": "Danh mục",
+      "delivery": "Giao hàng & bảo hành",
+      "contact": "Liên hệ"
+    },
+    "exploreTitle": "Khám phá",
+    "aboutUsSnippet": "Đồ vải được lựa chọn kỹ cho phòng ngủ thư thái và không gian đón khách ấm áp. Khám phá danh mục và hỏi thêm những chi tiết bạn quan tâm.",
+    "followOnFacebook": "Theo dõi trên Facebook",
+    "followOnInstagram": "Theo dõi trên Instagram",
+    "followOnTikTok": "Theo dõi trên TikTok",
+    "followOnYouTube": "Theo dõi trên YouTube",
+    "followOnTwitter": "Theo dõi trên Twitter",
+    "followOnLinkedIn": "Theo dõi trên LinkedIn",
+    "followOnPinterest": "Theo dõi trên Pinterest"
+  },
+  "galleryPage": {
+    "title": "Danh mục sản phẩm",
+    "description": "Xem bề mặt vải, màu sắc và cách bài trí, rồi so sánh kích thước cùng thông số của các mã hàng bạn quan tâm.",
+    "filterTitle": "Lọc theo nhu cầu",
+    "filterProductType": "Loại sản phẩm:",
+    "filterFabric": "Chất liệu:",
+    "filterSize": "Kích thước:",
+    "filterTC": "Mật độ sợi:",
+    "filterPrice": "Khoảng giá (THB):",
+    "productTypes": {
+      "all": "Tất cả loại",
+      "fittedSheet": "Ga bọc đệm",
+      "flatSheet": "Ga phẳng",
+      "duvetCover": "Vỏ chăn",
+      "pillowCase": "Vỏ gối",
+      "bolsterCase": "Vỏ gối ôm",
+      "beddingSet": "Bộ chăn ga",
+      "towel": "Khăn",
+      "title": "Loại sản phẩm"
+    },
+    "fabricTypes": {
+      "all": "Tất cả chất liệu",
+      "softTex": "Soft-Tex",
+      "cotton100": "Cotton 100%",
+      "cottonAntiDust": "Cotton",
+      "cvc50": "CVC 50/50",
+      "cvc60": "CVC 60/40",
+      "cottonTowel": "Khăn cotton",
+      "title": "Chất liệu"
+    },
+    "sizes": {
+      "all": "Tất cả cỡ",
+      "s35_10": "3.5 ft (10 inch độ dày)",
+      "q50_10": "5 ft (10 inch độ dày)",
+      "k60_12": "6 ft (12 inch độ dày)",
+      "flat_s35": "72 inchx110 inch (cho đệm 3.5 ft)",
+      "flat_q50": "90 inchx110 inch (cho đệm 5 ft)",
+      "flat_k60": "110 inchx110 inch (cho đệm 6 ft)",
+      "duvet_s35": "70 inchx90 inch (cho đệm 3.5 ft)",
+      "duvet_q50": "90 inchx90 inch (cho đệm 5 ft)",
+      "duvet_k60": "100 inchx90 inch (cho đệm 6 ft)",
+      "pillow_std": "Vỏ gối cỡ tiêu chuẩn",
+      "bolster_14x44": "14 inch x 44 inch",
+      "bolster_27x40": "27 inch x 40 inch",
+      "towel_std": "27 inch x 54 inch",
+      "towel_large": "30 inch x 60 inch",
+      "title": "Kích thước"
+    },
+    "tcRanges": {
+      "all": "Tất cả mức",
+      "low": "400",
+      "medium": "500",
+      "high": "600+",
+      "title": "Mật độ sợi"
+    },
+    "resultsInfoPaginated": "Hiển thị {{count}} / {{total}} sản phẩm (trang {{currentPage}} / {{totalPages}})",
+    "noResults": {
+      "title": "Chưa có sản phẩm phù hợp",
+      "description": "Hãy thử thay đổi bộ lọc.",
+      "button": "Đặt lại bộ lọc"
+    },
+    "noProductsFound": "Không tìm thấy sản phẩm",
+    "noProductsSuggestion": "Hãy thử điều chỉnh bộ lọc tìm kiếm.",
+    "clearFilters": "Xóa bộ lọc",
+    "prevPage": "Trước",
+    "nextPage": "Tiếp",
+    "paginationLabel": "Chuyển trang kết quả",
+    "paginationNav": "Trang {{currentPage}} / {{totalPages}}",
+    "filtersTitle": "Bộ lọc",
+    "resetFilters": "Đặt lại bộ lọc",
+    "resultsFound": "{{count}} sản phẩm",
+    "priceRange": {
+      "title": "Giá"
+    }
+  },
+  "beddingSetCard": {
+    "specFabric": "Chất liệu",
+    "specTC": "Mật độ sợi",
+    "specWeight": "Trọng lượng",
+    "specSize": "Kích thước",
+    "productType": "Loại",
+    "specPattern": "Họa tiết",
+    "contactToOrder": "Liên hệ đặt mua",
+    "showMore": "Đọc thêm",
+    "showLess": "Thu gọn"
+  },
+  "product": {
+    "tcUnitFormat": "{{count}} sợi/inch vuông",
+    "weightUnitFormat": "{{count}} lb mỗi tá",
+    "per_dozen": "tá"
+  },
+  "deliveryWarrantyPage": {
+    "mainTitle": "Chính sách giao hàng & bảo hành",
+    "shippingPolicyTitle": "📦 Chính sách giao hàng",
+    "domesticShippingTitle": "🚚 Giao nội địa Thái Lan",
+    "domesticTimeTitle": "Thời gian giao",
+    "domesticTimeDesc": "Xác nhận thời gian dự kiến trong báo giá theo mã hàng, số lượng và nơi nhận.",
+    "domesticServicesTitle": "Dịch vụ vận chuyển",
+    "domesticServicesDesc": "Xác nhận đơn vị vận chuyển và phương thức thanh toán trước khi đặt mua.",
+    "domesticFreeShippingTitle": "Miễn phí vận chuyển",
+    "domesticFreeShippingDesc": "Hỏi phí giao hàng và điều kiện miễn phí nếu có trước khi thanh toán.",
+    "domesticPackagingTitle": "Đóng gói",
+    "domesticPackagingDesc": "Xác nhận cách đóng gói phù hợp với hàng và nơi nhận. Ảnh minh họa không thể hiện bao bì thực tế của cửa hàng.",
+    "internationalShippingTitle": "✈️ Giao hàng quốc tế",
+    "internationalCountriesTitle": "Quốc gia nhận hàng",
+    "internationalCountriesDesc": "Cung cấp quốc gia, thành phố và mã bưu chính để kiểm tra dịch vụ cùng các giới hạn.",
+    "internationalCompaniesTitle": "Đơn vị vận chuyển",
+    "internationalCompaniesDesc": "Xác nhận đơn vị vận chuyển, cách theo dõi và trách nhiệm làm thủ tục tại nơi nhận trong báo giá.",
+    "internationalCostTitle": "Phí vận chuyển",
+    "internationalCostDesc": "Yêu cầu tổng tiền tách rõ hàng hóa, vận chuyển, thuế và phí liên quan trước khi thanh toán.",
+    "internationalDocsTitle": "Chứng từ vận chuyển",
+    "internationalDocsDesc": "Nêu chứng từ cần thiết và thông tin nhà nhập khẩu để xác nhận tài liệu có thể cung cấp.",
+    "warrantyPolicyTitle": "✅ Bảo hành & đổi trả",
+    "returnExchangePolicyTitle": "Chính sách đổi / trả",
+    "returnPeriodTitle": "Thời hạn yêu cầu đổi / trả",
+    "returnPeriodDesc": "Xác nhận thời hạn báo vấn đề áp dụng cho đơn trong báo giá hoặc điều khoản bằng văn bản.",
+    "returnConditionsTitle": "Điều kiện đổi / trả",
+    "returnCondition1": "Ghi lại tình trạng hàng khi nhận.",
+    "returnCondition2": "Hỏi trước khi giặt hoặc sử dụng trong thời gian xem xét vấn đề.",
+    "returnCondition3": "Giữ bao bì, nhãn và thông tin đơn hàng để đối chiếu.",
+    "returnReasonTitle": "Lưu ý",
+    "returnReasonDesc": "Báo vấn đề kèm mã đơn và hình ảnh để kiểm tra điều khoản áp dụng.",
+    "returnProcessTitle": "Quy trình đổi / trả",
+    "returnProcessStep1": "Liên hệ, mô tả vấn đề và đính kèm ảnh sản phẩm rõ nét.",
+    "returnProcessStep2": "Chờ chúng tôi kiểm tra và thông báo kết quả.",
+    "returnProcessStep3": "Xác nhận bằng văn bản kết quả, bên chịu phí gửi lại, phương thức và thời hạn hoàn tiền.",
+    "careInstructionsTitle": "🧼 Hướng dẫn chăm sóc",
+    "careWashTitle": "Giặt",
+    "careWashDesc": "Dùng chương trình và nhiệt độ ghi trên nhãn của sản phẩm.",
+    "careBleachTitle": "Thuốc tẩy",
+    "careBleachDesc": "Chỉ dùng khi nhãn cho phép; không tự pha hóa chất.",
+    "careDryTitle": "Làm khô",
+    "careDryDesc": "Theo hướng dẫn trên nhãn; không cất đồ vải còn ẩm.",
+    "careIronTitle": "Là / ủi",
+    "careIronDesc": "Kiểm tra ký hiệu và mức nhiệt phù hợp với thành phần vải.",
+    "moreQuestionsTitle": "📲 Cần hỏi thêm?",
+    "moreQuestionsDesc": "Gọi +66 81 851 9922 để trao đổi về đơn hàng.",
+    "commitmentText": "Chúng tôi chú trọng việc lựa chọn đồ vải và hỗ trợ sau bán hàng để bạn yên tâm sử dụng."
+  },
+  "contactPage": {
+    "mainTitle": "Liên hệ Slumba ZEN",
+    "subtitle": "Bạn cần hỏi về sản phẩm, báo giá cho doanh nghiệp hay hẹn xem hàng? Hãy gửi thông tin để chúng tôi hỗ trợ kiểm tra chi tiết.",
+    "detailsTitle": "Thông tin liên hệ & địa chỉ",
+    "legalNameEntity": "Slumba ZEN",
+    "addressLabel": "Địa chỉ",
+    "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Silom District, Bangrak, Bangkok 10500 THAILAND",
+    "structuredAddress": {
+      "streetAddress": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road",
+      "addressLocality": "Bangrak",
+      "addressRegion": "Bangkok",
+      "postalCode": "10500",
+      "addressCountry": "TH"
+    },
+    "phoneWhatsAppLabel": "Điện thoại / WhatsApp",
+    "phone1": "+66 81 851 9922",
+    "lineLabel": "LINE ID",
+    "lineId": "kris.bkk",
+    "emailLabel": "Email",
+    "emailValue": "info@slumbazen.com",
+    "hoursLabel": "Giờ làm việc",
+    "hoursValue": "Thứ Hai–Thứ Bảy: 08:00–21:00; Chủ Nhật: 09:00–18:00",
+    "mapTitle": "Xem vị trí",
+    "mapAriaLabel": "Xem vị trí trên Google Maps",
+    "callLabel": "Gọi điện"
+  },
+  "homePage": {
+    "missionQuote": "Chăn ga và khăn cho gia đình & cơ sở lưu trú",
+    "missionExplanation": "Chọn ga bọc đệm, vỏ gối, vỏ chăn và khăn theo kích thước, thông số. So sánh các mã hàng rồi gửi SlumbaZEN yêu cầu để được báo giá.",
+    "hero": {
+      "title": "Chọn kỹ từng món, nghỉ ngơi thật êm",
+      "subtitle": "Đồ vải được lựa chọn kỹ cho phòng ngủ thư thái và không gian đón khách ấm áp. Khám phá danh mục và hỏi thêm những chi tiết bạn quan tâm.",
+      "ctaButton": "Khám phá mọi bộ sưu tập"
+    },
+    "visualShowcase": {
+      "alt1": "Bộ đồ giường màu trắng được sắp xếp gọn gàng",
+      "alt2": "Đồ giường màu xám trong phòng ngủ hiện đại",
+      "alt3": "Cận cảnh ga màu be với bề mặt dệt rõ nét",
+      "alt4": "Phòng ngủ hiện đại với đồ giường xanh theo phong cách khách sạn",
+      "alt5": "Giường được bài trí cùng khăn phủ mềm",
+      "alt6": "Phòng ngủ tối giản với đồ giường trắng và xám",
+      "alt7": "Cận cảnh giường với nhiều lớp đồ vải",
+      "alt8": "Đồ giường trắng trong căn phòng sáng thoáng",
+      "alt9": "Cận cảnh bề mặt vải dùng cho đồ giường khách sạn",
+      "alt10": "Giường được sắp xếp cùng nhiều chiếc gối"
+    },
+    "brandStory": {
+      "mainTitle": "Nghệ thuật nghỉ ngơi, ngay tại nhà",
+      "intro_p1": "Slumba ZEN bắt đầu từ niềm tin rằng giấc ngủ trọn vẹn là một phần thiết yếu của cuộc sống cân bằng. Kết hợp Slumber và Zen, chúng tôi hướng đến một không gian phòng ngủ yên tĩnh, dễ chịu.",
+      "intro_p2": "Bắt đầu từ kích thước và bề mặt vải bạn cần. Xem ga trắng trơn hoặc kẻ sọc, từng món đồ vải và khăn; gửi yêu cầu kèm thông tin cụ thể khi bạn sẵn sàng.",
+      "quality_title": "Chất lượng bắt đầu từ từng sợi vải",
+      "quality_intro": "Cotton là tên sợi; trơn và kẻ sọc mô tả bề mặt vải. CVC là nhóm vải pha nên cần xác nhận tỷ lệ cotton/polyester của từng mã hàng. Soft-Tex là tên trong danh mục, chưa xác định thành phần sợi. Hãy so sánh trên cùng cơ sở bằng thông số của nhà cung cấp và mẫu vải thực tế nếu có.",
+      "quality_point1": "So sánh cảm giác và độ thoáng qua mẫu vải.",
+      "quality_point2": "Chọn cách chăm sóc phù hợp với chất liệu và nhu cầu.",
+      "quality_point3": "Kiểm tra kích thước, đường may và chi tiết trước khi mua."
+    },
+    "whyUs": {
+      "mainTitle": "Vì sao chọn Slumba ZEN?",
+      "subTitle": "Đồ vải được lựa chọn kỹ cho phòng ngủ thư thái và không gian đón khách ấm áp. Khám phá danh mục và hỏi thêm những chi tiết bạn quan tâm.",
+      "item1": {
+        "title": "1. Hiểu đúng về cotton",
+        "description": "Cotton là tên sợi; trơn và kẻ sọc mô tả bề mặt vải. CVC là nhóm vải pha nên cần xác nhận tỷ lệ cotton/polyester của từng mã hàng. Soft-Tex là tên trong danh mục, chưa xác định thành phần sợi. Hãy so sánh trên cùng cơ sở bằng thông số của nhà cung cấp và mẫu vải thực tế nếu có.",
+        "linkText": "Tìm hiểu vải cotton",
+        "image": {
+          "title": "Hiểu đúng về cotton",
+          "alt": "Đồ giường trắng có bề mặt mờ như cotton, nhìn chéo từ cuối giường khách sạn",
+          "description": "Đồ giường trắng có bề mặt mờ như cotton, nhìn chéo từ cuối giường khách sạn. Ảnh minh họa phòng khách sạn. Xác nhận thành phần sợi, cấu trúc và tính năng từ thông số của từng mã hàng."
+        }
+      },
+      "item2": {
+        "title": "2. Tìm hiểu TENCEL™ Lyocell",
+        "description": "TENCEL™ là thương hiệu sợi cellulose của Lenzing, bao gồm Lyocell và Modal. Chỉ tên sợi chưa cho biết tỷ lệ pha, kiểu dệt hay cách chăm sóc vải thành phẩm. Hãy hỏi thành phần cụ thể và tài liệu sản phẩm trước khi chọn. Thông tin chung về sợi chưa xác nhận sản phẩm hoặc chứng nhận của SlumbaZEN.",
+        "linkText": "TENCEL™ là gì?",
+        "image": {
+          "title": "Tìm hiểu TENCEL™ Lyocell",
+          "alt": "Đồ giường màu nhạt rủ mềm bên cửa sổ sáng trong phòng khách sạn",
+          "description": "Đồ giường màu nhạt rủ mềm bên cửa sổ sáng trong phòng khách sạn. Ảnh minh họa phòng khách sạn. Xác nhận thành phần sợi, cấu trúc và tính năng từ thông số của từng mã hàng."
+        }
+      },
+      "item3": {
+        "title": "3. So sánh Soft-Tex & CVC",
+        "description": "Cotton là tên sợi; trơn và kẻ sọc mô tả bề mặt vải. CVC là nhóm vải pha nên cần xác nhận tỷ lệ cotton/polyester của từng mã hàng. Soft-Tex là tên trong danh mục, chưa xác định thành phần sợi. Hãy so sánh trên cùng cơ sở bằng thông số của nhà cung cấp và mẫu vải thực tế nếu có.",
+        "linkText": "Khám phá Soft-Tex & CVC",
+        "image": {
+          "title": "So sánh Soft-Tex & CVC",
+          "alt": "Ga trắng trơn gấp trên đồ giường kẻ sọc mảnh trong phòng khách sạn ánh sáng ấm",
+          "description": "Ga trắng trơn gấp trên đồ giường kẻ sọc mảnh trong phòng khách sạn ánh sáng ấm. Ảnh minh họa phòng khách sạn. Xác nhận thành phần sợi, cấu trúc và tính năng từ thông số của từng mã hàng."
+        }
+      },
+      "item4": {
+        "title": "4. Thông tin rõ ràng để chọn đúng",
+        "description": "Mật độ sợi được tính từ số sợi dọc và sợi ngang trên chiều dài quy định. Cần biết đơn vị và cách đếm. Không thể so sánh trực tiếp các con số dùng cơ sở đo khác nhau. Hãy yêu cầu thông số gốc của nhà cung cấp cho mã hàng bạn quan tâm.",
+        "linkText": "Cách đánh giá chất lượng vải",
+        "image": {
+          "title": "Thông tin rõ ràng để chọn đúng",
+          "alt": "Nhân viên buồng kiểm tra đường viền và đường may vỏ gối trắng cạnh giường",
+          "description": "Nhân viên buồng kiểm tra đường viền và đường may vỏ gối trắng cạnh giường. Ảnh minh họa phòng khách sạn. Xác nhận thành phần sợi, cấu trúc và tính năng từ thông số của từng mã hàng."
+        }
+      },
+      "ctaButton": "Xem đầy đủ thông tin chất liệu",
+      "imageCaption": "Ảnh minh họa phòng khách sạn"
+    },
+    "problems": {
+      "mainTitle": "Chọn cho sự thoải mái và nhu cầu thực tế",
+      "item1": {
+        "problem": "Vải thô ráp, khó chịu",
+        "solution": "Sờ thử mẫu và kiểm tra thành phần của mã hàng bạn muốn chọn."
+      },
+      "item2": {
+        "problem": "Nóng bí khi ngủ",
+        "solution": "Cân nhắc cùng lúc loại sợi, kiểu dệt, trọng lượng vải và điều kiện phòng."
+      },
+      "item3": {
+        "problem": "Ga hay tuột góc",
+        "solution": "Đo chiều rộng, chiều dài và tổng độ dày đệm, gồm cả tấm topper, rồi đối chiếu cả ba với mã ga bọc bạn chọn. Danh mục có mức độ dày đệm 10 và 12 inch; không phải mọi mã đều vừa đệm 14 inch. Vỏ gối, vỏ gối ôm và vỏ chăn cần được đo riêng."
+      },
+      "item4": {
+        "problem": "Màu nhanh phai",
+        "solution": "Kiểm tra màu thực tế có thể cung cấp và nhãn chăm sóc trước khi mua."
+      }
+    },
+    "discoverWorld": {
+      "mainTitle": "Khám phá Slumba ZEN",
+      "item1": {
+        "title": "Tìm hiểu chất liệu",
+        "description": "Hiểu cotton, TENCEL™ và các tên chất liệu.",
+        "buttonText": "Xem cẩm nang vải"
+      },
+      "item2": {
+        "title": "Cảm hứng bài trí",
+        "description": "Xem hình đồ giường và thông tin danh mục.",
+        "buttonText": "Xem danh mục"
+      },
+      "item3": {
+        "title": "Dành cho doanh nghiệp",
+        "description": "Chuẩn bị đồ vải cho khách sạn và đối tác.",
+        "buttonText": "Tư vấn doanh nghiệp"
+      },
+      "item4": {
+        "title": "Liên hệ",
+        "description": "Cho biết nhu cầu và mã sản phẩm bạn đang cân nhắc.",
+        "buttonText": "Gửi yêu cầu"
+      }
+    },
+    "consultation": {
+      "title": "Trao đổi về nhu cầu chăn ga của bạn",
+      "description": "Cho biết loại cơ sở lưu trú, số phòng, số lượng từng món, kích thước giường, chất liệu và nơi giao. Chọn yêu cầu báo giá hoặc hỏi mẫu vải bên dưới. Chúng tôi cần xác nhận hàng có sẵn, số lượng tối thiểu, điều kiện gửi mẫu và thời gian giao trước khi cam kết.",
+      "ctaButton1": "Liên hệ nhận báo giá",
+      "ctaButton2": "Xem sản phẩm"
+    }
+  },
+  "collectionsPage": {
+    "mainTitle": "Chọn theo loại sản phẩm",
+    "mainDescription": "Khám phá ga trắng, đồ vải từng món, cách phối thành bộ và khăn phòng tắm. Chọn một nhóm để xem chi tiết và gửi yêu cầu.",
+    "categoryWhite": {
+      "title": "Ga trải giường trắng",
+      "description": "Màu trắng dễ phối với nhiều phong cách phòng ngủ, tạo cảm giác sáng thoáng, gọn gàng và thư thái.",
+      "buttonText": "Xem ga trắng"
+    },
+    "categoryColors": {
+      "title": "Hỏi về màu sắc",
+      "description": "Danh mục hiện tại gồm các sản phẩm màu trắng. Hãy cho biết màu, kích thước và số lượng bạn cần để chúng tôi kiểm tra phương án phù hợp. Yêu cầu này chưa xác nhận màu có sẵn hay khả năng sản xuất theo đặt hàng.",
+      "buttonText": "Chuẩn bị yêu cầu tư vấn"
+    },
+    "categorySets": {
+      "title": "Chọn bộ chăn ga",
+      "description": "Chọn riêng từng món theo nhu cầu: ga bọc đệm, vỏ gối và vỏ chăn nếu cần. Trước khi đặt mua, hãy yêu cầu xác nhận bằng văn bản từng món, kích thước và tổng giá trong báo giá. Vỏ chăn không bao gồm ruột chăn.",
+      "buttonText": "Xem chi tiết"
+    },
+    "cta": {
+      "title": "Chưa biết chọn gì? Bắt đầu từ chất liệu",
+      "description": "So sánh thành phần, kiểu dệt và cách chăm sóc để chọn phù hợp.",
+      "button": "Đọc cẩm nang vải"
+    }
+  },
+  "materialsPage": {
+    "mainTitle": "Cẩm nang chất liệu chăn ga",
+    "mainDescription": "Phân biệt loại sợi, bề mặt vải và mật độ sợi. Hiểu cotton, CVC, tên Soft-Tex và những thông số cần hỏi trước khi chọn.",
+    "qualityVsPrice": {
+      "title": "So sánh vải bằng thông số rõ ràng",
+      "p1": "Cotton là tên sợi; trơn và kẻ sọc mô tả bề mặt vải. CVC là nhóm vải pha nên cần xác nhận tỷ lệ cotton/polyester của từng mã hàng. Soft-Tex là tên trong danh mục, chưa xác định thành phần sợi. Hãy so sánh trên cùng cơ sở bằng thông số của nhà cung cấp và mẫu vải thực tế nếu có.",
+      "p2": "Mật độ sợi được tính từ số sợi dọc và sợi ngang trên chiều dài quy định. Cần biết đơn vị và cách đếm. Không thể so sánh trực tiếp các con số dùng cơ sở đo khác nhau. Hãy yêu cầu thông số gốc của nhà cung cấp cho mã hàng bạn quan tâm.",
+      "p3": "Không so trực tiếp mật độ sợi dùng đơn vị hoặc cách đếm khác nhau. Hỏi thông số gốc của nhà cung cấp trước khi kết luận.",
+      "p4": "Chứng nhận phải có tài liệu cho đúng mã hàng. Thông tin chung về sợi chưa phải chứng nhận sản phẩm SlumbaZEN.",
+      "p5": "Đo chiều rộng, chiều dài và tổng độ dày đệm, gồm cả tấm topper, rồi đối chiếu cả ba với mã ga bọc bạn chọn. Danh mục có mức độ dày đệm 10 và 12 inch; không phải mọi mã đều vừa đệm 14 inch. Vỏ gối, vỏ gối ôm và vỏ chăn cần được đo riêng.",
+      "p6": "Cân nhắc giá cùng mục đích dùng, chi phí giặt sấy và thay mới theo thời gian."
+    },
+    "cotton": {
+      "title": "Hiểu đúng về vải cotton",
+      "intro": "Cotton là sợi tự nhiên. Tính năng vải thành phẩm phụ thuộc chất lượng sợi, sợi dệt, kiểu dệt và hoàn tất. Xác nhận thành phần và cấu trúc cho từng mã hàng.",
+      "advantagesTitle": "Cần so sánh gì khi chọn cotton?",
+      "advantage1": "So sánh độ thoáng khí trên mẫu vải thành phẩm, có xét đến thành phần pha, kiểu dệt và điều kiện phòng.",
+      "advantage2": "Kiểm tra thành phần thay vì chỉ dựa vào tên thương mại.",
+      "advantage3": "Hỏi độ co và xem nhãn chăm sóc.",
+      "advantage4": "Chạm vào mẫu để chọn kết cấu và cảm giác thoải mái mà bạn thích.",
+      "cta": "Xem sản phẩm cotton"
+    },
+    "softTex": {
+      "title": "Soft-Tex — so sánh cảm giác vải và cách chăm sóc",
+      "description": "Cotton là tên sợi; trơn và kẻ sọc mô tả bề mặt vải. CVC là nhóm vải pha nên cần xác nhận tỷ lệ cotton/polyester của từng mã hàng. Soft-Tex là tên trong danh mục, chưa xác định thành phần sợi. Hãy so sánh trên cùng cơ sở bằng thông số của nhà cung cấp và mẫu vải thực tế nếu có.",
+      "advantagesTitle": "Những điểm cần đánh giá trên mẫu Soft-Tex",
+      "advantage1": "Xem mẫu để đánh giá độ mềm bạn thích.",
+      "advantage2": "Hỏi quy trình giặt và nhu cầu là / ủi.",
+      "advantage3": "Thử hiệu quả làm khô với hệ thống giặt sấy thực tế.",
+      "advantage4": "So sánh đồng thời chi phí mua, chăm sóc và thay mới."
+    },
+    "cvc": {
+      "title": "CVC: nhóm vải pha cotton/polyester",
+      "description": "Cotton là tên sợi; trơn và kẻ sọc mô tả bề mặt vải. CVC là nhóm vải pha nên cần xác nhận tỷ lệ cotton/polyester của từng mã hàng. Soft-Tex là tên trong danh mục, chưa xác định thành phần sợi. Hãy so sánh trên cùng cơ sở bằng thông số của nhà cung cấp và mẫu vải thực tế nếu có.",
+      "advantagesTitle": "Những điểm cần kiểm tra ở CVC",
+      "advantage1": "Xác nhận tỷ lệ pha của đúng mã hàng.",
+      "advantage2": "Thử độ nhăn, giặt và sấy bằng mẫu.",
+      "advantage3": "Kiểm tra nhãn chăm sóc và thông tin độ bền màu nếu có.",
+      "advantage4": "Đánh giá khả năng giặt lặp lại và ngân sách thay mới."
+    },
+    "tencel": {
+      "title": "TENCEL™ Lyocell — cảm giác bề mặt và độ rủ",
+      "description": "TENCEL™ là thương hiệu sợi cellulose của Lenzing, bao gồm Lyocell và Modal. Chỉ tên sợi chưa cho biết tỷ lệ pha, kiểu dệt hay cách chăm sóc vải thành phẩm. Hãy hỏi thành phần cụ thể và tài liệu sản phẩm trước khi chọn. Thông tin chung về sợi chưa xác nhận sản phẩm hoặc chứng nhận của SlumbaZEN.",
+      "advantage1": "So sánh độ mịn, độ mềm và độ rủ trên mẫu vải thành phẩm.",
+      "advantage2": "Đánh giá độ thoáng khí và cảm giác dễ chịu liên quan đến độ ẩm cùng với thành phần pha, kiểu dệt và điều kiện phòng.",
+      "advantage3": "Hỏi bằng chứng thử nghiệm trước khi cho rằng vải có tính kháng khuẩn.",
+      "advantage4": "Cảm giác trên da khác nhau ở mỗi người; hãy xem mẫu trước khi chọn.",
+      "cta": "Tìm hiểu TENCEL™"
+    },
+    "misconceptions": {
+      "title": "Những điều dễ hiểu nhầm về chăn ga",
+      "item1": {
+        "title": "Mật độ sợi cao hơn luôn tốt hơn?",
+        "content": "Mật độ sợi chưa đủ để kết luận chất lượng. Cần xem loại sợi, kiểu dệt và cách chăm sóc.",
+        "point1": "Chiều dài và chất lượng xơ có vai trò quan trọng, nhưng riêng nhãn cotton xơ dài không bảo đảm chất lượng vải thành phẩm.",
+        "point2": "Mật độ sợi được tính từ số sợi dọc và sợi ngang trên chiều dài quy định. Cần biết đơn vị và cách đếm. Không thể so sánh trực tiếp các con số dùng cơ sở đo khác nhau. Hãy yêu cầu thông số gốc của nhà cung cấp cho mã hàng bạn quan tâm."
+      },
+      "item2": {
+        "title": "TENCEL™ có phải lụa nhân tạo?",
+        "content": "TENCEL™ là thương hiệu sợi cellulose của Lenzing, bao gồm Lyocell và Modal. Chỉ tên sợi chưa cho biết tỷ lệ pha, kiểu dệt hay cách chăm sóc vải thành phẩm. Hãy hỏi thành phần cụ thể và tài liệu sản phẩm trước khi chọn. Thông tin chung về sợi chưa xác nhận sản phẩm hoặc chứng nhận của SlumbaZEN."
+      },
+      "item3": {
+        "title": "Ga trắng dễ bẩn và khó chăm sóc?",
+        "content": "Hãy cân nhắc cả cách sử dụng lẫn quy trình giặt:",
+        "point1": "Vải trắng giúp thấy vết bẩn dễ hơn; riêng màu sắc chưa bảo đảm vệ sinh. Giặt và bảo quản vẫn quan trọng.",
+        "point2": "Chỉ dùng thuốc tẩy khi nhãn và nhà cung cấp cho phép."
+      }
+    },
+    "shopTips": {
+      "title": "Gợi ý chọn chăn ga",
+      "tip1": {
+        "segment1": "Đừng chỉ chọn qua hình ảnh hay con số mật độ sợi. Nếu chưa chắc, hãy ",
+        "link": "trao đổi với chúng tôi",
+        "segment2": " để hỏi chất liệu và độ dày trước khi quyết định, nhất là với đơn số lượng lớn."
+      },
+      "tip2": "So sánh chất lượng xơ và cấu trúc vải, rồi đánh giá mẫu sau giặt về xù lông, xơ rụng và độ dễ chịu. Hỏi thông tin thử nghiệm sản phẩm liên quan nếu có.",
+      "tip3": "Vải dệt sateen thường có bề mặt mịn, hơi bóng; percale thường cho cảm giác đứng vải hơn. So sánh vải thành phẩm, gồm thành phần pha và xử lý hoàn tất, để chọn cảm giác bạn thích.",
+      "tip4": "Hỏi cách đếm sợi xe từ nhiều sợi đơn, vì các phương pháp đếm có thể cho số liệu khác nhau. Đánh giá chất lượng xơ, kiểu dệt và cảm giác vải cùng với mật độ sợi.",
+      "tip5": "Đo độ dày đệm gồm topper, rồi chọn ga bọc có độ sâu phù hợp để ôm góc đệm."
+    },
+    "faq": {
+      "title": "Câu hỏi thường gặp",
+      "item1": {
+        "q": "Ga khách sạn khác ga thông thường thế nào?",
+        "a": "Lựa chọn cho khách sạn cần tính đến giặt lặp lại, kích thước đồng nhất, chỗ cất và ngân sách thay mới. Kiểm tra tính năng thực tế bằng mẫu và tài liệu sản phẩm."
+      },
+      "item2": {
+        "q": "Loại cotton nào phù hợp cho khách sạn?",
+        "a": "Chọn dựa trên thông số vải thành phẩm, mẫu, nhãn chăm sóc và quy trình giặt sấy. Xuất xứ cotton hay tên sợi chải kỹ riêng lẻ chưa xác định độ bền hoặc khả năng chống xù. Hỏi thông tin thử nghiệm của đúng mã trước khi so sánh."
+      },
+      "item3": {
+        "q": "Có ga không cần là / ủi không?",
+        "a": "Độ nhăn phụ thuộc thành phần, kiểu dệt và hoàn tất, không chỉ tên sợi. Hãy hỏi hướng dẫn chăm sóc của đúng sản phẩm."
+      },
+      "item4": {
+        "q": "Chăm sóc từng loại ga như thế nào?",
+        "a": "Đọc nhãn của đúng mã hàng trước. Chọn chương trình giặt, nhiệt độ, sấy và là / ủi được chỉ định. Tách đồ trắng khỏi đồ màu; chỉ dùng thuốc tẩy khi nhãn cho phép. Nếu chưa rõ, hãy hỏi chúng tôi."
+      }
+    }
+  },
+  "whatIsTencelPage": {
+    "mainTitle": "Tìm hiểu TENCEL™",
+    "mainDescription": "TENCEL™ là thương hiệu sợi cellulose của Lenzing, bao gồm Lyocell và Modal. Chỉ tên sợi chưa cho biết tỷ lệ pha, kiểu dệt hay cách chăm sóc vải thành phẩm. Hãy hỏi thành phần cụ thể và tài liệu sản phẩm trước khi chọn. Thông tin chung về sợi chưa xác nhận sản phẩm hoặc chứng nhận của SlumbaZEN.",
+    "introSection": {
+      "title": "TENCEL™ là gì?"
+    },
+    "whatIsIt": {
+      "intro": "TENCEL™ là thương hiệu sợi Lyocell và Modal của Lenzing AG tại Áo. Những thông tin cần biết gồm:",
+      "point1": "Đây là sợi cellulose làm từ bột gỗ. Kiểm tra loại sợi và tài liệu nhà sản xuất.",
+      "point2": "Lenzing mô tả sản xuất TENCEL™ Lyocell bằng quy trình khép kín. Thông tin này chưa xác định nguồn gốc hoặc chứng nhận của mọi sản phẩm thành phẩm.",
+      "point3": "Thành phần, kiểu dệt và hoàn tất ảnh hưởng vải thành phẩm. Hãy kiểm tra thông tin riêng của mã hàng."
+    },
+    "featuresTitle": "Những điểm cần biết khi chọn vải TENCEL™",
+    "features": {
+      "item1": {
+        "title": "Cảm giác bề mặt và độ rủ",
+        "description": "Chạm vào mẫu vải thành phẩm để đánh giá độ mịn, độ mềm và độ rủ. So sánh cảm giác khi tiếp xúc với da trước khi chọn."
+      },
+      "item2": {
+        "title": "Độ thoáng khí và sự thoải mái",
+        "description": "Sợi cellulose tương tác với độ ẩm; cảm giác khi dùng còn phụ thuộc thành phần, kiểu dệt và điều kiện phòng."
+      },
+      "item3": {
+        "title": "Chăm sóc và vệ sinh",
+        "description": "Không mặc định kháng khuẩn hay chống mạt bụi khi chưa có thử nghiệm cho đúng sản phẩm. Giặt và bảo quản theo nhãn."
+      },
+      "item4": {
+        "title": "Đánh giá độ dễ chịu trên da bằng mẫu vải",
+        "description": "Mỗi người và mỗi loại vải cho cảm giác khác nhau. Xem mẫu và xác nhận thành phần trước khi chọn."
+      },
+      "item5": {
+        "title": "Màu sắc và chăm sóc thành phẩm",
+        "description": "Kiểm tra màu thực tế, hướng dẫn giặt và độ bền màu của mã hàng thay vì suy ra từ tên sợi."
+      }
+    },
+    "care": {
+      "title": "Chăm sóc vải TENCEL™",
+      "intro": "Giữ vải trong tình trạng tốt bằng cách phù hợp với đúng sản phẩm:",
+      "item1": "Giặt theo nhiệt độ và chương trình được nhãn cho phép; tránh ma sát không cần thiết.",
+      "item2": "Dùng chất giặt phù hợp; chỉ tẩy khi nhãn cho phép.",
+      "item3": "Sấy hoặc phơi theo nhãn, làm khô hoàn toàn trước khi cất.",
+      "item4": "Xác nhận nhiệt độ và cách là / ủi; không dùng một mức cho mọi tỷ lệ pha."
+    }
+  },
+  "hotelsPage": {
+    "mainTitle": "Chăn ga cho khách sạn & đối tác doanh nghiệp",
+    "mainDescription": "Cho biết loại cơ sở lưu trú, số phòng, số lượng từng món, kích thước giường, chất liệu và nơi giao. Chọn yêu cầu báo giá hoặc hỏi mẫu vải bên dưới. Chúng tôi cần xác nhận hàng có sẵn, số lượng tối thiểu, điều kiện gửi mẫu và thời gian giao trước khi cam kết.",
+    "whyChooseUs": {
+      "title": "Lên kế hoạch đồ vải cho cơ sở lưu trú",
+      "slideshowAlt": "Ảnh minh họa không gian khách sạn",
+      "card1": {
+        "title": "Sử dụng và giặt sấy",
+        "content": "Mô tả mục đích dùng và hệ thống giặt sấy để so sánh chất liệu cùng yêu cầu chăm sóc."
+      },
+      "card2": {
+        "title": "So sánh các phương án chất liệu",
+        "content": "Cotton là tên sợi; trơn và kẻ sọc mô tả bề mặt vải. CVC là nhóm vải pha nên cần xác nhận tỷ lệ cotton/polyester của từng mã hàng. Soft-Tex là tên trong danh mục, chưa xác định thành phần sợi. Hãy so sánh trên cùng cơ sở bằng thông số của nhà cung cấp và mẫu vải thực tế nếu có.",
+        "link": "Xem mọi chất liệu"
+      },
+      "card3": {
+        "title": "Báo giá tách rõ từng khoản",
+        "content": "Xác nhận mã hàng, số lượng, đơn vị giá, vận chuyển và thuế áp dụng trước khi thanh toán."
+      },
+      "card4": {
+        "title": "Kích thước và yêu cầu dự án",
+        "content": "Gửi yêu cầu kích thước, màu hoặc thêu để kiểm tra tính khả thi. Việc hỏi chưa xác nhận dịch vụ hay khả năng sản xuất."
+      },
+      "card5": {
+        "title": "Trao đổi trước khi lựa chọn",
+        "content": "Cho biết loại cơ sở lưu trú, số phòng, số lượng từng món, kích thước giường, chất liệu và nơi giao. Chọn yêu cầu báo giá hoặc hỏi mẫu vải bên dưới. Chúng tôi cần xác nhận hàng có sẵn, số lượng tối thiểu, điều kiện gửi mẫu và thời gian giao trước khi cam kết."
+      },
+      "card6": {
+        "title": "Hỏi về mẫu vải",
+        "content": "Hỏi mẫu có sẵn, chi phí và điều kiện trước khi gửi. Mẫu không mặc nhiên miễn phí.",
+        "button": "Hỏi mẫu cho doanh nghiệp"
+      }
+    },
+    "expertAdvice": {
+      "title": "Chọn đồ vải cho cơ sở của bạn",
+      "header1": "Loại cơ sở / mục đích dùng",
+      "header2": "Bắt đầu lựa chọn",
+      "header3": "Lý do",
+      "row1": {
+        "useCase": "Khách sạn boutique / quy mô nhỏ",
+        "recommendation": "Bắt đầu từ cotton hoặc CVC và xem mẫu",
+        "reason": "So sánh mẫu với thiết kế phòng và xác nhận cách mua bổ sung từng món để thay thế."
+      },
+      "row2": {
+        "useCase": "Khách sạn biển / khu nghỉ dưỡng",
+        "recommendation": "So sánh cảm giác và yêu cầu làm khô",
+        "reason": "Trao đổi quy trình giặt sấy thực tế với nhà cung cấp và thử mẫu trong điều kiện đó trước khi quyết định."
+      },
+      "row3": {
+        "useCase": "Khách sạn thành phố 3–4 sao",
+        "recommendation": "So sánh vải trơn và kẻ sọc theo ngân sách",
+        "reason": "Liệt kê cỡ giường, từng món mỗi phòng rồi so sánh báo giá cùng số lượng và đơn vị bán."
+      },
+      "row4": {
+        "useCase": "Khách sạn 5 sao / phòng VIP",
+        "recommendation": "Đánh giá mẫu, kiểu dệt và chăm sóc",
+        "reason": "Xem bề mặt, cảm giác và hoàn thiện trên mẫu thực tế; kiểm tra yêu cầu chăm sóc có phù hợp hệ thống giặt sấy."
+      },
+      "row5": {
+        "useCase": "Căn hộ dịch vụ / nhà lưu trú",
+        "recommendation": "Tính đến giặt lặp lại và chi phí thay mới",
+        "reason": "Xác nhận mã có thể đặt lại, kích thước và số lượng mỗi gói để đồ mua bổ sung đồng nhất với đồ đang dùng."
+      }
+    },
+    "cta": {
+      "title": "Tư vấn cho khách sạn & doanh nghiệp",
+      "description": "Cho biết loại cơ sở lưu trú, số phòng, số lượng từng món, kích thước giường, chất liệu và nơi giao. Chọn yêu cầu báo giá hoặc hỏi mẫu vải bên dưới. Chúng tôi cần xác nhận hàng có sẵn, số lượng tối thiểu, điều kiện gửi mẫu và thời gian giao trước khi cam kết.",
+      "button1": "Yêu cầu báo giá doanh nghiệp",
+      "button2": "Gọi tư vấn: +66 81 851 9922"
+    }
+  },
+  "whiteSheetsPage": {
+    "mainTitle": "Ga trải giường trắng",
+    "mainDescription": "Xem ga bọc đệm và ga phẳng màu trắng cùng kích thước, chất liệu và giá danh mục. Đo đệm gồm topper trước khi chọn.",
+    "featuredTitle": "Chọn ga trắng cho phòng ngủ",
+    "benefitsTitle": "Vì sao ga trắng được yêu thích?",
+    "benefit1": "Dễ phối với nhiều phong cách phòng ngủ.",
+    "benefit2": "Tạo cảm giác sáng thoáng, gọn gàng và thư thái.",
+    "benefit3": "Thể hiện sự chỉn chu trong từng chi tiết giường ngủ.",
+    "benefit4": "Kết hợp linh hoạt với vỏ gối, chăn và đồ trang trí.",
+    "viewAllInGallery": "Xem tất cả ga trắng",
+    "ctaTitle": "Tìm ga trắng phù hợp với bạn",
+    "ctaButtonContact": "Trao đổi với chúng tôi",
+    "ctaButtonCollections": "Xem mọi bộ sưu tập"
+  },
+  "premiumColorsPage": {
+    "mainTitle": "Hỏi về màu sắc",
+    "mainDescription": "Danh mục hiện tại gồm các sản phẩm màu trắng. Hãy cho biết màu, kích thước và số lượng bạn cần để chúng tôi kiểm tra phương án phù hợp. Yêu cầu này chưa xác nhận màu có sẵn hay khả năng sản xuất theo đặt hàng.",
+    "featuredTitle": "Hỏi màu phù hợp với căn phòng",
+    "benefitsTitle": "Chọn bảng màu bạn yêu thích",
+    "benefit1": "Chọn sắc màu tạo bầu không khí bạn mong muốn.",
+    "benefit2": "Cân nhắc màu sáng, tối cùng ánh sáng và diện tích phòng.",
+    "benefit3": "Phối màu với rèm, thảm và đồ trang trí.",
+    "benefit4": "Nêu màu mong muốn để kiểm tra phương án thực tế.",
+    "viewAllInGallery": "Khám phá danh mục",
+    "ctaTitle": "Cho chúng tôi biết màu bạn cần",
+    "ctaButtonContact": "Hỏi thêm về màu sắc",
+    "ctaButtonCollections": "Xem mọi bộ sưu tập"
+  },
+  "beddingSetsPage": {
+    "mainTitle": "Chọn từng món cho bộ chăn ga",
+    "mainDescription": "Bắt đầu từ ga vừa đệm, rồi chọn vỏ gối và vỏ chăn cần dùng. Yêu cầu ghi rõ số lượng từng món trong báo giá.",
+    "featuredTitle": "Gợi ý phối đồ vải thành bộ",
+    "benefitsTitle": "Chọn từng món theo nhu cầu",
+    "benefit1": "Ghi rõ số lượng từng món trước khi xác nhận giá.",
+    "benefit2": "Kiểm tra chất liệu, màu và họa tiết của mọi món.",
+    "benefit3": "So sánh tổng giá cho danh sách đã xác nhận. Không mặc nhiên áp dụng giảm giá hay bảo hành.",
+    "componentsTitle": "Chọn từng món và xác nhận nội dung báo giá",
+    "component1": "Ga bọc đệm: chọn kích thước và độ sâu",
+    "component2": "Vỏ gối: xác nhận kích thước và số lượng",
+    "component4": "Vỏ chăn: hỏi riêng nếu cần; không mặc nhiên gồm ruột chăn",
+    "viewAllInGallery": "Xem các phương án chăn ga",
+    "ctaTitle": "Chọn bộ đồ giường phù hợp",
+    "ctaDescription": "Chọn riêng từng món theo nhu cầu: ga bọc đệm, vỏ gối và vỏ chăn nếu cần. Trước khi đặt mua, hãy yêu cầu xác nhận bằng văn bản từng món, kích thước và tổng giá trong báo giá. Vỏ chăn không bao gồm ruột chăn.",
+    "ctaButtonContact": "Trao đổi với chúng tôi",
+    "ctaButtonCollections": "Xem mọi bộ sưu tập"
+  },
+  "sizesPage": {
+    "mainTitle": "Hướng dẫn kích thước chăn ga",
+    "mainDescription": "Đo đệm và đối chiếu kích thước trong danh mục. Kiểm tra riêng chiều rộng, chiều dài và độ dày để chọn ga vừa vặn.",
+    "standardSizesTitle": "Kích thước ghi trong danh mục",
+    "sizeTable": {
+      "header1": "Loại",
+      "header2": "Cỡ",
+      "header3": "Số đo (inch / cm)",
+      "header4": "Chi tiết",
+      "footerNote": "Đo chiều rộng, chiều dài và tổng độ dày đệm, gồm cả tấm topper, rồi đối chiếu cả ba với mã ga bọc bạn chọn. Danh mục có mức độ dày đệm 10 và 12 inch; không phải mọi mã đều vừa đệm 14 inch. Vỏ gối, vỏ gối ôm và vỏ chăn cần được đo riêng.",
+      "row1": {
+        "category": "Ga bọc đệm",
+        "size": "3.5 ft",
+        "dimensions": "42 inchch rộng; độ dày 10 inch",
+        "details": "Xác nhận chiều dài của mã hàng"
+      },
+      "row2": {
+        "category": "Ga bọc đệm",
+        "size": "5 ft",
+        "dimensions": "60 inchch rộng; độ dày 10 inch",
+        "details": "Đo độ dày gồm cả topper"
+      },
+      "row3": {
+        "category": "Ga bọc đệm",
+        "size": "6 ft",
+        "dimensions": "72 inchch rộng; độ dày 12 inch",
+        "details": "Không phải mọi mã đều vừa đệm 14 inch"
+      },
+      "row4": {
+        "category": "Vỏ gối",
+        "size": "Tiêu chuẩn",
+        "dimensions": "20 × 30 inch",
+        "details": "Xác nhận kiểu miệng vỏ và kích thước ruột gối"
+      },
+      "row5": {
+        "category": "Ga phẳng",
+        "size": "3.5 ft",
+        "dimensions": "72 × 110 inch",
+        "details": "Kích thước vải, không phải kích thước đệm"
+      },
+      "row6": {
+        "category": "Vỏ gối ôm",
+        "size": "Theo mã hàng",
+        "dimensions": "14 × 44 / 27 × 40 inch",
+        "details": "Xác nhận số đo trải phẳng hay chu vi; không coi là đường kính"
+      },
+      "row7": {
+        "category": "Vỏ chăn",
+        "size": "3.5 ft",
+        "dimensions": "70 × 90 inch",
+        "details": "Không mặc nhiên bao gồm ruột chăn"
+      },
+      "row8": {
+        "category": "Ga phẳng",
+        "size": "5 ft",
+        "dimensions": "90 × 110 inch",
+        "details": "Chừa phần vải để giắt dưới đệm"
+      },
+      "row9": {
+        "category": "Vỏ chăn",
+        "size": "5 ft",
+        "dimensions": "90 × 90 inch",
+        "details": "Đối chiếu với ruột chăn thực tế"
+      },
+      "row10": {
+        "category": "Vỏ chăn",
+        "size": "6 ft",
+        "dimensions": "100 × 90 inch",
+        "details": "Xác nhận hướng chiều rộng và chiều dài"
+      },
+      "row11": {
+        "category": "Ga phẳng",
+        "size": "6 ft",
+        "dimensions": "110 × 110 inch",
+        "details": "Kích thước vải, không phải kích thước đệm"
+      },
+      "row12": {
+        "category": "Khăn tắm",
+        "size": "Theo phiên bản",
+        "dimensions": "27 × 54 / 30 × 60 inch",
+        "details": "Xác nhận trọng lượng mỗi tá và đơn vị giá trước khi mua"
+      }
+    },
+    "mattressDepth": {
+      "title": "Vì sao cần đo độ dày đệm?",
+      "p1": "Độ dày quyết định khả năng ôm góc của ga bọc. Đo cả topper để đối chiếu đúng.",
+      "p2": "Đo chiều rộng, chiều dài và tổng độ dày đệm, gồm cả tấm topper, rồi đối chiếu cả ba với mã ga bọc bạn chọn. Danh mục có mức độ dày đệm 10 và 12 inch; không phải mọi mã đều vừa đệm 14 inch. Vỏ gối, vỏ gối ôm và vỏ chăn cần được đo riêng.",
+      "example": "Ví dụ: không chọn ga chỉ dành cho đệm dày 10 inch để bọc đệm dày 12 inch."
+    },
+    "customSizes": {
+      "title": "Bạn cần kích thước khác?",
+      "description": "Gửi chiều rộng, dài và dày để kiểm tra phương án. Yêu cầu tư vấn chưa xác nhận khả năng sản xuất riêng.",
+      "ctaButton": "Hỏi về kích thước khác"
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Chăn ga và khăn cho gia đình & khách sạn",
+      "description": "Chọn ga bọc đệm, vỏ gối, vỏ chăn và khăn theo kích thước, thông số. So sánh các mã hàng rồi gửi SlumbaZEN yêu cầu để được báo giá.",
+      "keywords": "Chăn ga và khăn cho gia đình & khách sạn"
+    },
+    "collections": {
+      "title": "Chọn chăn ga theo loại sản phẩm",
+      "description": "Khám phá ga trắng, đồ vải từng món, cách phối thành bộ và khăn phòng tắm. Chọn một nhóm để xem chi tiết và gửi yêu cầu.",
+      "keywords": "Chọn chăn ga theo loại sản phẩm"
+    },
+    "materials": {
+      "title": "Cẩm nang vải cotton, CVC và Soft-Tex",
+      "description": "Phân biệt loại sợi, bề mặt vải và mật độ sợi. Hiểu cotton, CVC, tên Soft-Tex và những thông số cần hỏi trước khi chọn.",
+      "keywords": "Cẩm nang vải cotton, CVC và Soft-Tex"
+    },
+    "hotels": {
+      "title": "Báo giá chăn ga và khăn khách sạn",
+      "description": "Chuẩn bị số phòng, cỡ giường, từng món đồ vải, số lượng và nơi giao. Gửi SlumbaZEN yêu cầu báo giá hoặc hỏi mẫu.",
+      "keywords": "Báo giá chăn ga và khăn khách sạn"
+    },
+    "gallery": {
+      "title": "Danh mục chăn ga và khăn",
+      "description": "Tìm theo mã, chất liệu hay kích thước, lọc và so sánh tối đa ba sản phẩm. Chuẩn bị yêu cầu cụ thể với SlumbaZEN.",
+      "keywords": "Danh mục chăn ga và khăn"
+    },
+    "sizes": {
+      "title": "Đo đệm và đối chiếu cỡ ga",
+      "description": "Đo chiều rộng, dài và dày gồm topper. Kiểm tra độ sâu 10 hoặc 12 inch theo mã ga, cùng kích thước vỏ gối, gối ôm và vỏ chăn.",
+      "keywords": "Đo đệm và đối chiếu cỡ ga"
+    },
+    "whatIsTencel": {
+      "title": "Tìm hiểu TENCEL™ và vải thành phẩm",
+      "description": "Hiểu tên sợi TENCEL™ và thông tin cần kiểm tra ở thành phẩm. Xác nhận thành phần và nhãn chăm sóc trước khi mua.",
+      "keywords": "Tìm hiểu TENCEL™ và vải thành phẩm"
+    },
+    "deliveryWarranty": {
+      "title": "Giao hàng, đổi trả và chăm sóc",
+      "description": "Kiểm tra phí giao, thời gian dự kiến và điều khoản đổi trả trước thanh toán. Giữ chứng từ để hỏi về đơn hàng.",
+      "keywords": "Giao hàng, đổi trả và chăm sóc"
+    },
+    "contact": {
+      "title": "Liên hệ SlumbaZEN để nhận báo giá",
+      "description": "Trao đổi mã hàng, kích thước và số lượng bạn cần. Xem điện thoại, địa chỉ và hẹn trước khi đến.",
+      "keywords": "Liên hệ SlumbaZEN để nhận báo giá"
+    },
+    "whiteSheets": {
+      "title": "Ga trắng trơn và kẻ sọc",
+      "description": "Xem ga bọc đệm và ga phẳng màu trắng cùng kích thước, chất liệu và giá danh mục. Đo đệm gồm topper trước khi chọn.",
+      "keywords": "Ga trắng trơn và kẻ sọc"
+    },
+    "premiumColors": {
+      "title": "Hỏi về màu chăn ga",
+      "description": "Danh mục hiện tại ghi hàng trắng. Cho SlumbaZEN biết màu, kích thước và số lượng để kiểm tra phương án trước khi báo giá.",
+      "keywords": "Hỏi về màu chăn ga"
+    },
+    "beddingSets": {
+      "title": "Chọn ga, vỏ gối và vỏ chăn thành bộ",
+      "description": "Bắt đầu từ ga vừa đệm, rồi chọn vỏ gối và vỏ chăn cần dùng. Yêu cầu ghi rõ số lượng từng món trong báo giá.",
+      "keywords": "Chọn ga, vỏ gối và vỏ chăn thành bộ"
+    },
+    "towels": {
+      "title": "Khăn tắm và thảm khăn khách sạn",
+      "description": "So sánh kích thước khăn tắm và thảm khăn phòng tắm, trọng lượng và cơ sở tính cần xác nhận. Xem hướng dẫn giặt lần đầu và chăm sóc cho phòng khách.",
+      "keywords": "Khăn tắm và thảm khăn khách sạn"
+    },
+    "blog": {
+      "title": "Cẩm nang chăn ga và khăn cho cơ sở lưu trú",
+      "description": "Đọc cách chăm sóc ga, hiểu chất liệu và chọn khăn phù hợp cho phòng khách.",
+      "keywords": "Cẩm nang chăn ga và khăn cho cơ sở lưu trú"
+    },
+    "beddingFinder": {
+      "title": "Tìm ga theo kích thước đệm",
+      "description": "Bắt đầu từ các số đo bạn đã có. So sánh phương án trong danh mục rồi xác nhận thông số còn lại trước khi đặt mua.",
+      "keywords": "Tìm ga theo kích thước đệm"
+    },
+    "sheetCare": {
+      "title": "Cách chăm sóc ga trải giường",
+      "description": "Phân loại đồ giặt, đọc nhãn, chọn chất giặt và nhiệt độ, rồi làm khô hoàn toàn trước khi cất.",
+      "keywords": "Cách chăm sóc ga trải giường",
+      "headings": [
+        "Phân loại đồ giặt và đọc nhãn",
+        "Chọn chất giặt và nhiệt độ",
+        "Làm khô hoàn toàn trước khi cất"
+      ]
+    },
+    "cottonFabrics": {
+      "title": "Cotton, kiểu dệt và mật độ sợi",
+      "description": "Phân biệt sợi và kiểu dệt; so sánh mật độ sợi theo cùng đơn vị và phương pháp.",
+      "keywords": "Cotton, kiểu dệt và mật độ sợi",
+      "headings": [
+        "Sợi và kiểu dệt khác nhau thế nào",
+        "So sánh đơn vị và cách đếm mật độ sợi",
+        "Kiểm tra kích thước, chăm sóc và mẫu"
+      ]
+    },
+    "hospitalityTowels": {
+      "title": "Chọn khăn cho phòng khách sạn",
+      "description": "Chọn khăn theo kích thước, mục đích dùng và công suất giặt sấy; chuẩn bị thông tin cần để nhận báo giá.",
+      "keywords": "Chọn khăn cho phòng khách sạn",
+      "headings": [
+        "Bắt đầu từ kích thước và mục đích dùng",
+        "Hiểu pound mỗi tá và GSM",
+        "Chuẩn bị thông tin yêu cầu báo giá"
+      ]
+    }
+  },
+  "towelsPage": {
+    "mainTitle": "Khăn dùng cho khách sạn",
+    "mainDescription": "So sánh kích thước khăn tắm và thảm khăn phòng tắm, trọng lượng và cơ sở tính cần xác nhận. Xem hướng dẫn giặt lần đầu và chăm sóc cho phòng khách.",
+    "suitability": "Gợi ý sử dụng",
+    "bathTowel": {
+      "name": "Khăn tắm khách sạn",
+      "description": "Chọn theo kích thước, trọng lượng, cấu trúc vòng sợi và quy trình giặt sấy. Xác nhận thành phần và cơ sở trọng lượng của đúng mã trước khi mua.",
+      "techTip": "Gợi ý: chọn trọng lượng khăn phù hợp công suất giặt và sấy của khách sạn.",
+      "variant1_name": "Trọng lượng tiêu chuẩn",
+      "variant1_spec": "27 × 54 inch, 12 lb. Xác nhận cơ sở trọng lượng và kích thước trước khi đặt mua.",
+      "variant1_suitability": "Cân nhắc cho khách sạn thay khăn thường xuyên",
+      "variant2_name": "Độ dày vừa phải",
+      "variant2_spec": "27 × 54 inch, 14 lb. Xác nhận cơ sở trọng lượng và kích thước trước khi đặt mua.",
+      "variant2_suitability": "Cân nhắc cho phòng chú trọng cảm giác khăn",
+      "variant3_name": "Cỡ lớn, dùng thoải mái",
+      "variant3_spec": "30 × 60 inch, 16 lb. Xác nhận cơ sở trọng lượng và kích thước trước khi đặt mua.",
+      "variant3_suitability": "Đối chiếu kích thước với nhu cầu khách",
+      "variant4_name": "Dày và mềm",
+      "variant4_spec": "30 × 60 inch, 18 lb. Xác nhận cơ sở trọng lượng và kích thước trước khi đặt mua.",
+      "variant4_suitability": "Cân đối độ dày với công suất làm khô"
+    },
+    "bathMat": {
+      "name": "Thảm khăn phòng tắm khách sạn",
+      "description": "Thảm khăn thấm nước sau khi tắm và nên được giặt riêng. Không mặc định thảm cotton có tính chống trượt khi chưa có thông tin hỗ trợ.",
+      "techTip": "Gợi ý: giặt thảm khăn riêng với khăn tắm.",
+      "variant1_name": "Thảm khăn dệt Jacquard",
+      "variant1_spec": "18 × 28 inch, 8 lb. Xác nhận cơ sở trọng lượng và kích thước trước khi mua.",
+      "variant1_suitability": "Chọn theo nhu cầu cơ sở lưu trú"
+    },
+    "firstWash": {
+      "title": "Giặt lần đầu và chuẩn bị khăn khách sạn",
+      "intro": "Bắt đầu bằng cách chăm sóc phù hợp với nhãn của đúng sản phẩm:",
+      "step1_title": "1. Giặt trước lần dùng đầu",
+      "step1_reason": "Giặt theo nhãn để loại bỏ xơ rời và chất tồn dư từ sản xuất hoặc bảo quản.",
+      "step1_practice_item1": "Dùng nhiệt độ được nhãn và nhà cung cấp cho phép.",
+      "step1_practice_item2": "Tránh nước xả vải ở lần giặt đầu vì có thể phủ sợi và giảm thấm hút.",
+      "step1_practice_item3": "Định lượng chất giặt theo nước và mẻ giặt. Tuyệt đối không trộn giấm với thuốc tẩy.",
+      "step2_title": "2. Giặt riêng với loại vải khác",
+      "step2_item1": "Tách khỏi quần áo, ga và đồ có khóa kéo, cúc để giảm ma sát.",
+      "step2_item2": "Tách màu đậm để tránh lem lên khăn trắng.",
+      "step3_title": "3. Tránh chất giặt tẩy quá mạnh",
+      "step3_item1": "Chọn chất giặt phù hợp với sợi và máy theo hướng dẫn nhà sản xuất.",
+      "step3_item2": "Chỉ tẩy khi nhãn và nhà cung cấp cho phép.",
+      "step4_title": "4. Làm khô đúng cách",
+      "step4_item1": "Sử dụng phương pháp và nhiệt độ làm khô được cho phép trên nhãn chăm sóc của sản phẩm và theo hướng dẫn của nhà cung cấp.",
+      "step4_item2": "Chỉ dùng phụ kiện hỗ trợ sấy phù hợp với máy và hướng dẫn nhà sản xuất.",
+      "step5_title": "5. Chăm sóc lâu dài",
+      "step5_item1": "Lập lịch giặt theo sử dụng và quy trình vệ sinh của cơ sở.",
+      "step5_item2": "Tránh nơi phơi ẩm bí và nắng gắt quá lâu; làm theo nhãn.",
+      "step6_title": "6. Không nhồi quá đầy máy",
+      "step6_item1": "Chừa chỗ để khăn chuyển động và xả sạch. Quá tải dễ để lại chất giặt, khiến khăn cứng và giảm thấm hút.",
+      "step7_title": "7. Kiểm tra và xử lý vết bẩn",
+      "step7_item1": "Kiểm tra vết mỹ phẩm, dầu; xử lý bằng cách phù hợp trước khi giặt. Nhiệt có thể làm vết bẩn bám chặt.",
+      "step8_title": "8. Gấp và bảo quản",
+      "step8_item1": "Gấp khi khô hoàn toàn; cất ở nơi khô, thông thoáng. Tránh túi giữ ẩm dễ gây mốc.",
+      "step9_title": "9. Luân phiên khăn trong kho",
+      "step9_item1": "Luân phiên các lô khăn để mức hao mòn đồng đều, tránh dùng lặp lại quá nhiều một nhóm khăn.",
+      "step10_title": "10. Khi khăn cứng hoặc có mùi ẩm",
+      "step10_item1": "Kiểm tra lượng chất giặt, xả và làm khô. Hỏi nhà cung cấp trước khi dùng hóa chất hay chu trình đặc biệt.",
+      "conclusion": "Lần giặt đầu phù hợp giúp loại bỏ cặn và chuẩn bị khăn để sử dụng. Làm theo nhãn chăm sóc và đánh giá độ thấm hút sau khi giặt, làm khô."
+    },
+    "careInstructions": {
+      "title": "Hướng dẫn chăm sóc khăn",
+      "tip1": {
+        "title": "Giặt ở nhiệt độ ghi trên nhãn",
+        "explanation": "Tách màu và loại vải. Định lượng chất giặt theo máy và nguồn nước."
+      },
+      "tip2": {
+        "title": "Kiểm tra trước khi dùng thuốc tẩy",
+        "explanation": "Chỉ dùng hóa chất được nhãn và nhà cung cấp cho phép để bảo vệ sợi."
+      },
+      "tip3": {
+        "title": "Làm khô theo nhãn chăm sóc của sản phẩm",
+        "explanation": "Kiểm tra phương pháp và nhiệt độ làm khô được cho phép. Làm khô khăn hoàn toàn trước khi cất và xác nhận độ phù hợp với nhà cung cấp trước khi áp dụng chu trình giặt sấy của khách sạn."
+      },
+      "tip4": {
+        "title": "Nước xả có thể giảm thấm hút",
+        "explanation": "Nước xả có thể phủ sợi. Theo hướng dẫn nhà sản xuất, không tự trộn hóa chất."
+      },
+      "tip5": {
+        "title": "Kiểm tra và lên kế hoạch thay",
+        "explanation": "Đánh giá vết bẩn lâu ngày, hao mòn, hư hỏng và hiệu quả sau giặt. Không có một lịch thay chung cho mọi khách sạn."
+      }
+    }
+  },
+  "contactOrder": {
+    "title": "Hỏi về sản phẩm",
+    "productName": "Tên sản phẩm",
+    "productId": "Mã sản phẩm",
+    "price": "Giá",
+    "specsTitle": "Thông số",
+    "fabric": "Chất liệu",
+    "density": "Mật độ sợi",
+    "weight": "Trọng lượng",
+    "size": "Kích thước",
+    "productImage": "Ảnh sản phẩm",
+    "noImage": "Chưa có ảnh"
+  },
+  "blogPage": {
+    "mainTitle": "Chuyện chăn ga và đồ vải",
+    "mainDescription": "Đọc cách chăm sóc ga, hiểu chất liệu và chọn khăn phù hợp cho phòng khách.",
+    "category": "Chăm sóc chăn ga",
+    "comingSoon": "Bài viết đang được chuẩn bị",
+    "post1": {
+      "title": "Cách chăm sóc ga trải giường",
+      "summary": "Phân loại đồ giặt, đọc nhãn, chọn chất giặt và nhiệt độ, rồi làm khô hoàn toàn trước khi cất.",
+      "keywords": "Cách chăm sóc ga trải giường"
+    },
+    "post2": {
+      "title": "Cotton, kiểu dệt và mật độ sợi",
+      "summary": "Phân biệt sợi và kiểu dệt; so sánh mật độ sợi theo cùng đơn vị và phương pháp.",
+      "keywords": "Cotton, kiểu dệt và mật độ sợi"
+    },
+    "post3": {
+      "title": "Chọn khăn cho phòng khách sạn",
+      "summary": "Chọn khăn theo kích thước, mục đích dùng và công suất giặt sấy; chuẩn bị thông tin cần để nhận báo giá.",
+      "keywords": "Chọn khăn cho phòng khách sạn"
+    }
+  },
+  "productImageNotes": {
+    "FS-S35-ST370P-001": "Ảnh minh họa cho mã FS-S35-ST370P-001. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-S35-ST370S-002": "Ảnh minh họa cho mã FS-S35-ST370S-002. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-S35-C260S-003": "Ảnh minh họa cho mã FS-S35-C260S-003. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-S35-C230P-004": "Ảnh minh họa cho mã FS-S35-C230P-004. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-S35-C260P-005": "Ảnh minh họa cho mã FS-S35-C260P-005. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-S35-C260S-006": "Ảnh minh họa cho mã FS-S35-C260S-006. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-S35-C310P-007": "Ảnh minh họa cho mã FS-S35-C310P-007. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-S35-C310S-008": "Ảnh minh họa cho mã FS-S35-C310S-008. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-S35-CVC50-195P-009": "Ảnh minh họa cho mã FS-S35-CVC50-195P-009. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-S35-CVC60-260S-010": "Ảnh minh họa cho mã FS-S35-CVC60-260S-010. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-Q50-ST370P-011": "Ảnh minh họa cho mã FS-Q50-ST370P-011. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-Q50-ST370S-012": "Ảnh minh họa cho mã FS-Q50-ST370S-012. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-Q50-C260S-013": "Ảnh minh họa cho mã FS-Q50-C260S-013. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-Q50-C230P-014": "Ảnh minh họa cho mã FS-Q50-C230P-014. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-Q50-C260P-015": "Ảnh minh họa cho mã FS-Q50-C260P-015. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-Q50-C260S-016": "Ảnh minh họa cho mã FS-Q50-C260S-016. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-Q50-C310P-017": "Ảnh minh họa cho mã FS-Q50-C310P-017. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-Q50-C310S-018": "Ảnh minh họa cho mã FS-Q50-C310S-018. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-Q50-CVC50-195P-019": "Ảnh minh họa cho mã FS-Q50-CVC50-195P-019. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-Q50-CVC60-260S-020": "Ảnh minh họa cho mã FS-Q50-CVC60-260S-020. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-K60-ST370P-021": "Ảnh minh họa cho mã FS-K60-ST370P-021. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-K60-ST370S-022": "Ảnh minh họa cho mã FS-K60-ST370S-022. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-K60-C260S-023": "Ảnh minh họa cho mã FS-K60-C260S-023. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-K60-C230P-024": "Ảnh minh họa cho mã FS-K60-C230P-024. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-K60-C260P-025": "Ảnh minh họa cho mã FS-K60-C260P-025. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-K60-C260S-026": "Ảnh minh họa cho mã FS-K60-C260S-026. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-K60-C310P-027": "Ảnh minh họa cho mã FS-K60-C310P-027. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-K60-C310S-028": "Ảnh minh họa cho mã FS-K60-C310S-028. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-K60-CVC50-195P-029": "Ảnh minh họa cho mã FS-K60-CVC50-195P-029. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FS-K60-CVC60-260S-030": "Ảnh minh họa cho mã FS-K60-CVC60-260S-030. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-S35-ST370P-031": "Ảnh minh họa cho mã FL-S35-ST370P-031. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-K60-CVC60-260S-090": "Ảnh minh họa cho mã DC-K60-CVC60-260S-090. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "PC-STD-ST370P-091": "Ảnh minh họa cho mã PC-STD-ST370P-091. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "PC-STD-ST370S-092": "Ảnh minh họa cho mã PC-STD-ST370S-092. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "PC-STD-C260S-093": "Ảnh minh họa cho mã PC-STD-C260S-093. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "PC-STD-C230P-094": "Ảnh minh họa cho mã PC-STD-C230P-094. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "PC-STD-C260P-095": "Ảnh minh họa cho mã PC-STD-C260P-095. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "PC-STD-C260S-096": "Ảnh minh họa cho mã PC-STD-C260S-096. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "PC-STD-C310P-097": "Ảnh minh họa cho mã PC-STD-C310P-097. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "PC-STD-C310S-098": "Ảnh minh họa cho mã PC-STD-C310S-098. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "PC-STD-CVC50-195P-099": "Ảnh minh họa cho mã PC-STD-CVC50-195P-099. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "PC-STD-CVC60-260S-100": "Ảnh minh họa cho mã PC-STD-CVC60-260S-100. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-S35-ST370S-101": "Ảnh minh họa cho mã FL-S35-ST370S-101. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-S35-C260S-102": "Ảnh minh họa cho mã FL-S35-C260S-102. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-S35-C230P-103": "Ảnh minh họa cho mã FL-S35-C230P-103. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-S35-C260P-104": "Ảnh minh họa cho mã FL-S35-C260P-104. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-S35-C260S-105": "Ảnh minh họa cho mã FL-S35-C260S-105. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-S35-C310P-106": "Ảnh minh họa cho mã FL-S35-C310P-106. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-S35-C310S-107": "Ảnh minh họa cho mã FL-S35-C310S-107. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-S35-CVC50P-108": "Ảnh minh họa cho mã FL-S35-CVC50P-108. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-S35-CVC60S-109": "Ảnh minh họa cho mã FL-S35-CVC60S-109. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-Q50-ST370P-110": "Ảnh minh họa cho mã FL-Q50-ST370P-110. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-Q50-ST370S-111": "Ảnh minh họa cho mã FL-Q50-ST370S-111. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-Q50-C260S-112": "Ảnh minh họa cho mã FL-Q50-C260S-112. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-Q50-C230P-113": "Ảnh minh họa cho mã FL-Q50-C230P-113. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-Q50-C260P-114": "Ảnh minh họa cho mã FL-Q50-C260P-114. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-Q50-C260S-115": "Ảnh minh họa cho mã FL-Q50-C260S-115. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-Q50-C310P-116": "Ảnh minh họa cho mã FL-Q50-C310P-116. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-Q50-C310S-117": "Ảnh minh họa cho mã FL-Q50-C310S-117. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-Q50-CVC50P-118": "Ảnh minh họa cho mã FL-Q50-CVC50P-118. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-Q50-CVC60S-119": "Ảnh minh họa cho mã FL-Q50-CVC60S-119. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-K60-ST370P-120": "Ảnh minh họa cho mã FL-K60-ST370P-120. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-K60-ST370S-121": "Ảnh minh họa cho mã FL-K60-ST370S-121. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-K60-C260S-122": "Ảnh minh họa cho mã FL-K60-C260S-122. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-K60-C230P-123": "Ảnh minh họa cho mã FL-K60-C230P-123. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-K60-C260P-124": "Ảnh minh họa cho mã FL-K60-C260P-124. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-K60-C260S-125": "Ảnh minh họa cho mã FL-K60-C260S-125. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-K60-C310P-126": "Ảnh minh họa cho mã FL-K60-C310P-126. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-K60-C310S-127": "Ảnh minh họa cho mã FL-K60-C310S-127. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-K60-CVC50P-128": "Ảnh minh họa cho mã FL-K60-CVC50P-128. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "FL-K60-CVC60S-129": "Ảnh minh họa cho mã FL-K60-CVC60S-129. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-S35-ST370P-130": "Ảnh minh họa cho mã DC-S35-ST370P-130. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-S35-ST370S-131": "Ảnh minh họa cho mã DC-S35-ST370S-131. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-S35-C260S-132": "Ảnh minh họa cho mã DC-S35-C260S-132. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-S35-C230P-133": "Ảnh minh họa cho mã DC-S35-C230P-133. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-S35-C260P-134": "Ảnh minh họa cho mã DC-S35-C260P-134. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-S35-C260S-135": "Ảnh minh họa cho mã DC-S35-C260S-135. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-S35-C310P-136": "Ảnh minh họa cho mã DC-S35-C310P-136. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-S35-C310S-137": "Ảnh minh họa cho mã DC-S35-C310S-137. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-S35-CVC50P-138": "Ảnh minh họa cho mã DC-S35-CVC50P-138. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-S35-CVC60S-139": "Ảnh minh họa cho mã DC-S35-CVC60S-139. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-Q50-ST370P-140": "Ảnh minh họa cho mã DC-Q50-ST370P-140. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-Q50-ST370S-141": "Ảnh minh họa cho mã DC-Q50-ST370S-141. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-Q50-C260S-142": "Ảnh minh họa cho mã DC-Q50-C260S-142. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-Q50-C230P-143": "Ảnh minh họa cho mã DC-Q50-C230P-143. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-Q50-C260P-144": "Ảnh minh họa cho mã DC-Q50-C260P-144. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-Q50-C260S-145": "Ảnh minh họa cho mã DC-Q50-C260S-145. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-Q50-C310P-146": "Ảnh minh họa cho mã DC-Q50-C310P-146. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-Q50-C310S-147": "Ảnh minh họa cho mã DC-Q50-C310S-147. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-Q50-CVC50P-148": "Ảnh minh họa cho mã DC-Q50-CVC50P-148. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-Q50-CVC60S-149": "Ảnh minh họa cho mã DC-Q50-CVC60S-149. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-K60-ST370P-150": "Ảnh minh họa cho mã DC-K60-ST370P-150. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-K60-ST370S-151": "Ảnh minh họa cho mã DC-K60-ST370S-151. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-K60-C260S-152": "Ảnh minh họa cho mã DC-K60-C260S-152. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-K60-C230P-153": "Ảnh minh họa cho mã DC-K60-C230P-153. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-K60-C260P-154": "Ảnh minh họa cho mã DC-K60-C260P-154. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-K60-C260S-155": "Ảnh minh họa cho mã DC-K60-C260S-155. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-K60-C310P-156": "Ảnh minh họa cho mã DC-K60-C310P-156. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-K60-C310S-157": "Ảnh minh họa cho mã DC-K60-C310S-157. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "DC-K60-CVC50P-158": "Ảnh minh họa cho mã DC-K60-CVC50P-158. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "TWL-STD-12LBS-WHT-01": "Ảnh minh họa cho mã TWL-STD-12LBS-WHT-01. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "TWL-MED-14LBS-WHT-02": "Ảnh minh họa cho mã TWL-MED-14LBS-WHT-02. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "TWL-LRG-16LBS-WHT-03": "Ảnh minh họa cho mã TWL-LRG-16LBS-WHT-03. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "TWL-LUX-18LBS-WHT-04": "Ảnh minh họa cho mã TWL-LUX-18LBS-WHT-04. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "BC-C100-406S-01": "Ảnh minh họa cho mã BC-C100-406S-01. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá.",
+    "BC-CAD-500S-02": "Ảnh minh họa cho mã BC-CAD-500S-02. Xác nhận kích thước, chất liệu, họa tiết và các món đi kèm từ thông số sản phẩm và báo giá."
+  },
+  "selectionGuide": {
+    "fitTitle": "Ga bọc này có vừa đệm của bạn?",
+    "fitIntro": "Đo đủ ba chiều, gồm topper, trước khi đối chiếu ga.",
+    "width": "Chiều rộng",
+    "length": "Chiều dài",
+    "depth": "Độ dày gồm topper",
+    "fitNote": "Cỡ 3,5, 5 và 6 ft chỉ chiều rộng. Cần kiểm tra riêng chiều dài và tổng độ dày.",
+    "fitAction": "Tìm ga theo số đo",
+    "diagram": "Sơ đồ vị trí đo chiều rộng, dài và dày đệm",
+    "setTitle": "Chọn từng món cho bộ chăn ga",
+    "setIntro": "Bắt đầu từ ga vừa đệm, rồi chọn vỏ gối và vỏ chăn cần dùng. Yêu cầu ghi rõ số lượng từng món trong báo giá.",
+    "sheet": "Chọn ga bọc đệm",
+    "pillow": "Chọn vỏ gối",
+    "duvet": "Chọn vỏ chăn",
+    "sheetNote": "Đối chiếu kích thước và độ dày đệm gồm topper.",
+    "pillowNote": "Đo từng ruột gối và ghi rõ số vỏ cần dùng.",
+    "duvetNote": "Đối chiếu ruột chăn; vỏ và ruột là hai món riêng.",
+    "browse": "Xem lựa chọn",
+    "setAction": "Cho biết từng món và số lượng",
+    "setNote": "Hình nét minh họa loại đồ vải. Thành phần đi kèm và giá cần được xác nhận trong báo giá.",
+    "towelTitle": "Chọn khăn theo cách bạn dùng",
+    "towelIntro": "So sánh số đo khi trải ra, trọng lượng và yêu cầu giặt sấy rồi xem mẫu thực tế.",
+    "texture": "Cận cảnh vòng sợi và đường viền",
+    "textureNote": "Ảnh minh họa bề mặt khăn, chưa phải ảnh một mã hàng cụ thể. Xem mẫu thực tế trước khi chọn.",
+    "towelAction": "So sánh khăn tắm và thảm khăn",
+    "careAction": "Đọc hướng dẫn giặt lần đầu",
+    "steps": "Chọn từng món đồ giường"
+  },
+  "_site": {
+    "copy": {
+      "nav": [
+        "Trang chủ",
+        "Bộ sưu tập",
+        "Danh mục",
+        "Chất liệu",
+        "Kích thước",
+        "Khách sạn & doanh nghiệp",
+        "Liên hệ"
+      ],
+      "titles": [
+        "Nâng niu từng giấc nghỉ",
+        "Chọn đồ vải cho giường ngủ",
+        "Danh mục chăn ga gối",
+        "Ga trải giường màu trắng",
+        "Hỏi về màu sắc",
+        "Chọn từng món cho bộ chăn ga",
+        "Khăn dùng cho khách sạn",
+        "Cẩm nang chọn chất liệu",
+        "Tìm hiểu TENCEL™",
+        "Đo đúng, chọn vừa",
+        "Tư vấn cho khách sạn & doanh nghiệp",
+        "Giao hàng, đổi trả & bảo quản",
+        "Liên hệ SlumbaZEN",
+        "Chuyện chăn ga và đồ vải"
+      ],
+      "intro": "Đồ vải được lựa chọn kỹ cho phòng ngủ thư thái và không gian đón khách ấm áp. Khám phá danh mục và hỏi thêm những chi tiết bạn quan tâm.",
+      "shop": "Khám phá danh mục",
+      "enquire": "Chuẩn bị yêu cầu tư vấn",
+      "copy": "Sao chép nội dung",
+      "copied": "Đã sao chép",
+      "email": "Mở email để hỏi thêm",
+      "request": "Nội dung yêu cầu",
+      "quote": "Yêu cầu báo giá",
+      "sample": "Hỏi về mẫu vải",
+      "quantity": "Số lượng",
+      "requirements": "Kích thước, số lượng, chất liệu, nơi nhận và thời gian mong muốn",
+      "availability": "Giá lưu trong danh mục được niêm yết bằng baht Thái (THB). Vui lòng xác nhận giá hiện tại, đơn vị bán, tình trạng hàng và thông số cuối cùng trước khi đặt mua.",
+      "representative": "Ảnh tham khảo dùng chung trong danh mục. Vui lòng xác nhận đúng mã hàng và bề mặt vải trước khi đặt mua.",
+      "illustration": "Ảnh minh họa không gian",
+      "all": "Tất cả",
+      "filter": "Lọc sản phẩm",
+      "reset": "Đặt lại",
+      "results": "sản phẩm",
+      "empty": "Chưa có sản phẩm phù hợp. Hãy thử bộ lọc khác.",
+      "type": "Loại sản phẩm",
+      "material": "Chất liệu",
+      "size": "Kích thước",
+      "color": "Màu sắc",
+      "white": "Trắng",
+      "plain": "Trơn",
+      "striped": "Kẻ sọc",
+      "price": "Giá (THB)",
+      "details": "Xem chi tiết",
+      "back": "Về danh mục",
+      "next": "Tiếp",
+      "previous": "Trước",
+      "homeText": "Bắt đầu từ kích thước và bề mặt vải bạn cần. Xem ga trắng trơn hoặc kẻ sọc, từng món đồ vải và khăn; gửi yêu cầu kèm thông tin cụ thể khi bạn sẵn sàng.",
+      "colorText": "Danh mục hiện tại gồm các sản phẩm màu trắng. Hãy cho biết màu, kích thước và số lượng bạn cần để chúng tôi kiểm tra phương án phù hợp. Yêu cầu này chưa xác nhận màu có sẵn hay khả năng sản xuất theo đặt hàng.",
+      "setText": "Chọn riêng từng món theo nhu cầu: ga bọc đệm, vỏ gối và vỏ chăn nếu cần. Trước khi đặt mua, hãy yêu cầu xác nhận bằng văn bản từng món, kích thước và tổng giá trong báo giá. Vỏ chăn không bao gồm ruột chăn.",
+      "towelText": "So sánh kích thước khăn với mục đích sử dụng và quy trình giặt sấy. Pound mỗi tá là trọng lượng của 12 khăn cộng lại, không phải GSM. Cần xác nhận cơ sở tính trọng lượng, số lượng, đơn vị giá và kích thước của đúng mã hàng.",
+      "fabricText": "Cotton là tên sợi; trơn và kẻ sọc mô tả bề mặt vải. CVC là nhóm vải pha nên cần xác nhận tỷ lệ cotton/polyester của từng mã hàng. Soft-Tex là tên trong danh mục, chưa xác định thành phần sợi. Hãy so sánh trên cùng cơ sở bằng thông số của nhà cung cấp và mẫu vải thực tế nếu có.",
+      "threadText": "Mật độ sợi được tính từ số sợi dọc và sợi ngang trên chiều dài quy định. Cần biết đơn vị và cách đếm. Không thể so sánh trực tiếp các con số dùng cơ sở đo khác nhau. Hãy yêu cầu thông số gốc của nhà cung cấp cho mã hàng bạn quan tâm.",
+      "tencelText": "TENCEL™ là thương hiệu sợi cellulose của Lenzing, bao gồm Lyocell và Modal. Chỉ tên sợi chưa cho biết tỷ lệ pha, kiểu dệt hay cách chăm sóc vải thành phẩm. Hãy hỏi thành phần cụ thể và tài liệu sản phẩm trước khi chọn. Thông tin chung về sợi chưa xác nhận sản phẩm hoặc chứng nhận của SlumbaZEN.",
+      "sizesText": "Đo chiều rộng, chiều dài và tổng độ dày đệm, gồm cả tấm topper, rồi đối chiếu cả ba với mã ga bọc bạn chọn. Danh mục có mức độ dày đệm 10 và 12 inch; không phải mọi mã đều vừa đệm 14 inch. Vỏ gối, vỏ gối ôm và vỏ chăn cần được đo riêng.",
+      "width": "Chiều rộng",
+      "length": "Chiều dài",
+      "depth": "Độ dày đệm",
+      "b2bText": "Cho biết loại cơ sở lưu trú, số phòng, số lượng từng món, kích thước giường, chất liệu và nơi giao. Chọn yêu cầu báo giá hoặc hỏi mẫu vải bên dưới. Chúng tôi cần xác nhận hàng có sẵn, số lượng tối thiểu, điều kiện gửi mẫu và thời gian giao trước khi cam kết.",
+      "policyText": "Trước khi thanh toán, yêu cầu báo giá chi tiết xác nhận phí giao hàng, điều kiện miễn phí nếu có, thời gian dự kiến, điều kiện hàng đặt riêng và bảo hành áp dụng. Với đổi trả, cần xác nhận bằng văn bản điều kiện tiếp nhận, bên chịu phí gửi lại, cách và thời hạn hoàn tiền. Giữ báo giá; khi nhận hàng hư hỏng, liên hệ kèm mã đơn và hình ảnh.",
+      "contactText": "Dùng thông tin bên dưới để hỏi về sản phẩm hoặc báo giá. Vui lòng hẹn trước khi đến trao đổi hoặc nhận hàng.",
+      "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Bangrak, Bangkok 10500, Thailand",
+      "map": "Xem địa chỉ trên Google Maps",
+      "phone": "Gọi cho chúng tôi",
+      "articles": [
+        "Cách chăm sóc ga trải giường",
+        "Cotton, kiểu dệt và mật độ sợi",
+        "Chọn khăn cho phòng khách sạn"
+      ],
+      "care": [
+        "Bắt đầu từ nhãn chăm sóc. Tách đồ trắng khỏi đồ màu, ga khỏi vật có khóa kéo hoặc móc dễ làm xước vải. Xử lý vết bẩn sớm bằng cách phù hợp với chất liệu; không tự pha trộn hóa chất vệ sinh.",
+        "Dùng lượng chất giặt phù hợp với mẻ giặt và nguồn nước. Chừa không gian để xả sạch. Chọn nhiệt độ, thuốc tẩy và chế độ sấy theo nhãn từng sản phẩm thay vì dùng một cách cho mọi chất liệu.",
+        "Làm khô hoàn toàn trước khi gấp và cất ở nơi sạch, khô. Luân phiên đồ vải, kiểm tra đường viền và chun ga. Khi hỏi mua, hãy yêu cầu hướng dẫn chăm sóc cho đúng mã hàng."
+      ],
+      "cotton": [
+        "Tên sợi và kiểu dệt là hai thông tin khác nhau. Cotton xác định loại sợi; kiểu dệt mô tả cách các sợi đan xen. Chỉ họa tiết kẻ sọc chưa xác nhận thành phần hay mật độ sợi.",
+        "So sánh thông số dùng cùng phương pháp đo. Mật độ sợi kết hợp số sợi dọc và sợi ngang trên chiều dài quy định; đơn vị báo cáo và cách đếm sợi xe nhiều thành phần đều quan trọng. Con số lớn hơn chưa đủ bảo đảm chất lượng.",
+        "Cân nhắc đồng thời cảm giác sử dụng, việc giặt sấy và độ vừa vặn. Hỏi tỷ lệ pha, kiểu dệt, kích thước và nhãn chăm sóc; xem mẫu nếu có. Kiểm tra riêng ga và vỏ gối khi chọn thành bộ."
+      ],
+      "towels": [
+        "Bắt đầu từ mục đích sử dụng: lau tay, tắm và luân chuyển phòng cần kích thước, cách xử lý khác nhau. Chọn khăn phù hợp với chỗ cất, máy giặt và công suất sấy.",
+        "Pound mỗi tá là trọng lượng của 12 khăn. GSM là khối lượng tính bằng gram trên mét vuông. Muốn quy đổi cần kích thước từng khăn và cơ sở trọng lượng đã thống nhất; không so trực tiếp hai con số.",
+        "Khi yêu cầu báo giá, ghi rõ kích thước, số lượng, mục đích dùng và nơi giao. Hỏi giá theo chiếc hay theo tá và xác nhận cách chăm sóc. Nếu có mẫu, thử giặt sấy trong điều kiện thực tế."
+      ],
+      "published": "Ngày đăng",
+      "notFound": "Không tìm thấy trang",
+      "sendNote": "Sao chép nội dung rồi kiểm tra email trước khi gửi. Mở email chưa tạo đơn hàng."
+    },
+    "materialComparison": [
+      "So sánh tên chất liệu",
+      "Tên gọi cho biết điều gì",
+      "Tên sợi; cần xác nhận thành phần vải thành phẩm.",
+      "Nhóm vải pha cotton/polyester; cần xác nhận tỷ lệ cụ thể.",
+      "Tên trong danh mục; thành phần cần được xác nhận riêng.",
+      "Thương hiệu gồm sợi Lyocell và Modal; cần xác nhận loại sợi và tỷ lệ pha."
+    ],
+    "shopping": {
+      "finder": "Tìm đồ vải phù hợp",
+      "finderIntro": "Bắt đầu từ các số đo bạn đã có. So sánh phương án trong danh mục rồi xác nhận thông số còn lại trước khi đặt mua.",
+      "width": "Chiều rộng đệm theo tên cỡ",
+      "depth": "Độ dày đệm + topper (cm)",
+      "family": "Nhóm chất liệu",
+      "finish": "Bề mặt vải",
+      "any": "Bất kỳ",
+      "show": "Tìm phương án",
+      "match": "Phương án trong danh mục",
+      "matchNote": "Đây là các phương án để xem xét, chưa xác nhận vừa đệm. Cần kiểm tra chiều dài đệm, kích thước thành phẩm và dung sai sản xuất.",
+      "noMatch": "Chưa có phương án phù hợp. Hãy đổi lựa chọn hoặc gửi số đo để được tư vấn.",
+      "compare": "So sánh",
+      "selected": "Đã chọn",
+      "remove": "Bỏ chọn",
+      "clear": "Xóa tất cả",
+      "compareTitle": "So sánh của bạn",
+      "compareIntro": "So sánh tối đa ba mã hàng theo cùng thông tin danh mục. Thông số còn thiếu vẫn cần được xác nhận.",
+      "limit": "Bạn có thể so sánh tối đa ba sản phẩm. Bỏ một sản phẩm để thêm sản phẩm khác.",
+      "close": "Đóng",
+      "quoteSelected": "Hỏi về các sản phẩm này",
+      "recentClear": "Xóa lịch sử vừa xem",
+      "sessionNote": "Lựa chọn được giữ trong thẻ trình duyệt này cho phiên hiện tại. Bạn có thể xóa bất cứ lúc nào.",
+      "property": "Loại cơ sở",
+      "rooms": "Số phòng",
+      "destination": "Nơi giao hàng",
+      "timing": "Ngày mong muốn nhận hàng",
+      "dimensions": "Kích thước / thông số cần thiết",
+      "optional": "Không bắt buộc",
+      "hotel": "Khách sạn",
+      "resort": "Khu nghỉ dưỡng",
+      "apartment": "Căn hộ dịch vụ",
+      "home": "Nhà ở",
+      "other": "Khác",
+      "choose": "Chọn",
+      "search": "Tìm trong danh mục",
+      "searchPlaceholder": "Mã hoặc tên sản phẩm",
+      "clearDraft": "Xóa bản nháp",
+      "draftNote": "Kiểm tra hoặc sao chép nội dung rồi gửi yêu cầu bằng biểu mẫu bên dưới. Yêu cầu tư vấn chưa tạo đơn hàng.",
+      "selection": "Sản phẩm đã chọn",
+      "quantityError": "Nhập số nguyên từ 1 đến 1.000.000.",
+      "copyError": "Chưa thể sao chép tự động. Hãy chọn và sao chép nội dung bên dưới.",
+      "heroKicker": "Êm dịu theo cách riêng",
+      "heroTitle": "Dành chỗ cho những phút nghỉ ngơi.",
+      "heroIntro": "Đồ vải được chọn kỹ cho phòng ngủ của bạn và không gian bạn đón khách. Tìm hiểu từng chi tiết để chọn món phù hợp với mình.",
+      "heroShop": "Khám phá bộ sưu tập",
+      "heroHotel": "Dành cho khách sạn & lưu trú",
+      "heroAlt": "Ảnh minh họa phòng ngủ với đồ vải màu ngà dưới ánh sáng ban mai dịu",
+      "finderAlt": "Ảnh minh họa các mẫu đồ vải gấp cùng thước dây",
+      "widthMatch": "Chiều rộng trong danh mục khớp lựa chọn",
+      "depthMatch": "Độ dày công bố đáp ứng số đo đã nhập",
+      "category": "Loại sản phẩm",
+      "viewAll": "Xem mọi phương án",
+      "confirmed": "Kiểm tra chi tiết",
+      "prepare": "Chuẩn bị yêu cầu",
+      "emptyCompare": "Chọn sản phẩm từ danh mục để bắt đầu so sánh.",
+      "fitNote": "Đo chiều rộng, chiều dài và độ dày gồm topper. Chỉ tên cỡ giường theo vùng chưa xác định độ vừa vặn.",
+      "finderLength": "Chiều dài đệm (cm)",
+      "finderLengthNote": "Số đo này được đưa vào yêu cầu tư vấn. Cần xác nhận chiều dài ga thực tế trước khi đặt mua.",
+      "comparisonScroll": "Chi tiết các sản phẩm đã chọn được trình bày bên dưới."
+    },
+    "spec": {
+      "specs": "Thông số sản phẩm",
+      "recommendation": "Lưu ý cho mã hàng này",
+      "width": "Chiều rộng",
+      "length": "Chiều dài",
+      "nominal": "Chiều rộng đệm theo tên cỡ",
+      "fit": "Độ dày đệm được chỉ định",
+      "size": "Kích thước trong danh mục",
+      "thread": "Mật độ sợi",
+      "threadPending": "Hỏi nhà cung cấp số sợi mỗi inch và cách đếm trước khi đặt mua.",
+      "weight": "Trọng lượng công bố",
+      "weightPending": "Xác nhận trọng lượng tính cho mỗi tá (12 khăn) hay đơn vị khác. Đây không phải GSM.",
+      "confirm": "Vui lòng xác nhận",
+      "inch": "inch",
+      "cm": "cm",
+      "lb": "lb",
+      "care": "Yêu cầu chăm sóc",
+      "careText": "Theo nhãn của đúng mã hàng về quy trình giặt, nhiệt độ và cách làm khô. Kiểm tra khả năng phù hợp trước khi đưa vào hệ thống giặt sấy khách sạn.",
+      "contents": "Thành phần và số lượng bán",
+      "pack": "Trang này mô tả loại sản phẩm. Xác nhận số lượng mỗi gói và từng món đi kèm trong báo giá.",
+      "questions": "Câu hỏi trước khi chọn",
+      "qSize": "Sản phẩm này có kích thước bao nhiêu?",
+      "qCount": "Cơ sở tính mật độ sợi hoặc trọng lượng khăn đã được xác nhận chưa?",
+      "qSet": "Bao gồm những gì và đặt mua thế nào?",
+      "pillow": "Kiểm tra kiểu miệng vỏ gối và kích thước ruột gối trước khi chọn.",
+      "bolster": "Xác nhận số đo khi trải phẳng hay chu vi; không coi đó là đường kính.",
+      "related": "So sánh sản phẩm liên quan",
+      "viewImage": "Phóng to ảnh",
+      "close": "Đóng ảnh",
+      "guide": "Trong trang này",
+      "top": "Về đầu trang",
+      "recent": "Vừa xem"
+    },
+    "catalogue": {
+      "price": "Giá trong danh mục",
+      "salesUnit": "Đơn vị bán",
+      "salesPending": "Xác nhận giá tính theo chiếc, gói hay tá.",
+      "note": "Chi tiết cần xác nhận",
+      "pillowNote": "Danh mục ghi 20 × 30 × 6 inch. Hãy xác nhận số đo 6 inch mô tả phần nào trước khi chọn cho ruột gối.",
+      "fittedNote": "Tên cỡ chỉ chiều rộng đệm. Đo chiều dài và tổng độ dày gồm topper rồi xác nhận kích thước ga thành phẩm.",
+      "countBasis": "Số liệu lấy từ danh mục; chủ sở hữu đã xác nhận đơn vị tính trên inch vuông. Khi so sánh, hãy hỏi cách đếm của nhà cung cấp."
+    },
+    "delivery": [
+      "Gửi yêu cầu tư vấn",
+      "Họ tên",
+      "Email nhận phản hồi",
+      "Gửi yêu cầu",
+      "Đang gửi…",
+      "Đã nhận yêu cầu của bạn. Đây chưa phải xác nhận đơn hàng. Tình trạng hàng, giá và thời gian giao vẫn cần xác nhận.",
+      "Chưa thể xác nhận đã nhận yêu cầu. Thông tin vẫn còn ở đây; hãy thử lại hoặc sao chép nội dung và liên hệ với chúng tôi.",
+      "Chúng tôi dùng thông tin liên hệ và nhu cầu bạn cung cấp để trả lời yêu cầu này. Nội dung được xử lý và lưu qua Netlify, đơn vị lưu trữ website. Vui lòng không cung cấp thông tin nhạy cảm.",
+      "Điền đúng số lượng bên trên trước khi gửi.",
+      "Về SlumbaZEN",
+      "Tiếp tục xem sản phẩm"
+    ],
+    "photography": {
+      "short": "Ảnh minh họa không gian",
+      "detail": "Ảnh minh họa cách bài trí, chưa phải ảnh của đúng mã hàng này. Khi so sánh, hãy dựa vào thông số đã công bố."
+    }
+  }
+}

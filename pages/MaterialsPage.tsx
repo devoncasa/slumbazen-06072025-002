@@ -11,7 +11,7 @@ const MaterialDetailCard: React.FC<{ id: string; titleKey: string; children: Rea
   return (
     <div id={id} className={`bg-white/80 backdrop-blur-sm p-8 sm:p-12 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300 scroll-mt-28 ${className}`}>
         <div className={`text-start`}>
-          <h3 className="text-3xl sm:text-4xl font-bold text-brand-primary mb-6">{t(titleKey)}</h3>
+          <h2 id={id.replace(/-card$/,'')+'-heading'} className="text-3xl sm:text-4xl font-bold text-brand-primary mb-6">{t(titleKey)}</h2>
           <div className="space-y-4 text-neutral-700 text-base leading-relaxed prose max-w-none prose-a:text-brand-primary hover:prose-a:underline">
             {children}
           </div>

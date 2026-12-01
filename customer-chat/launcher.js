@@ -7,6 +7,12 @@
   try { config = JSON.parse(script.getAttribute('data-chat-config') || '{}'); } catch (_) { return; }
   if (!config.siteId || !config.brand) return;
   var words = {
+    "id": ["Buka pilihan kontak", "Ada yang bisa kami bantu?", "Ada pertanyaan? Pilih cara menghubungi kami di bawah; tim kami siap membantu.", "Chat melalui WhatsApp", "Hubungi kami", "Telepon kami", "Tutup", "Chat melalui LINE", "Chat melalui Fastwork"],
+    "ms": ["Buka pilihan hubungan", "Bagaimana kami boleh membantu?", "Ada pertanyaan? Pilih cara menghubungi kami di bawah dan pasukan kami akan membantu.", "Berbual melalui WhatsApp", "Hubungi kami", "Telefon kami", "Tutup", "Berbual melalui LINE", "Berbual melalui Fastwork"],
+    "ko": ["문의 방법 열기", "무엇을 도와드릴까요?", "궁금한 점이 있으신가요? 아래에서 편한 문의 방법을 선택해 주세요.", "WhatsApp으로 문의", "문의하기", "전화 문의", "닫기", "LINE으로 문의", "Fastwork으로 문의"],
+    "zh-hant": ["開啟聯絡方式", "有什麼可以幫您？", "有問題嗎？請選擇下方方便的聯絡方式，我們會協助您。", "透過 WhatsApp 詢問", "聯絡我們", "來電詢問", "關閉", "透過 LINE 詢問", "透過 Fastwork 詢問"],
+
+    lo: ['ເປີດຊ່ອງທາງຕິດຕໍ່','ມີຫຍັງໃຫ້ຊ່ວຍບໍ?','ມີຄຳຖາມບໍ? ເລືອກຊ່ອງທາງດ້ານລຸ່ມ ແລ້ວທີມງານຈະຊ່ວຍທ່ານ.','ສົນທະນາຜ່ານ WhatsApp','ຕິດຕໍ່ເຮົາ','ໂທຫາເຮົາ','ປິດ','ສົນທະນາຜ່ານ LINE','ສົນທະນາຜ່ານ Fastwork'],
     th: ['เปิดช่องทางสนทนา', 'สอบถามเพิ่มเติม', 'คุณลูกค้าสอบถามผ่านช่องทางด้านล่างได้เลยครับ ผมจะช่วยดูรายละเอียดให้ครับ', 'คุยผ่าน WhatsApp', 'ช่องทางติดต่อ', 'โทรสอบถาม', 'ปิด', 'คุยผ่าน LINE', 'คุยผ่าน Fastwork'],
     en: ['Open contact options', 'How can we help?', 'Have a question? Choose a contact option below and our team will help.', 'Chat on WhatsApp', 'Contact us', 'Call us', 'Close', 'Chat on LINE', 'Chat on Fastwork'],
     ar: ['فتح خيارات التواصل', 'كيف يمكننا مساعدتك؟', 'هل لديك سؤال؟ اختر وسيلة التواصل المناسبة أدناه وسيساعدك فريقنا.', 'تواصل عبر WhatsApp', 'تواصل معنا', 'اتصل بنا', 'إغلاق', 'تواصل عبر LINE', 'تواصل عبر Fastwork'],
@@ -37,7 +43,7 @@
   function currentLocale() {
     var query = new URLSearchParams(location.search);
     var path = location.pathname.split('/').filter(Boolean)[0];
-    return supported(query.get('lang')) || supported(path) || supported(document.documentElement.lang) || config.defaultLocale || allowed[0] || 'en';
+    return supported(path) || supported(query.get('lang')) || supported(document.documentElement.lang) || config.defaultLocale || allowed[0] || 'en';
   }
   function safeUrl(value) {
     if (!value || typeof value !== 'string') return null;

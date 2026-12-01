@@ -281,3 +281,11 @@ html[lang=en] .editorial-hero h1{font-family:Georgia,'Times New Roman',serif;fon
 }
 .legacy-site>header nav.desktop-site-nav[aria-label] button>span { min-inline-size:0; }
 .legacy-site>header nav.desktop-site-nav[aria-label] button>svg { flex:none; }
+
+html:lang(lo),html:lang(lo) .legacy-site,html:lang(lo) .site-header{font-family:'Noto Sans Lao',sans-serif}html:lang(lo) :is(h1,h2,h3,h4,p,a,button,label){line-height:1.7;letter-spacing:normal}
+
+html:lang(ja) .legacy-site{font-family:'Noto Sans JP',sans-serif}html:lang(ko) .legacy-site{font-family:'Noto Sans KR',sans-serif;word-break:keep-all}html:lang(zh-Hant) .legacy-site{font-family:'Noto Sans TC',sans-serif}.language-control .language-options{max-block-size:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}
+
+.why-us-card{display:flex;flex-direction:column;min-inline-size:0}.why-us-image{margin:0 0 24px}.why-us-image img{display:block;width:100%;height:auto;aspect-ratio:5/3;object-fit:cover;border-radius:12px}.why-us-image figcaption{font-size:.8rem;margin-top:8px}
+
+.legacy-site footer .border-t p{color:#4a413a}.language-control .language-options a{text-decoration:none;min-height:44px}

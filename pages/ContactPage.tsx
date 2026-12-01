@@ -1,3 +1,4 @@
+import {localeDictionary} from '../localeResources';
 
 import React from 'react';
 import { useTranslation } from 'react-i18next';
@@ -32,6 +33,8 @@ const ContactInfoItem: React.FC<{ icon: React.ElementType; labelKey: string; val
 const ContactPage: React.FC = () => {
   const { t, i18n } = useTranslation();
   const labels: Record<string, {eyebrow:string;heroAlt:string;detailAlt:string;detailTitle:string;detailText:string;caption:string}> = {
+    lo:{eyebrow:'ຄວາມສະບາຍ ເລີ່ມຈາກການສົນທະນາ',heroAlt:'ແສງອຸ່ນເທິງຕຽງສີງາຊ້າງ ແລະ ຕົວຢ່າງຜ້າເທິງໂຕະໄມ້',detailAlt:'ເຄື່ອງນອນພັບ ແລະ ສາຍວັດເທິງໂຕະໄມ້',detailTitle:'ຄຸຍເລື່ອງຂະໜາດ ເນື້ອຜ້າ ແລະ ການໃຊ້ງານ',detailText:'ແຈ້ງຂະໜາດເສື່ອນອນ ຈຳນວນ ການໃຊ້ງານ ຫຼື ລະຫັດສິນຄ້າ ເພື່ອກວດລາຍລະອຽດ ແລະ ກຽມໃບສະເໜີລາຄາ.',caption:'ພາບປະກອບບັນຍາກາດ'},
+    vi:{eyebrow:'Sự thoải mái bắt đầu từ một cuộc trò chuyện',heroAlt:'Nắng ấm trên giường màu ngà và mẫu vải trên bàn gỗ',detailAlt:'Đồ giường gấp và thước dây trên bàn gỗ',detailTitle:'Trao đổi về kích thước, vải và cách dùng',detailText:'Gửi số đo đệm, số lượng, mục đích dùng hoặc mã hàng bạn cân nhắc để chúng tôi kiểm tra và chuẩn bị báo giá phù hợp.',caption:'Ảnh minh họa không gian'},
     nl:{eyebrow:'Comfort begint met een gesprek',heroAlt:'Warm daglicht op ivoorkleurig beddengoed en stofstalen op een houten tafel',detailAlt:'Gevouwen beddengoed en een meetlint op een houten tafel',detailTitle:'Bespreek maten, stof en dagelijks gebruik',detailText:'Geef uw matrasmaten, aantallen en toepassing door, of de artikelcodes die u overweegt. Dan controleren we de details voor een passende offerte.',caption:'Sfeerbeeld'},
     fr:{eyebrow:'Le confort commence par un échange',heroAlt:'Lumière chaude sur un lit ivoire et des échantillons sur une table en bois',detailAlt:'Linge plié et mètre ruban sur une table en bois',detailTitle:'Parlons dimensions, matières et usage',detailText:'Indiquez les mesures du matelas, les quantités et votre usage, ou les références envisagées. Nous vérifierons les détails pour préparer un devis adapté.',caption:'Mise en scène illustrative'},
     th:{eyebrow:'เริ่มต้นจากความสบายที่คุณต้องการ',heroAlt:'แสงอุ่นบนเตียงสีงาช้างและตัวอย่างผ้าบนโต๊ะไม้',detailAlt:'เครื่องนอนพับและสายวัดบนโต๊ะไม้',detailTitle:'คุยเรื่องขนาด เนื้อผ้า และการใช้งาน',detailText:'บอกขนาดที่นอน จำนวนชิ้น และลักษณะการใช้งาน หรือส่งรหัสสินค้าที่สนใจ เพื่อให้เราช่วยตรวจรายละเอียดและเสนอราคาได้ตรงกับความต้องการ',caption:'ภาพบรรยากาศจำลอง'},
@@ -40,7 +43,7 @@ const ContactPage: React.FC = () => {
     ar:{eyebrow:'الراحة تبدأ بالحوار',heroAlt:'ضوء دافئ على سرير عاجي وعينات قماش على طاولة خشبية',detailAlt:'مفروشات مطوية وشريط قياس على طاولة خشبية',detailTitle:'لنتحدث عن المقاس والقماش والاستخدام',detailText:'شاركنا مقاسات المرتبة والكميات وطبيعة الاستخدام، أو رموز المنتجات التي تهمك، لنساعدك في مراجعة التفاصيل وإعداد عرض سعر مناسب.',caption:'مشهد توضيحي'},
     hi:{eyebrow:'सुकून की शुरुआत एक बातचीत से',heroAlt:'हल्की धूप में हाथीदाँत रंग का बिस्तर और लकड़ी की मेज़ पर कपड़े के नमूने',detailAlt:'लकड़ी की मेज़ पर तह किए बिस्तर के कपड़े और मापने का फीता',detailTitle:'आकार, कपड़े और उपयोग पर बात करें',detailText:'गद्दे के माप, आवश्यक संख्या और उपयोग बताएं, या पसंद आए उत्पादों के कोड भेजें, ताकि हम विवरण जाँचकर आपकी ज़रूरत के अनुसार कोटेशन तैयार कर सकें।',caption:'प्रतीकात्मक दृश्य'}
   };
-  const c=labels[i18n.language]||labels.en;
+  const c=localeDictionary(i18n.language)._site?.ui?.contact||labels[i18n.language]||labels.en;
   return (
     <div className="contact-editorial">
       <div className="contact-welcome">

@@ -8,6 +8,16 @@ export interface LocalizedString {
   hi: string;
   nl: string;
   fr: string;
+  lo: string;
+  vi: string;
+  de: string;
+  ja: string;
+  ko: string;
+  id: string;
+  ms: string;
+  es: string;
+  "zh-hant": string;
+
 }
 
 export interface Product {

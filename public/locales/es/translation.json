@@ -1,0 +1,1405 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "bedding": "Ropa de cama y más",
+    "towels": "Toallas de hotel",
+    "learn": "Información técnica",
+    "shopItems": {
+      "collections": "Colecciones principales",
+      "gallery": "Catálogo principal",
+      "whiteSheets": "Sábanas blancas",
+      "premiumColors": "Colores prémium",
+      "beddingSets": "Juegos de cama completos"
+    },
+    "learnItems": {
+      "materials": "Información sobre tejidos",
+      "whatIsTencel": "¿Qué es Tencel™?",
+      "sizes": "Medidas disponibles",
+      "blog": "Blog"
+    },
+    "hotelB2B": "Para hoteles y empresas (B2B)",
+    "shippingWarranty": "Envíos y garantía",
+    "contact": "Contacto",
+    "openMenu": "Abrir menú principal",
+    "closeMenu": "Cerrar menú",
+    "mainNavigation": "Navegación principal",
+    "mobileNavigation": "Menú",
+    "languageSwitcher": "Selector de idioma",
+    "blog": "El diario de la ropa de cama",
+    "collections": "Colecciones",
+    "languageError": "No se ha podido cargar el idioma. Inténtelo de nuevo o abra el enlace en otra pestaña."
+  },
+  "footer": {
+    "companyName": "Slumba ZEN",
+    "companyNameRich": "Slumba ZEN",
+    "contactUs": "Contacto",
+    "allRightsReserved": "Todos los derechos reservados",
+    "sitemapLinks": {
+      "collections": "Colecciones",
+      "materials": "Materiales",
+      "hotels": "Para hoteles y empresas B2B",
+      "gallery": "Galería",
+      "delivery": "Envíos y garantía",
+      "contact": "Contacto"
+    },
+    "exploreTitle": "Explorar",
+    "aboutUsSnippet": "Textiles elegidos con cuidado para dormitorios tranquilos y espacios acogedores para sus huéspedes. Explore el catálogo y consulte los detalles que le importan.",
+    "followOnFacebook": "Síganos en Facebook",
+    "followOnInstagram": "Síganos en Instagram",
+    "followOnTikTok": "Síganos en TikTok",
+    "followOnYouTube": "Síganos en YouTube",
+    "followOnTwitter": "Síganos en Twitter",
+    "followOnLinkedIn": "Síganos en LinkedIn",
+    "followOnPinterest": "Síganos en Pinterest"
+  },
+  "galleryPage": {
+    "title": "Galería de productos",
+    "description": "Explore texturas, colores e ideas para vestir la cama y compare las medidas y los detalles de los artículos del catálogo que le interesen.",
+    "filterTitle": "Filtre según sus necesidades",
+    "filterProductType": "Tipo de producto:",
+    "filterFabric": "Tipo de tejido:",
+    "filterSize": "Medida:",
+    "filterTC": "Número de hilos:",
+    "filterPrice": "Intervalo de precios (THB):",
+    "productTypes": {
+      "all": "Todos los tipos",
+      "fittedSheet": "Sábana bajera ajustable",
+      "flatSheet": "Sábana encimera",
+      "duvetCover": "Funda nórdica",
+      "pillowCase": "Funda de almohada",
+      "bolsterCase": "Funda de almohada cilíndrica",
+      "beddingSet": "Juego de cama",
+      "towel": "Toalla",
+      "title": "Tipo de producto"
+    },
+    "fabricTypes": {
+      "all": "Todos los tejidos",
+      "softTex": "Soft-Tex",
+      "cotton100": "Algodón 100 %",
+      "cottonAntiDust": "Algodón",
+      "cvc50": "CVC 50/50",
+      "cvc60": "CVC 60/40",
+      "cottonTowel": "Toalla de algodón",
+      "title": "Material"
+    },
+    "sizes": {
+      "all": "Todas las medidas",
+      "s35_10": "3.5 ft (10\" de altura)",
+      "q50_10": "5 ft (10\" de altura)",
+      "k60_12": "6 ft (12\" de altura)",
+      "flat_s35": "72\"x110\" (para 3.5 ft)",
+      "flat_q50": "90\"x110\" (para 5 ft)",
+      "flat_k60": "110\"x110\" (para 6 ft)",
+      "duvet_s35": "70\"x90\" (para 3.5 ft)",
+      "duvet_q50": "90\"x90\" (para 5 ft)",
+      "duvet_k60": "100\"x90\" (para 6 ft)",
+      "pillow_std": "Funda de almohada estándar",
+      "bolster_14x44": "14″ x 44″",
+      "bolster_27x40": "27″ x 40″",
+      "towel_std": "27\" x 54\"",
+      "towel_large": "30\" x 60\"",
+      "title": "Medida"
+    },
+    "tcRanges": {
+      "all": "Todos los niveles",
+      "low": "400",
+      "medium": "500",
+      "high": "600+",
+      "title": "Número de hilos"
+    },
+    "resultsInfoPaginated": "Se muestran {{count}} de {{total}} artículos (página {{currentPage}} de {{totalPages}})",
+    "noResults": {
+      "title": "No hay artículos que coincidan",
+      "description": "Pruebe a cambiar los filtros.",
+      "button": "Restablecer filtros"
+    },
+    "noProductsFound": "No se han encontrado productos",
+    "noProductsSuggestion": "Pruebe a ajustar los filtros de búsqueda.",
+    "clearFilters": "Borrar filtros",
+    "prevPage": "Anterior",
+    "nextPage": "Siguiente",
+    "paginationLabel": "Paginación de resultados",
+    "paginationNav": "Página {{currentPage}} de {{totalPages}}",
+    "filtersTitle": "Filtros",
+    "resetFilters": "Restablecer filtros",
+    "resultsFound": "{{count}} artículos",
+    "priceRange": {
+      "title": "Precio"
+    }
+  },
+  "beddingSetCard": {
+    "specFabric": "Tejido",
+    "specTC": "Número de hilos",
+    "specWeight": "Peso",
+    "specSize": "Medida",
+    "productType": "Tipo",
+    "specPattern": "Diseño",
+    "contactToOrder": "Consultar para pedir",
+    "showMore": "Leer más",
+    "showLess": "Mostrar menos"
+  },
+  "product": {
+    "tcUnitFormat": "{{count}} hilos por pulgada cuadrada",
+    "weightUnitFormat": "{{count}} lbs por docena",
+    "per_dozen": "docena"
+  },
+  "deliveryWarrantyPage": {
+    "mainTitle": "Política de envíos y garantía",
+    "shippingPolicyTitle": "📦 Política de envíos",
+    "domesticShippingTitle": "🚚 Envíos nacionales (Tailandia)",
+    "domesticTimeTitle": "Plazo de entrega",
+    "domesticTimeDesc": "Confirme en el presupuesto el plazo de entrega estimado para los artículos, las cantidades y el destino.",
+    "domesticServicesTitle": "Servicios de transporte",
+    "domesticServicesDesc": "Confirme el transportista y el método de pago aceptado antes de realizar el pedido.",
+    "domesticFreeShippingTitle": "Envío gratuito",
+    "domesticFreeShippingDesc": "Consulte los gastos de envío y si su pedido puede optar al envío gratuito antes de pagar.",
+    "domesticPackagingTitle": "Embalaje",
+    "domesticPackagingDesc": "Confirme que el embalaje sea adecuado para los artículos y el destino. Las imágenes editoriales no muestran el embalaje real de la tienda.",
+    "internationalShippingTitle": "✈️ Envíos internacionales",
+    "internationalCountriesTitle": "Países de destino",
+    "internationalCountriesDesc": "Indique el país, la ciudad y el código postal para que podamos comprobar la disponibilidad del servicio y las restricciones.",
+    "internationalCompaniesTitle": "Empresas de transporte",
+    "internationalCompaniesDesc": "Confirme en el presupuesto el transportista, el método de seguimiento y quién se encarga de los trámites en destino.",
+    "internationalCostTitle": "Gastos de envío",
+    "internationalCostDesc": "Solicite el total desglosado de productos, envío, impuestos y otros cargos aplicables antes de pagar.",
+    "internationalDocsTitle": "Documentación de envío",
+    "internationalDocsDesc": "Indique los documentos necesarios y los datos del importador para que podamos confirmar la documentación disponible.",
+    "warrantyPolicyTitle": "✅ Política de garantía y devoluciones",
+    "returnExchangePolicyTitle": "Política de cambios y devoluciones",
+    "returnPeriodTitle": "Plazo para solicitar un cambio o una devolución",
+    "returnPeriodDesc": "Confirme el plazo de notificación aplicable al pedido en el presupuesto o en las condiciones escritas.",
+    "returnConditionsTitle": "Condiciones de cambios y devoluciones",
+    "returnCondition1": "Documente el estado del artículo cuando lo reciba.",
+    "returnCondition2": "Consulte antes de lavar o usar el artículo mientras se revisa la incidencia.",
+    "returnCondition3": "Conserve el embalaje, las etiquetas y los datos del pedido para su evaluación.",
+    "returnReasonTitle": "Nota",
+    "returnReasonDesc": "Comunique la incidencia con la referencia del pedido y fotografías para que podamos revisar las condiciones aplicables.",
+    "returnProcessTitle": "Proceso de cambio o devolución",
+    "returnProcessStep1": "Contacte con nuestro equipo, describa la incidencia y adjunte fotografías claras del producto.",
+    "returnProcessStep2": "Espere a que nuestro equipo revise el producto y le comunique el resultado.",
+    "returnProcessStep3": "Confirme por escrito la evaluación, quién asume el transporte de devolución y el método y plazo de reembolso.",
+    "careInstructionsTitle": "🧼 Instrucciones de cuidado",
+    "careWashTitle": "Lavado",
+    "careWashDesc": "Utilice el programa y la temperatura de lavado indicados en la etiqueta de cuidado del artículo.",
+    "careBleachTitle": "Blanqueadores",
+    "careBleachDesc": "Utilice blanqueadores solo si la etiqueta lo permite y no improvise mezclas de productos químicos.",
+    "careDryTitle": "Secado",
+    "careDryDesc": "Seque según la etiqueta de cuidado y evite guardar los textiles húmedos.",
+    "careIronTitle": "Planchado",
+    "careIronDesc": "Compruebe el símbolo de planchado y la temperatura adecuada para la composición del tejido.",
+    "moreQuestionsTitle": "📲 ¿Tiene más preguntas?",
+    "moreQuestionsDesc": "Llame al +66 81 851 9922 para consultar su pedido.",
+    "commitmentText": "🌟 Nuestro objetivo es ayudarle a elegir textiles adecuados y atender sus consultas después de la compra."
+  },
+  "contactPage": {
+    "mainTitle": "Contacte con Slumba ZEN",
+    "subtitle": "Estamos a su disposición. Si tiene preguntas sobre nuestros productos, necesita un presupuesto B2B o desea visitar nuestra sala de exposición, nuestro equipo puede atenderle.",
+    "detailsTitle": "Datos de contacto y ubicación",
+    "legalNameEntity": "Slumba ZEN",
+    "addressLabel": "Dirección",
+    "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Silom District, Bangrak, Bangkok 10500 THAILAND",
+    "structuredAddress": {
+      "streetAddress": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road",
+      "addressLocality": "Bangrak",
+      "addressRegion": "Bangkok",
+      "postalCode": "10500",
+      "addressCountry": "TH"
+    },
+    "phoneWhatsAppLabel": "Teléfono / WhatsApp",
+    "phone1": "+66 81 851 9922",
+    "lineLabel": "ID de LINE",
+    "lineId": "kris.bkk",
+    "emailLabel": "Correo electrónico",
+    "emailValue": "info@slumbazen.com",
+    "hoursLabel": "Horario de atención",
+    "hoursValue": "Lunes a sábado: 8:00–21:00. Domingo: 9:00–18:00.",
+    "mapTitle": "Encuéntrenos aquí",
+    "mapAriaLabel": "Ver nuestra ubicación en Google Maps",
+    "callLabel": "Llamar"
+  },
+  "homePage": {
+    "missionQuote": "Ropa de cama y toallas para el hogar y la hostelería",
+    "missionExplanation": "Explore sábanas bajeras ajustables, fundas de almohada, fundas nórdicas y toallas por medidas y especificaciones. Compare los artículos del catálogo y envíe a SlumbaZEN los detalles para solicitar un presupuesto.",
+    "hero": {
+      "title": "Ropa de cama elegida para una estancia más tranquila",
+      "subtitle": "Textiles elegidos con cuidado para dormitorios tranquilos y espacios acogedores para sus huéspedes. Explore el catálogo y consulte los detalles que le importan.",
+      "ctaButton": "Explorar todas las colecciones"
+    },
+    "visualShowcase": {
+      "alt1": "Juego de cama blanco colocado cuidadosamente sobre una cama",
+      "alt2": "Ropa de cama gris en un dormitorio moderno",
+      "alt3": "Primer plano de sábanas beige que muestra la textura del tejido",
+      "alt4": "Dormitorio moderno con ropa de cama azul de estilo hotelero",
+      "alt5": "Cama decorada con una manta de textura mullida",
+      "alt6": "Dormitorio minimalista con ropa de cama en tonos blancos y grises",
+      "alt7": "Primer plano de una cama con varias capas de textiles",
+      "alt8": "Ropa de cama blanca decorativa en una habitación luminosa y aireada",
+      "alt9": "Primer plano de la textura de un tejido de estilo hotelero",
+      "alt10": "Cama cuidadosamente preparada con varias almohadas mullidas"
+    },
+    "brandStory": {
+      "mainTitle": "El arte de descansar… en su propio hogar",
+      "intro_p1": "Slumba ZEN nace de una idea sencilla: el sueño reparador es esencial para una vida equilibrada. Unimos «Slumber» y «Zen» para crear un refugio en su propio dormitorio.",
+      "intro_p2": "Empiece por las medidas y el acabado que necesita. Explore sábanas blancas lisas o a rayas, piezas individuales y toallas; envíe una consulta detallada cuando lo desee.",
+      "quality_title": "La calidad empieza en cada fibra",
+      "quality_intro": "El algodón es una fibra; liso y a rayas describen el aspecto del tejido. CVC es una categoría de mezclas, por lo que debe comprobar la proporción exacta de algodón y poliéster de cada artículo. «Soft-Tex» es un nombre de catálogo y no determina la composición de las fibras. Compare productos equivalentes utilizando la ficha del proveedor y, cuando esté disponible, una muestra física.",
+      "quality_point1": "Compare el tacto y la transpirabilidad con una muestra de tejido.",
+      "quality_point2": "Adapte el cuidado al tejido y al uso previsto.",
+      "quality_point3": "Compruebe las medidas, las costuras y los detalles del artículo antes de pedirlo."
+    },
+    "whyUs": {
+      "mainTitle": "★ ¿Por qué elegir Slumba ZEN?",
+      "subTitle": "Textiles elegidos con cuidado para dormitorios tranquilos y espacios acogedores para sus huéspedes. Explore el catálogo y consulte los detalles que le importan.",
+      "item1": {
+        "title": "1. Conocer el algodón",
+        "description": "El algodón es una fibra; liso y a rayas describen el aspecto del tejido. CVC es una categoría de mezclas, por lo que debe comprobar la proporción exacta de algodón y poliéster de cada artículo. «Soft-Tex» es un nombre de catálogo y no determina la composición de las fibras. Compare productos equivalentes utilizando la ficha del proveedor y, cuando esté disponible, una muestra física.",
+        "linkText": "Más información sobre el algodón",
+        "image": {
+          "title": "Ropa de cama de algodón en una habitación de hotel",
+          "alt": "Ropa de cama blanca de hotel con acabado mate de aspecto algodonoso, vista en diagonal desde los pies de la cama",
+          "description": "Escena ilustrativa de una habitación de hotel con ropa de cama mate, arrugas naturales y una esquina remetida. Confirme la composición real de las fibras y la estructura de cada producto."
+        }
+      },
+      "item2": {
+        "title": "2. Tencel™ Lyocell: conocer su tacto",
+        "description": "TENCEL™ es la marca de fibras celulósicas de Lenzing, entre ellas Lyocell y Modal. El nombre de la fibra por sí solo no identifica la mezcla, la estructura ni los cuidados de un tejido terminado. Consulte la composición exacta y la documentación del producto antes de elegir su ropa de cama. La información general sobre fibras no confirma un producto ni una certificación de SlumbaZEN.",
+        "linkText": "¿Qué es Tencel™?",
+        "image": {
+          "title": "Caída de aspecto Lyocell en una habitación de hotel",
+          "alt": "Ropa de cama clara con caída suave sobre una cama de hotel junto a una ventana luminosa",
+          "description": "Escena ilustrativa de una habitación de hotel para la guía de Lyocell. La caída suave no demuestra contenido de fibras TENCEL™ ni certificación del producto."
+        }
+      },
+      "item3": {
+        "title": "3. Comparar Soft-Tex y CVC",
+        "description": "El algodón es una fibra; liso y a rayas describen el aspecto del tejido. CVC es una categoría de mezclas, por lo que debe comprobar la proporción exacta de algodón y poliéster de cada artículo. «Soft-Tex» es un nombre de catálogo y no determina la composición de las fibras. Compare productos equivalentes utilizando la ficha del proveedor y, cuando esté disponible, una muestra física.",
+        "linkText": "Explorar Soft-Tex y CVC",
+        "image": {
+          "title": "Opciones de tejido hotelero liso y a rayas",
+          "alt": "Sábana blanca lisa doblada sobre ropa de cama de rayas finas en una habitación de hotel con luz cálida",
+          "description": "Escena ilustrativa de una habitación de hotel para comparar las opciones de tejido del catálogo. El aspecto por sí solo no determina la composición de Soft-Tex ni de una mezcla CVC."
+        }
+      },
+      "item4": {
+        "title": "4. Especificaciones claras e información fiable",
+        "description": "El número de hilos se basa en el recuento de los hilos de urdimbre y trama en una longitud determinada. Debe especificar el método de recuento y la unidad. Las bases de medición distintas no se pueden comparar simplemente cambiando una cifra. Solicite la especificación original del proveedor para el artículo que le interese.",
+        "linkText": "Comprender la calidad de los tejidos",
+        "image": {
+          "title": "Revisión de los detalles de la ropa de cama hotelera",
+          "alt": "Personal de limpieza de hotel revisando el dobladillo y las costuras de una funda de almohada blanca junto a la cama",
+          "description": "Escena ilustrativa de una habitación de hotel con una revisión práctica de costuras y acabados. Utilice la ficha del producto y el método de recuento del proveedor para comparar la calidad del tejido."
+        }
+      },
+      "ctaButton": "Ver todos los detalles de los tejidos",
+      "imageCaption": "Escena ilustrativa de hotel"
+    },
+    "problems": {
+      "mainTitle": "Elija pensando en el confort y el uso práctico",
+      "item1": {
+        "problem": "Tejido áspero que molesta",
+        "solution": "Toque una muestra y compruebe la composición del artículo que le interese."
+      },
+      "item2": {
+        "problem": "Noches calurosas, sofocantes y con sudor",
+        "solution": "Valore conjuntamente la fibra, la estructura, el peso del tejido y las condiciones de la habitación."
+      },
+      "item3": {
+        "problem": "Sábanas que se salen",
+        "solution": "Mida el ancho, el largo y la altura total del colchón, incluido cualquier sobrecolchón. Compare las tres medidas con las de la sábana bajera ajustable concreta. Las indicaciones actuales del catálogo incluyen alturas de 10 y 12 pulgadas; no existe un ajuste universal para 14 pulgadas. Las fundas de almohada, de almohada cilíndrica y nórdicas requieren sus propias medidas."
+      },
+      "item4": {
+        "problem": "Colores que se apagan pronto",
+        "solution": "Compruebe los colores disponibles y la etiqueta de cuidado antes de pedir."
+      }
+    },
+    "discoverWorld": {
+      "mainTitle": "Descubra el mundo de Slumba ZEN",
+      "item1": {
+        "title": "Nuestros tipos de tejido",
+        "description": "Conozca el algodón, Tencel™ y otras opciones.",
+        "buttonText": "Ver información sobre tejidos"
+      },
+      "item2": {
+        "title": "Galería de inspiración",
+        "description": "Explore imágenes de ropa de cama y detalles del catálogo.",
+        "buttonText": "Explorar la galería"
+      },
+      "item3": {
+        "title": "Para empresas B2B",
+        "description": "Opciones de ropa de cama para hoteles y empresas.",
+        "buttonText": "Ver opciones B2B"
+      },
+      "item4": {
+        "title": "Contacto",
+        "description": "Comparta sus necesidades y las referencias de los productos que está considerando.",
+        "buttonText": "Enviar una consulta"
+      }
+    },
+    "consultation": {
+      "title": "Consulte sus necesidades de ropa de cama",
+      "description": "Describa su establecimiento, el número de habitaciones, las cantidades de cada pieza, las medidas de las camas, el tejido preferido y el destino de entrega. Elija a continuación una solicitud de presupuesto o una consulta sobre muestras. Debemos confirmar la disponibilidad, las cantidades mínimas, las condiciones de las muestras y los plazos de entrega antes de asumir cualquier compromiso.",
+      "ctaButton1": "Solicitar un presupuesto",
+      "ctaButton2": "Explorar productos"
+    }
+  },
+  "collectionsPage": {
+    "mainTitle": "Elija por categoría de producto",
+    "mainDescription": "Explore ropa de cama blanca, piezas individuales, ideas para preparar juegos de cama y textiles de baño. Elija una categoría para ver sus detalles y opciones de consulta.",
+    "categoryWhite": {
+      "title": "Sábanas blancas",
+      "description": "Una elegancia clásica que aporta una sensación de limpieza, confort y serenidad.",
+      "buttonText": "Ver sábanas blancas"
+    },
+    "categoryColors": {
+      "title": "Consultas sobre colores",
+      "description": "El catálogo actual incluye productos blancos. Indíquenos el color, las medidas y la cantidad que prefiere para que podamos comprobar si hay alguna opción adecuada. Esta consulta no confirma que el color esté disponible ni que pueda fabricarse por encargo.",
+      "buttonText": "Preparar una consulta"
+    },
+    "categorySets": {
+      "title": "Juegos de cama completos",
+      "description": "Elija cada pieza que necesite: sábana bajera ajustable, fundas de almohada y, si lo desea, una funda nórdica aparte. Antes de realizar el pedido, solicite confirmación por escrito de todas las piezas incluidas, sus medidas y el precio total. La funda nórdica no incluye el relleno.",
+      "buttonText": "Ver detalles"
+    },
+    "cta": {
+      "title": "¿Aún tiene dudas? Conozca nuestros tejidos",
+      "description": "Conozca las propiedades de cada tejido para elegir con más información.",
+      "button": "Ir a la guía de tejidos"
+    }
+  },
+  "materialsPage": {
+    "mainTitle": "Guía de tejidos para ropa de cama",
+    "mainDescription": "Distinga el tipo de fibra, el aspecto y el número de hilos. Conozca el algodón, el CVC y el nombre de catálogo Soft-Tex, junto con las especificaciones que debe consultar antes de elegir.",
+    "qualityVsPrice": {
+      "title": "Compare tejidos con especificaciones claras",
+      "p1": "El algodón es una fibra; liso y a rayas describen el aspecto del tejido. CVC es una categoría de mezclas, por lo que debe comprobar la proporción exacta de algodón y poliéster de cada artículo. «Soft-Tex» es un nombre de catálogo y no determina la composición de las fibras. Compare productos equivalentes utilizando la ficha del proveedor y, cuando esté disponible, una muestra física.",
+      "p2": "El número de hilos se basa en el recuento de los hilos de urdimbre y trama en una longitud determinada. Debe especificar el método de recuento y la unidad. Las bases de medición distintas no se pueden comparar simplemente cambiando una cifra. Solicite la especificación original del proveedor para el artículo que le interese.",
+      "p3": "No compare directamente recuentos expresados con unidades o métodos diferentes. Solicite la especificación original del proveedor antes de sacar conclusiones.",
+      "p4": "Las certificaciones deben estar respaldadas por documentos del artículo concreto. La información general sobre fibras no certifica un producto de SlumbaZEN.",
+      "p5": "Mida el ancho, el largo y la altura total del colchón, incluido cualquier sobrecolchón. Compare las tres medidas con las de la sábana bajera ajustable concreta. Las indicaciones actuales del catálogo incluyen alturas de 10 y 12 pulgadas; no existe un ajuste universal para 14 pulgadas. Las fundas de almohada, de almohada cilíndrica y nórdicas requieren sus propias medidas.",
+      "p6": "Compare el precio junto con el uso, el lavado y la reposición a lo largo del tiempo."
+    },
+    "cotton": {
+      "title": "Algodón: conocer el tejido",
+      "intro": "El algodón es una fibra natural. El comportamiento del tejido terminado depende de la calidad de la fibra, el hilo, la estructura y el acabado. Confirme la composición y la estructura de cada artículo.",
+      "advantagesTitle": "Qué comparar al elegir algodón",
+      "advantage1": "Compare la transpirabilidad con una muestra del tejido acabado, teniendo en cuenta la mezcla, el ligamento y las condiciones de la habitación.",
+      "advantage2": "Compruebe la composición de las fibras sin basarse únicamente en un nombre comercial.",
+      "advantage3": "Compruebe el margen de encogimiento y la etiqueta de cuidado del artículo.",
+      "advantage4": "Toque una muestra para elegir la textura y la comodidad que prefiera.",
+      "cta": "Explorar artículos de algodón"
+    },
+    "softTex": {
+      "title": "Soft-Tex — compare el tacto y los cuidados",
+      "description": "El algodón es una fibra; liso y a rayas describen el aspecto del tejido. CVC es una categoría de mezclas, por lo que debe comprobar la proporción exacta de algodón y poliéster de cada artículo. «Soft-Tex» es un nombre de catálogo y no determina la composición de las fibras. Compare productos equivalentes utilizando la ficha del proveedor y, cuando esté disponible, una muestra física.",
+      "advantagesTitle": "Qué evaluar en una muestra de Soft-Tex",
+      "advantage1": "Examine una muestra para valorar si tiene la suavidad que prefiere.",
+      "advantage2": "Consulte el proceso de lavado y las necesidades de planchado del artículo.",
+      "advantage3": "Compruebe el comportamiento durante el secado con su sistema de lavandería.",
+      "advantage4": "Compare conjuntamente los costes de compra, cuidado y reposición."
+    },
+    "cvc": {
+      "title": "CVC: valorar el confort y la durabilidad",
+      "description": "El algodón es una fibra; liso y a rayas describen el aspecto del tejido. CVC es una categoría de mezclas, por lo que debe comprobar la proporción exacta de algodón y poliéster de cada artículo. «Soft-Tex» es un nombre de catálogo y no determina la composición de las fibras. Compare productos equivalentes utilizando la ficha del proveedor y, cuando esté disponible, una muestra física.",
+      "advantagesTitle": "Qué comprobar sobre CVC:",
+      "advantage1": "Confirme las proporciones de la mezcla del artículo elegido.",
+      "advantage2": "Compare las arrugas, el lavado y el secado con una muestra.",
+      "advantage3": "Compruebe la etiqueta de cuidado y la información disponible sobre solidez del color.",
+      "advantage4": "Valore su idoneidad para lavados frecuentes y el presupuesto de reposición."
+    },
+    "tencel": {
+      "title": "TENCEL™ Lyocell — tacto y caída",
+      "description": "TENCEL™ es la marca de fibras celulósicas de Lenzing, entre ellas Lyocell y Modal. El nombre de la fibra por sí solo no identifica la mezcla, la estructura ni los cuidados de un tejido terminado. Consulte la composición exacta y la documentación del producto antes de elegir su ropa de cama. La información general sobre fibras no confirma un producto ni una certificación de SlumbaZEN.",
+      "advantage1": "Compare la lisura, la suavidad y la caída en una muestra del tejido acabado.",
+      "advantage2": "Valore la transpirabilidad y la comodidad frente a la humedad junto con la mezcla, el ligamento y las condiciones de la habitación.",
+      "advantage3": "Solicite pruebas antes de dar por hecho que el tejido terminado tiene propiedades antibacterianas.",
+      "advantage4": "El confort sobre la piel varía; examine una muestra antes de elegir.",
+      "cta": "Conocer TENCEL™"
+    },
+    "misconceptions": {
+      "title": "Ideas frecuentes sobre la ropa de cama",
+      "item1": {
+        "title": "«¿Más hilos significa siempre mejor calidad?»",
+        "content": "No siempre. La calidad del tejido también depende de otros factores:",
+        "point1": "La longitud y la calidad de la fibra importan, pero la etiqueta de algodón de fibra larga por sí sola no garantiza la calidad del tejido acabado.",
+        "point2": "El número de hilos se basa en el recuento de los hilos de urdimbre y trama en una longitud determinada. Debe especificar el método de recuento y la unidad. Las bases de medición distintas no se pueden comparar simplemente cambiando una cifra. Solicite la especificación original del proveedor para el artículo que le interese."
+      },
+      "item2": {
+        "title": "«¿Tencel es seda artificial?»",
+        "content": "TENCEL™ es la marca de fibras celulósicas de Lenzing, entre ellas Lyocell y Modal. El nombre de la fibra por sí solo no identifica la mezcla, la estructura ni los cuidados de un tejido terminado. Consulte la composición exacta y la documentación del producto antes de elegir su ropa de cama. La información general sobre fibras no confirma un producto ni una certificación de SlumbaZEN."
+      },
+      "item3": {
+        "title": "«¿Las sábanas blancas se manchan más y son difíciles de cuidar?»",
+        "content": "El blanco tiene varios aspectos prácticos:",
+        "point1": "Las marcas se ven con más facilidad en el tejido blanco, pero el color por sí solo no garantiza la higiene. El lavado y el almacenamiento siguen siendo importantes.",
+        "point2": "Utilice blanqueadores solo cuando lo permitan la etiqueta de cuidado y el proveedor."
+      }
+    },
+    "shopTips": {
+      "title": "✨ Consejos de nuestra tienda para elegir ropa de cama ✨",
+      "tip1": {
+        "segment1": "No valore un tejido solo por su fotografía o su número de hilos. Si tiene dudas, ",
+        "link": "consulte con nuestro equipo",
+        "segment2": " sobre el tejido y su grosor antes de decidir, especialmente en pedidos grandes."
+      },
+      "tip2": "Compare la calidad de la fibra y la construcción del tejido, y evalúe una muestra lavada para observar bolitas, pelusa suelta y comodidad. Solicite información de ensayos del producto cuando esté disponible.",
+      "tip3": "El satén suele tener una superficie lisa y ligeramente brillante; el percal suele ofrecer un tacto más fresco y firme. Compare el tejido acabado, incluida su mezcla y acabado, para elegir el tacto que prefiera.",
+      "tip4": "Pregunte cómo se cuentan los hilos retorcidos, ya que los métodos pueden dar cifras distintas. Valore la calidad de la fibra, el ligamento y el tacto junto con el número de hilos.",
+      "tip5": "Tenga en cuenta la altura total de su colchón. Elija una sábana bajera ajustable cuya altura especificada sea adecuada y confirme el ancho y el largo para conseguir un buen ajuste."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "item1": {
+        "q": "¿En qué se diferencian las sábanas de hotel de las domésticas?",
+        "a": "Para un hotel conviene considerar los lavados repetidos, la uniformidad de medidas, el almacenamiento y el presupuesto de reposición. Compruebe el comportamiento real con muestras y documentación del producto."
+      },
+      "item2": {
+        "q": "¿Qué tipo de algodón es mejor para hoteles?",
+        "a": "Elija según la ficha del tejido terminado, una muestra, la etiqueta de cuidado y su proceso de lavandería. El origen del algodón o la indicación de hilo peinado por sí solos no demuestran durabilidad ni resistencia a las bolitas. Solicite ensayos del producto concreto antes de comparar prestaciones."
+      },
+      "item3": {
+        "q": "¿Hay sábanas que no necesiten plancha?",
+        "a": "Las arrugas dependen de la composición, la estructura y el acabado, no solo del nombre de la fibra. Solicite las instrucciones de cuidado del artículo concreto."
+      },
+      "item4": {
+        "q": "¿Cómo se cuidan los distintos tipos de sábanas?",
+        "a": "Como orientación general, lave con agua fría o templada (hasta 40°C), centrifugado suave y secado a la sombra o a baja temperatura. Evite los blanqueadores con cloro en tejidos de color. Dé prioridad a las instrucciones de la etiqueta del producto o consúltenos."
+      }
+    }
+  },
+  "whatIsTencelPage": {
+    "mainTitle": "Conocer TENCEL™",
+    "mainDescription": "TENCEL™ es la marca de fibras celulósicas de Lenzing, entre ellas Lyocell y Modal. El nombre de la fibra por sí solo no identifica la mezcla, la estructura ni los cuidados de un tejido terminado. Consulte la composición exacta y la documentación del producto antes de elegir su ropa de cama. La información general sobre fibras no confirma un producto ni una certificación de SlumbaZEN.",
+    "introSection": {
+      "title": "¿Qué es Tencel™ y qué lo caracteriza?"
+    },
+    "whatIsIt": {
+      "intro": "Tencel™ es la marca de fibras Lyocell y Modal producidas por la empresa austriaca Lenzing AG. Estos son algunos aspectos de su origen y producción:",
+      "point1": "Son fibras celulósicas obtenidas a partir de pulpa de madera. Compruebe el tipo de fibra y la documentación del fabricante.",
+      "point2": "Lenzing describe la producción de TENCEL™ Lyocell como un proceso de circuito cerrado. Esta información sobre la fibra no demuestra el origen ni la certificación de todos los productos terminados.",
+      "point3": "La composición, la estructura y el acabado influyen en el tejido terminado, por lo que debe consultar la información de cada artículo."
+    },
+    "featuresTitle": "Aspectos del tejido Tencel™ que conviene conocer",
+    "features": {
+      "item1": {
+        "title": "Tacto de la superficie y caída",
+        "description": "Toque una muestra del tejido acabado para valorar su lisura, suavidad y caída. Compare la sensación sobre su piel antes de elegir."
+      },
+      "item2": {
+        "title": "Transpirabilidad y comodidad",
+        "description": "Las fibras celulósicas interactúan con la humedad, mientras que el confort de uso también depende de la composición, la estructura y las condiciones de la habitación."
+      },
+      "item3": {
+        "title": "Cuidado e higiene",
+        "description": "No dé por hecho que el producto tiene propiedades antibacterianas o antiácaros sin ensayos específicos. Siga la etiqueta de cuidado para el lavado y el almacenamiento."
+      },
+      "item4": {
+        "title": "Valore la comodidad sobre su piel con una muestra",
+        "description": "El confort sobre la piel varía según la persona y el tejido. Examine una muestra y confirme la composición antes de elegir."
+      },
+      "item5": {
+        "title": "Color y cuidado del tejido terminado",
+        "description": "Compruebe los colores realmente disponibles, las instrucciones de lavado y la información sobre solidez del color del artículo terminado, sin deducirlos del nombre de la fibra."
+      }
+    },
+    "care": {
+      "title": "Cómo cuidar su tejido Tencel™",
+      "intro": "Para cuidar el aspecto y las propiedades de su tejido Tencel™:",
+      "item1": "Lave con la temperatura y el programa permitidos por la etiqueta de cuidado; evite el roce innecesario.",
+      "item2": "Utilice un detergente adecuado para el tejido; use blanqueadores solo si la etiqueta lo permite.",
+      "item3": "Seque al aire o en secadora según la etiqueta y deje secar por completo antes de guardar.",
+      "item4": "Confirme la temperatura y el método de planchado; no suponga que un mismo ajuste sirve para todas las mezclas."
+    }
+  },
+  "hotelsPage": {
+    "mainTitle": "Ropa de cama para hoteles y empresas B2B",
+    "mainDescription": "Describa su establecimiento, el número de habitaciones, las cantidades de cada pieza, las medidas de las camas, el tejido preferido y el destino de entrega. Elija a continuación una solicitud de presupuesto o una consulta sobre muestras. Debemos confirmar la disponibilidad, las cantidades mínimas, las condiciones de las muestras y los plazos de entrega antes de asumir cualquier compromiso.",
+    "whyChooseUs": {
+      "title": "Planifique la ropa de cama de su alojamiento",
+      "slideshowAlt": "Galería B2B: escenas de hoteles de lujo",
+      "card1": {
+        "title": "Uso y lavandería",
+        "content": "Describa el uso previsto y su sistema de lavandería para comparar los tejidos adecuados y sus requisitos de cuidado."
+      },
+      "card2": {
+        "title": "✓ Opciones para comparar",
+        "content": "El algodón es una fibra; liso y a rayas describen el aspecto del tejido. CVC es una categoría de mezclas, por lo que debe comprobar la proporción exacta de algodón y poliéster de cada artículo. «Soft-Tex» es un nombre de catálogo y no determina la composición de las fibras. Compare productos equivalentes utilizando la ficha del proveedor y, cuando esté disponible, una muestra física.",
+        "link": "Ver todos los tipos de tejido"
+      },
+      "card3": {
+        "title": "Un presupuesto desglosado",
+        "content": "Confirme la referencia SKU, la cantidad, la unidad de precio, el envío y los impuestos aplicables antes de pagar."
+      },
+      "card4": {
+        "title": "Medidas y necesidades del proyecto",
+        "content": "Envíe sus requisitos de medidas, colores o bordado para que podamos comprobar su viabilidad. Una consulta no confirma un servicio ni una capacidad de producción."
+      },
+      "card5": {
+        "title": "✓ Consultas para su proyecto",
+        "content": "Describa su establecimiento, el número de habitaciones, las cantidades de cada pieza, las medidas de las camas, el tejido preferido y el destino de entrega. Elija a continuación una solicitud de presupuesto o una consulta sobre muestras. Debemos confirmar la disponibilidad, las cantidades mínimas, las condiciones de las muestras y los plazos de entrega antes de asumir cualquier compromiso."
+      },
+      "card6": {
+        "title": "Consulte sobre muestras de tejido",
+        "content": "Pregunte por la disponibilidad, los cargos y las condiciones de las muestras antes del envío. Las muestras no son automáticamente gratuitas.",
+        "button": "Consultar muestras para B2B"
+      }
+    },
+    "expertAdvice": {
+      "title": "Cómo elegir textiles para su establecimiento",
+      "header1": "Tipo de hotel o uso",
+      "header2": "Punto de partida para elegir",
+      "header3": "Motivo",
+      "row1": {
+        "useCase": "Hoteles boutique o pequeños",
+        "recommendation": "Empiece con algodón o CVC y compare muestras",
+        "reason": "Si dispone de pocas habitaciones, compare el aspecto de la muestra con la decoración y confirme cómo pedir piezas individuales de reposición."
+      },
+      "row2": {
+        "useCase": "Hoteles costeros o complejos turísticos",
+        "recommendation": "Compare el tacto y las necesidades de secado",
+        "reason": "Comente su proceso real de lavado y secado con el proveedor y pruebe una muestra en esas condiciones antes de elegir el tejido."
+      },
+      "row3": {
+        "useCase": "Hoteles urbanos de 3 o 4 estrellas",
+        "recommendation": "Compare tejidos lisos y a rayas dentro de su presupuesto",
+        "reason": "Enumere las medidas de las camas y las piezas por habitación; después compare presupuestos completos con las mismas cantidades y unidades de venta."
+      },
+      "row4": {
+        "useCase": "Hoteles de lujo de 5 estrellas o habitaciones VIP",
+        "recommendation": "Compare el tacto, la estructura y el cuidado de las muestras",
+        "reason": "Examine una muestra física para valorar el aspecto de la superficie, el tacto y los acabados; compruebe que los cuidados sean compatibles con su proceso de lavandería."
+      },
+      "row5": {
+        "useCase": "Apartamentos con servicios o residencias prémium",
+        "recommendation": "Considere los lavados repetidos y los costes de reposición",
+        "reason": "Confirme las referencias para futuras compras, las medidas y las cantidades por paquete para que las reposiciones sean compatibles con los textiles existentes."
+      }
+    },
+    "cta": {
+      "title": "Consultas para hoteles y empresas",
+      "description": "Describa su establecimiento, el número de habitaciones, las cantidades de cada pieza, las medidas de las camas, el tejido preferido y el destino de entrega. Elija a continuación una solicitud de presupuesto o una consulta sobre muestras. Debemos confirmar la disponibilidad, las cantidades mínimas, las condiciones de las muestras y los plazos de entrega antes de asumir cualquier compromiso.",
+      "button1": "Solicitar un presupuesto B2B",
+      "button2": "Llamar para consultar: 081-851-9922"
+    }
+  },
+  "whiteSheetsPage": {
+    "mainTitle": "Colección de sábanas blancas: elegancia atemporal",
+    "mainDescription": "Explore sábanas blancas bajeras ajustables y encimeras, sus medidas, materiales y precios de catálogo. Mida el colchón con el sobrecolchón antes de elegir una opción.",
+    "featuredTitle": "Sábanas blancas destacadas para su dormitorio",
+    "benefitsTitle": "¿Por qué elegir sábanas blancas?",
+    "benefit1": "Estilo clásico: el blanco combina con distintos estilos de decoración y conserva una presencia atemporal.",
+    "benefit2": "Sensación de frescura: las sábanas blancas aportan luminosidad y una impresión de ligereza que invita al descanso.",
+    "benefit3": "Elegancia sencilla: una opción habitual en la decoración hotelera que permite destacar los detalles del dormitorio.",
+    "benefit4": "Fáciles de combinar: armonizan con otros colores de ropa de cama, fundas de almohada y elementos decorativos para crear distintas composiciones.",
+    "viewAllInGallery": "Ver todas las sábanas blancas en la galería",
+    "ctaTitle": "Encuentre su ropa de cama blanca en Slumba ZEN",
+    "ctaButtonContact": "Consultar con nuestro equipo",
+    "ctaButtonCollections": "Ver todas las colecciones"
+  },
+  "premiumColorsPage": {
+    "mainTitle": "Consultas sobre colores",
+    "mainDescription": "El catálogo actual incluye productos blancos. Indíquenos el color, las medidas y la cantidad que prefiere para que podamos comprobar si hay alguna opción adecuada. Esta consulta no confirma que el color esté disponible ni que pueda fabricarse por encargo.",
+    "featuredTitle": "Ideas de color para su ropa de cama",
+    "benefitsTitle": "Dé color a su dormitorio con los tonos que prefiere",
+    "benefit1": "Cree su propio ambiente: el color contribuye a la impresión de una habitación. Elija una tonalidad que refleje su estilo.",
+    "benefit2": "Aporte profundidad e interés: los tonos oscuros pueden crear un ambiente íntimo y acogedor, mientras que los claros pueden dar una sensación de amplitud y ligereza.",
+    "benefit3": "Explore combinaciones: coordine la ropa de cama con las cortinas, las alfombras y otros elementos decorativos para crear distintas composiciones.",
+    "benefit4": "Refleje su gusto personal: elija colores que le representen para crear un espacio de descanso propio.",
+    "viewAllInGallery": "Explorar el catálogo",
+    "ctaTitle": "Elija un color que refleje su estilo",
+    "ctaButtonContact": "Consultar otras tonalidades",
+    "ctaButtonCollections": "Ver todas las colecciones"
+  },
+  "beddingSetsPage": {
+    "mainTitle": "Elija las piezas de su juego de cama",
+    "mainDescription": "Empiece por una sábana que se ajuste y elija después las fundas de almohada y la funda nórdica que necesite. Indique la cantidad de cada pieza en el presupuesto.",
+    "featuredTitle": "Ideas para componer su juego de cama",
+    "benefitsTitle": "Elija las piezas de su juego de cama",
+    "benefit1": "Especifique la cantidad de cada pieza antes de confirmar el precio.",
+    "benefit2": "Compruebe que el tejido, el color y el diseño combinen en todas las piezas.",
+    "benefit3": "Compare el total correspondiente al contenido confirmado. No se presupone ningún descuento ni garantía automáticos.",
+    "componentsTitle": "Seleccione las piezas y confirme el contenido del presupuesto",
+    "component1": "Sábana bajera ajustable: elija las medidas y la altura",
+    "component2": "Fundas de almohada: confirme las medidas y la cantidad",
+    "component4": "Funda nórdica: consúltela por separado si la necesita; no se presupone que incluya relleno",
+    "viewAllInGallery": "Ver todos los juegos de cama en la galería",
+    "ctaTitle": "Componga el juego de cama que necesita",
+    "ctaDescription": "Elija cada pieza que necesite: sábana bajera ajustable, fundas de almohada y, si lo desea, una funda nórdica aparte. Antes de realizar el pedido, solicite confirmación por escrito de todas las piezas incluidas, sus medidas y el precio total. La funda nórdica no incluye el relleno.",
+    "ctaButtonContact": "Consultar con nuestro equipo",
+    "ctaButtonCollections": "Ver todas las colecciones"
+  },
+  "sizesPage": {
+    "mainTitle": "Guía de medidas de ropa de cama",
+    "mainDescription": "Consulte las medidas de ropa de cama del catálogo y compárelas con su cama. Conozca las medidas habituales indicadas para Tailandia y confirme el ajuste de cada artículo.",
+    "standardSizesTitle": "Medidas habituales de ropa de cama",
+    "sizeTable": {
+      "header1": "Tipo",
+      "header2": "Medida",
+      "header3": "Dimensiones (in/cm)",
+      "header4": "Detalles",
+      "footerNote": "Mida el ancho, el largo y la altura total del colchón, incluido cualquier sobrecolchón. Compare las tres medidas con las de la sábana bajera ajustable concreta. Las indicaciones actuales del catálogo incluyen alturas de 10 y 12 pulgadas; no existe un ajuste universal para 14 pulgadas. Las fundas de almohada, de almohada cilíndrica y nórdicas requieren sus propias medidas.",
+      "row1": {
+        "category": "Sábana bajera ajustable",
+        "size": "3.5 ft",
+        "dimensions": "42 in de ancho; 10 in de altura",
+        "details": "Confirme el largo del artículo elegido"
+      },
+      "row2": {
+        "category": "Sábana bajera ajustable",
+        "size": "5 ft",
+        "dimensions": "60 in de ancho; 10 in de altura",
+        "details": "Incluya el sobrecolchón al medir la altura"
+      },
+      "row3": {
+        "category": "Sábana bajera ajustable",
+        "size": "6 ft",
+        "dimensions": "72 in de ancho; 12 in de altura",
+        "details": "No existe un ajuste universal para 14 pulgadas"
+      },
+      "row4": {
+        "category": "Funda de almohada",
+        "size": "Estándar",
+        "dimensions": "20 × 30 in",
+        "details": "Confirme el tipo de cierre y las medidas de la almohada"
+      },
+      "row5": {
+        "category": "Sábana encimera",
+        "size": "3.5 ft",
+        "dimensions": "72 × 110 in",
+        "details": "Medidas del tejido, no del colchón"
+      },
+      "row6": {
+        "category": "Funda de almohada cilíndrica",
+        "size": "Según el SKU",
+        "dimensions": "14 × 44 / 27 × 40 in",
+        "details": "Confirme si se mide en plano o por la circunferencia; no es un diámetro"
+      },
+      "row7": {
+        "category": "Funda nórdica",
+        "size": "3.5 ft",
+        "dimensions": "70 × 90 in",
+        "details": "El relleno nórdico no se incluye automáticamente"
+      },
+      "row8": {
+        "category": "Sábana encimera",
+        "size": "5 ft",
+        "dimensions": "90 × 110 in",
+        "details": "Deje margen para remeterla bajo el colchón"
+      },
+      "row9": {
+        "category": "Funda nórdica",
+        "size": "5 ft",
+        "dimensions": "90 × 90 in",
+        "details": "Compruebe las medidas reales del relleno nórdico"
+      },
+      "row10": {
+        "category": "Funda nórdica",
+        "size": "6 ft",
+        "dimensions": "100 × 90 in",
+        "details": "Confirme cuál es el ancho y cuál el largo"
+      },
+      "row11": {
+        "category": "Sábana encimera",
+        "size": "6 ft",
+        "dimensions": "110 × 110 in",
+        "details": "Medidas del tejido, no del colchón"
+      },
+      "row12": {
+        "category": "Toalla de baño",
+        "size": "Según la variante",
+        "dimensions": "27 × 54 / 30 × 60 in",
+        "details": "Confirme el peso por docena y la unidad de precio antes de pedir"
+      }
+    },
+    "mattressDepth": {
+      "title": "¿Por qué importa la altura del colchón?",
+      "p1": "Para elegir una sábana bajera ajustable adecuada, debe medir el grosor o altura del colchón.",
+      "p2": "Mida el ancho, el largo y la altura total del colchón, incluido cualquier sobrecolchón. Compare las tres medidas con las de la sábana bajera ajustable concreta. Las indicaciones actuales del catálogo incluyen alturas de 10 y 12 pulgadas; no existe un ajuste universal para 14 pulgadas. Las fundas de almohada, de almohada cilíndrica y nórdicas requieren sus propias medidas.",
+      "example": "Ejemplo: un colchón de 12 pulgadas de altura no debe usar una sábana especificada para solo 10 pulgadas."
+    },
+    "customSizes": {
+      "title": "¿Necesita una medida especial?",
+      "description": "Envíe el ancho, el largo y la altura para que podamos comprobar las opciones adecuadas. Una consulta no confirma la fabricación a medida.",
+      "ctaButton": "Consultar una medida especial"
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Ropa de cama y toallas para el hogar y la hostelería",
+      "description": "Explore sábanas bajeras ajustables, fundas de almohada, fundas nórdicas y toallas por medidas y especificaciones. Compare artículos y solicite un presupuesto a SlumbaZEN.",
+      "keywords": "Ropa de cama y toallas para el hogar y la hostelería"
+    },
+    "collections": {
+      "title": "Elija ropa de cama por tipo de producto",
+      "description": "Explore sábanas blancas, elija piezas individuales para su juego de cama o consulte toallas para huéspedes. Prepare su consulta con las guías de medidas y tejidos.",
+      "keywords": "Elija ropa de cama por tipo de producto"
+    },
+    "materials": {
+      "title": "Guía de algodón, CVC y tejidos para ropa de cama",
+      "description": "Distinga la fibra, el aspecto y el número de hilos. Conozca el algodón, CVC y el nombre Soft-Tex, y las especificaciones que debe consultar antes de elegir.",
+      "keywords": "Guía de algodón, CVC y tejidos para ropa de cama"
+    },
+    "hotels": {
+      "title": "Solicite presupuestos de ropa de cama y toallas para hoteles",
+      "description": "Indique las habitaciones, las medidas de las camas, las piezas, las cantidades y el destino. Envíe a SlumbaZEN una solicitud de presupuesto o de información sobre muestras.",
+      "keywords": "Solicite presupuestos de ropa de cama y toallas para hoteles"
+    },
+    "gallery": {
+      "title": "Catálogo de ropa de cama y toallas",
+      "description": "Busque por SKU, material o medidas, filtre el catálogo y compare hasta tres artículos. Prepare una consulta detallada sobre productos con SlumbaZEN.",
+      "keywords": "Catálogo de ropa de cama y toallas"
+    },
+    "sizes": {
+      "title": "Mida su colchón y compare medidas de ropa de cama",
+      "description": "Mida el ancho, el largo y la altura con sobrecolchón. Compruebe las alturas de 10 o 12 pulgadas por SKU y las medidas de fundas de almohada, cilíndricas y nórdicas.",
+      "keywords": "Mida su colchón y compare medidas de ropa de cama"
+    },
+    "whatIsTencel": {
+      "title": "Conocer TENCEL™ y la ropa de cama terminada",
+      "description": "Conozca la marca de fibras TENCEL™ y distinga la información general de la fibra de la del producto terminado. Compruebe la composición y el cuidado antes de pedir.",
+      "keywords": "Conocer TENCEL™ y la ropa de cama terminada"
+    },
+    "deliveryWarranty": {
+      "title": "Envíos, devoluciones y cuidado del pedido",
+      "description": "Revise lo que debe confirmar antes de pagar: gastos de envío, plazos estimados y condiciones de devolución. Conserve los documentos necesarios para sus consultas.",
+      "keywords": "Envíos, devoluciones y cuidado del pedido"
+    },
+    "contact": {
+      "title": "Contacte con SlumbaZEN para solicitar un presupuesto",
+      "description": "Consulte sobre sábanas y toallas indicando el SKU, las medidas y las cantidades. Encuentre el teléfono y la ubicación, y acuerde su visita antes de desplazarse.",
+      "keywords": "Contacte con SlumbaZEN para solicitar un presupuesto"
+    },
+    "whiteSheets": {
+      "title": "Sábanas blancas lisas y a rayas",
+      "description": "Explore sábanas blancas bajeras ajustables y encimeras, medidas, materiales y precios de catálogo. Mida el colchón con el sobrecolchón antes de elegir una opción.",
+      "keywords": "Sábanas blancas lisas y a rayas"
+    },
+    "premiumColors": {
+      "title": "Consulte los colores de ropa de cama",
+      "description": "El catálogo actual incluye productos blancos. Indique a SlumbaZEN el tono, las medidas y las cantidades para comprobar las opciones antes del presupuesto.",
+      "keywords": "Consulte los colores de ropa de cama"
+    },
+    "beddingSets": {
+      "title": "Combine sábanas, fundas de almohada y fundas nórdicas",
+      "description": "Elija las piezas de ropa de cama que necesita. Compruebe las medidas y solicite que el presupuesto confirme los artículos incluidos, las cantidades y el precio total.",
+      "keywords": "Combine sábanas, fundas de almohada y fundas nórdicas"
+    },
+    "towels": {
+      "title": "Toallas de baño y alfombrillas para hoteles",
+      "description": "Compare medidas y pesos de toallas y alfombrillas de baño y confirme las unidades. Consulte las instrucciones de primer lavado y cuidado para uso hotelero.",
+      "keywords": "Toallas de baño y alfombrillas para hoteles"
+    },
+    "blog": {
+      "title": "Guías prácticas de sábanas y toallas de hostelería",
+      "description": "Consulte el cuidado de las sábanas, conozca el algodón y el número de hilos, y elija toallas para huéspedes. Acceda a las guías y a los artículos relacionados.",
+      "keywords": "Guías prácticas de sábanas y toallas de hostelería"
+    },
+    "beddingFinder": {
+      "title": "Encuentre sábanas según las medidas de su colchón",
+      "description": "Introduzca el ancho, la altura total y el largo del colchón; elija el tejido y el aspecto. Incluya sus medidas en una consulta para que la tienda las compruebe.",
+      "keywords": "Encuentre sábanas según las medidas de su colchón"
+    },
+    "sheetCare": {
+      "title": "Cómo cuidar sus sábanas",
+      "description": "Empiece por la etiqueta de cuidado, separe la ropa, elija el detergente y la temperatura, y seque por completo antes de guardar. Sepa qué consultar antes de comprar.",
+      "keywords": "Cómo cuidar sus sábanas",
+      "headings": [
+        "Separe la ropa y lea la etiqueta de cuidado",
+        "Elija el detergente y la temperatura",
+        "Seque por completo antes de guardar"
+      ]
+    },
+    "cottonFabrics": {
+      "title": "Algodón, estructura del tejido y número de hilos",
+      "description": "Conozca la fibra y la estructura, compare unidades y métodos de recuento de hilos y considere las medidas, los cuidados y las muestras al elegir ropa de cama.",
+      "keywords": "Algodón, estructura del tejido y número de hilos",
+      "headings": [
+        "La fibra y la estructura describen aspectos distintos",
+        "Compare unidades y métodos de recuento de hilos",
+        "Compruebe las medidas, el cuidado y las muestras"
+      ]
+    },
+    "hospitalityTowels": {
+      "title": "Cómo elegir toallas para habitaciones de huéspedes",
+      "description": "Elija según las medidas, el uso y la capacidad de lavandería. Conozca las libras por docena y el GSM, y prepare los datos para solicitar un presupuesto de toallas.",
+      "keywords": "Cómo elegir toallas para habitaciones de huéspedes",
+      "headings": [
+        "Empiece por las medidas y el uso previsto",
+        "Comprenda las libras por docena y el GSM",
+        "Prepare los requisitos de su presupuesto"
+      ]
+    }
+  },
+  "towelsPage": {
+    "mainTitle": "Toallas de hotel",
+    "mainDescription": "Compare las medidas, los pesos indicados y las unidades de peso de toallas y alfombrillas de baño. Consulte las instrucciones de primer lavado y cuidado para uso en habitaciones de huéspedes.",
+    "suitability": "Uso orientativo",
+    "bathTowel": {
+      "name": "Toalla de baño para hotel",
+      "description": "Elija las toallas de baño según sus medidas, peso, estructura del rizo y proceso de lavandería. Confirme la composición y el peso del artículo concreto antes de pedir.",
+      "techTip": "Consejo: elija un peso de toalla compatible con la capacidad de lavandería del hotel.",
+      "variant1_name": "Peso estándar",
+      "variant1_spec": "Medidas 27″ x 54″, 12 lbs; confirme la base del peso y las medidas antes de pedir",
+      "variant1_suitability": "Hoteles de categoría media, alta rotación",
+      "variant2_name": "Rizo medio",
+      "variant2_spec": "Medidas 27″ x 54″, 14 lbs; confirme la base del peso y las medidas antes de pedir",
+      "variant2_suitability": "Hoteles que buscan un tacto más mullido",
+      "variant3_name": "Formato grande",
+      "variant3_spec": "Medidas 30″ x 60″, 16 lbs; confirme la base del peso y las medidas antes de pedir",
+      "variant3_suitability": "Hoteles con huéspedes internacionales",
+      "variant4_name": "Rizo abundante",
+      "variant4_spec": "Medidas 30″ x 60″, 18 lbs; confirme la base del peso y las medidas antes de pedir",
+      "variant4_suitability": "Compare la densidad del rizo con la capacidad de secado"
+    },
+    "bathMat": {
+      "name": "Alfombrilla de baño para hotel",
+      "description": "Las alfombrillas absorben agua después del baño y deben lavarse por separado de las toallas. No suponga que una alfombrilla de algodón es antideslizante sin información que lo respalde.",
+      "techTip": "Consejo: por higiene, lave las alfombrillas por separado de las toallas.",
+      "variant1_name": "Alfombrilla de bienvenida jacquard",
+      "variant1_spec": "Medidas 18″ x 28″, 8 lbs; confirme la base del peso y las medidas antes de pedir",
+      "variant1_suitability": "Hoteles de todas las categorías"
+    },
+    "firstWash": {
+      "title": "Primer lavado y uso de las toallas de hotel",
+      "intro": "Para cuidar las toallas de hotel desde el primer uso, siga estas pautas y las instrucciones de la etiqueta:",
+      "step1_title": "1. Lave antes del primer uso",
+      "step1_reason": "Lave antes del primer uso según la etiqueta de cuidado para eliminar pelusas sueltas y residuos de fabricación o almacenamiento.",
+      "step1_practice_item1": "Utilice la temperatura permitida por la etiqueta de cuidado y el proveedor.",
+      "step1_practice_item2": "Evite el suavizante en el primer lavado: puede recubrir las fibras y reducir la absorción.",
+      "step1_practice_item3": "Ajuste la dosis de detergente al agua y a la carga de la lavadora. Nunca mezcle vinagre con blanqueadores.",
+      "step2_title": "2. Lave por separado de otros tejidos",
+      "step2_item1": "Lave las toallas por separado de prendas, sábanas y artículos con cremalleras o botones para reducir el roce que puede desprender pelusa.",
+      "step2_item2": "Evite lavarlas con tejidos oscuros para que no destiñan sobre las toallas blancas.",
+      "step3_title": "3. Evite blanqueadores o detergentes agresivos",
+      "step3_item1": "Utilice un detergente suave, sin enzimas o de baja espuma, adecuado para las fibras de algodón.",
+      "step3_item2": "Utilice blanqueadores solo si lo permiten la etiqueta de cuidado y el proveedor.",
+      "step4_title": "4. Seque correctamente",
+      "step4_item1": "Utilice el método y la temperatura de secado permitidos por la etiqueta de cuidado de este artículo y por el proveedor.",
+      "step4_item2": "Si utiliza secadora y las instrucciones lo permiten, las bolas de secado pueden ayudar a separar el rizo.",
+      "step5_title": "5. Cuidado a largo plazo",
+      "step5_item1": "Planifique los lavados según el uso y el proceso de higiene del establecimiento.",
+      "step5_item2": "Evite secar en lugares húmedos y sin ventilación o exponer el tejido al sol intenso durante demasiado tiempo, ya que podría volverse quebradizo o perder color.",
+      "step6_title": "6. No sobrecargue la lavadora",
+      "step6_item1": "No llene la lavadora con demasiadas toallas. La sobrecarga dificulta el aclarado y puede dejar residuos de detergente que endurecen las toallas y reducen su absorción. Ajuste la carga a la capacidad de la máquina.",
+      "step7_title": "7. Revise y trate las manchas antes de lavar",
+      "step7_item1": "Antes de lavar, revise si hay manchas, por ejemplo de maquillaje o aceite. Trátelas con un quitamanchas adecuado para el tejido. Algunas manchas pueden fijarse durante el lavado o el secado con calor.",
+      "step8_title": "8. Doble y guarde correctamente",
+      "step8_item1": "Doble las toallas cuando estén completamente secas para reducir las arrugas. Guárdelas en un armario limpio, seco y ventilado. Evite las bolsas de plástico, que pueden retener humedad y favorecer el moho.",
+      "step9_title": "9. Rote las existencias de toallas",
+      "step9_item1": "En hoteles y otros entornos de uso frecuente, rote las toallas de forma regular para repartir el desgaste entre todas las piezas y evitar el uso excesivo de unas pocas.",
+      "step10_title": "10. Revise las toallas rígidas o con olor a humedad",
+      "step10_item1": "Si las toallas se endurecen o huelen a humedad, revise la dosis de detergente, el aclarado y el secado. Consulte al proveedor antes de aplicar productos químicos o ciclos de tratamiento especiales.",
+      "conclusion": "Un primer lavado adecuado ayuda a eliminar residuos y prepara las toallas para su uso. Siga la etiqueta de cuidado y valore la absorción después del lavado y secado."
+    },
+    "careInstructions": {
+      "title": "Instrucciones de cuidado de las toallas",
+      "tip1": {
+        "title": "Lave a la temperatura indicada en la etiqueta de cuidado",
+        "explanation": "Separe los colores y los tipos de textiles. Ajuste la dosis de detergente a la máquina y a las condiciones del agua."
+      },
+      "tip2": {
+        "title": "Evite blanqueadores y blanqueadores ópticos no autorizados",
+        "explanation": "Los productos químicos agresivos pueden dañar las fibras de algodón y afectar a la suavidad y la duración de la toalla. Utilice un detergente adecuado y siga la etiqueta antes de aplicar blanqueadores."
+      },
+      "tip3": {
+        "title": "Seque según la etiqueta de cuidado del artículo",
+        "explanation": "Compruebe qué método y temperatura de secado están permitidos. Seque las toallas por completo antes de guardarlas y confirme su compatibilidad con el proveedor antes de utilizar un ciclo de lavandería hotelera."
+      },
+      "tip4": {
+        "title": "Evite los suavizantes: pueden reducir la absorción",
+        "explanation": "El suavizante puede recubrir las fibras y reducir la absorción. Siga las indicaciones del fabricante y evite mezclas improvisadas de productos químicos."
+      },
+      "tip5": {
+        "title": "Revise el estado y planifique las reposiciones",
+        "explanation": "Valore las manchas permanentes, el desgaste, los daños y el comportamiento en lavandería. No existe un mismo plazo de reposición adecuado para todos los hoteles."
+      }
+    }
+  },
+  "contactOrder": {
+    "title": "Consulta sobre un producto",
+    "productName": "Nombre del producto",
+    "productId": "ID del producto",
+    "price": "Precio",
+    "specsTitle": "Especificaciones",
+    "fabric": "Tejido",
+    "density": "Número de hilos",
+    "weight": "Peso",
+    "size": "Medida",
+    "productImage": "Imagen del producto",
+    "noImage": "No hay imagen disponible"
+  },
+  "blogPage": {
+    "mainTitle": "Blog",
+    "mainDescription": "Consejos e información para el descanso y el cuidado de la ropa de cama hotelera.",
+    "category": "Cuidado de la ropa de cama",
+    "comingSoon": "Artículo próximamente disponible",
+    "post1": {
+      "title": "Cómo lavar las sábanas de estilo hotelero en casa para cuidar su suavidad",
+      "summary": "Guía paso a paso para clientes de Slumba ZEN sobre el lavado de sábanas. Incluye temperatura del agua, elección del detergente y métodos de secado, con prioridad para la etiqueta de cuidado de cada artículo.",
+      "keywords": "lavar sábanas de hotel, cuidar la suavidad de las sábanas, cuidado de ropa de cama, instrucciones de cuidado slumbazen"
+    },
+    "post2": {
+      "title": "Algodón y tejidos para ropa de cama hotelera en Tailandia",
+      "summary": "Una guía para conocer los tejidos de algodón, el número de hilos y la estructura del tejido. Explica qué especificaciones conviene comparar al elegir ropa de cama.",
+      "keywords": "tipos de algodón para hoteles, algodón para sábanas, algodón tailandés y egipcio, explicación del número de hilos"
+    },
+    "post3": {
+      "title": "Qué comprobar al elegir toallas para un Airbnb o un hotel boutique",
+      "summary": "Guía práctica para alojamientos sobre la elección de toallas. Considera la durabilidad, la absorción, la experiencia del huésped y los datos que deben confirmarse para cada producto.",
+      "keywords": "toallas para airbnb, toallas de uso profesional, toallas de algodón duraderas, suministros de hostelería tailandia"
+    }
+  },
+  "productImageNotes": {
+    "FS-S35-ST370P-001": "Sábana bajera ajustable · Soft-Tex · Liso · 3.5 ft (10\" de altura) · 370 hilos por pulgada cuadrada. Mida el colchón o el relleno que utiliza antes de elegir una medida; los nombres de las camas varían según la región.",
+    "FS-S35-ST370S-002": "Sábana bajera ajustable · Soft-Tex · A rayas · 3.5 ft (10\" de altura) · 370 hilos por pulgada cuadrada. Para las reposiciones, compare el material y el acabado con sus textiles actuales bajo la misma luz.",
+    "FS-S35-C260S-003": "Sábana bajera ajustable · Algodón · A rayas · 3.5 ft (10\" de altura) · 260 hilos por pulgada cuadrada. Al calcular las cantidades, distinga las piezas necesarias para cada cama de las existencias de reserva.",
+    "FS-S35-C230P-004": "Sábana bajera ajustable · Algodón · Liso · 3.5 ft (10\" de altura) · 230 hilos por pulgada cuadrada. Solicite la etiqueta de cuidado de este artículo y compruebe que sus instrucciones sean compatibles con sus equipos de lavado y secado.",
+    "FS-S35-C260P-005": "Sábana bajera ajustable · Algodón · Liso · 3.5 ft (10\" de altura) · 260 hilos por pulgada cuadrada. Conserve el SKU y las medidas en su registro de compras para facilitar futuras consultas de reposición.",
+    "FS-S35-C260S-006": "Sábana bajera ajustable · Algodón · A rayas · 3.5 ft (10\" de altura) · 260 hilos por pulgada cuadrada. Vuelva a medir al añadir un sobrecolchón o cambiar el relleno; puede ser necesario revisar el ajuste anterior.",
+    "FS-S35-C310P-007": "Sábana bajera ajustable · Algodón · Liso · 3.5 ft (10\" de altura) · 310 hilos por pulgada cuadrada. Examine una muestra física junto con la tabla de especificaciones cuando la textura y el acabado sean importantes.",
+    "FS-S35-C310S-008": "Sábana bajera ajustable · Algodón · A rayas · 3.5 ft (10\" de altura) · 310 hilos por pulgada cuadrada. Planifique las cantidades de reserva según los cambios de textiles y el tiempo de secado de cada carga de lavandería.",
+    "FS-S35-CVC50-195P-009": "Sábana bajera ajustable · Mezcla CVC · Liso · 3.5 ft (10\" de altura) · 195 hilos por pulgada cuadrada. Al combinar varias piezas, confirme el material y el diseño de cada artículo por separado.",
+    "FS-S35-CVC60-260S-010": "Sábana bajera ajustable · Mezcla CVC · A rayas · 3.5 ft (10\" de altura) · 260 hilos por pulgada cuadrada. Antes de pagar, compruebe las cantidades, las unidades de venta y los gastos de envío en el presupuesto desglosado.",
+    "FS-Q50-ST370P-011": "Sábana bajera ajustable · Soft-Tex · Liso · 5 ft (10\" de altura) · 370 hilos por pulgada cuadrada. Mida el colchón o el relleno que utiliza antes de elegir una medida; los nombres de las camas varían según la región.",
+    "FS-Q50-ST370S-012": "Sábana bajera ajustable · Soft-Tex · A rayas · 5 ft (10\" de altura) · 370 hilos por pulgada cuadrada. Para las reposiciones, compare el material y el acabado con sus textiles actuales bajo la misma luz.",
+    "FS-Q50-C260S-013": "Sábana bajera ajustable · Algodón · A rayas · 5 ft (10\" de altura) · 260 hilos por pulgada cuadrada. Al calcular las cantidades, distinga las piezas necesarias para cada cama de las existencias de reserva.",
+    "FS-Q50-C230P-014": "Sábana bajera ajustable · Algodón · Liso · 5 ft (10\" de altura) · 230 hilos por pulgada cuadrada. Solicite la etiqueta de cuidado de este artículo y compruebe que sus instrucciones sean compatibles con sus equipos de lavado y secado.",
+    "FS-Q50-C260P-015": "Sábana bajera ajustable · Algodón · Liso · 5 ft (10\" de altura) · 260 hilos por pulgada cuadrada. Conserve el SKU y las medidas en su registro de compras para facilitar futuras consultas de reposición.",
+    "FS-Q50-C260S-016": "Sábana bajera ajustable · Algodón · A rayas · 5 ft (10\" de altura) · 260 hilos por pulgada cuadrada. Vuelva a medir al añadir un sobrecolchón o cambiar el relleno; puede ser necesario revisar el ajuste anterior.",
+    "FS-Q50-C310P-017": "Sábana bajera ajustable · Algodón · Liso · 5 ft (10\" de altura) · 310 hilos por pulgada cuadrada. Examine una muestra física junto con la tabla de especificaciones cuando la textura y el acabado sean importantes.",
+    "FS-Q50-C310S-018": "Sábana bajera ajustable · Algodón · A rayas · 5 ft (10\" de altura) · 310 hilos por pulgada cuadrada. Planifique las cantidades de reserva según los cambios de textiles y el tiempo de secado de cada carga de lavandería.",
+    "FS-Q50-CVC50-195P-019": "Sábana bajera ajustable · Mezcla CVC · Liso · 5 ft (10\" de altura) · 195 hilos por pulgada cuadrada. Al combinar varias piezas, confirme el material y el diseño de cada artículo por separado.",
+    "FS-Q50-CVC60-260S-020": "Sábana bajera ajustable · Mezcla CVC · A rayas · 5 ft (10\" de altura) · 260 hilos por pulgada cuadrada. Antes de pagar, compruebe las cantidades, las unidades de venta y los gastos de envío en el presupuesto desglosado.",
+    "FS-K60-ST370P-021": "Sábana bajera ajustable · Soft-Tex · Liso · 6 ft (12\" de altura) · 370 hilos por pulgada cuadrada. Mida el colchón o el relleno que utiliza antes de elegir una medida; los nombres de las camas varían según la región.",
+    "FS-K60-ST370S-022": "Sábana bajera ajustable · Soft-Tex · A rayas · 6 ft (12\" de altura) · 370 hilos por pulgada cuadrada. Para las reposiciones, compare el material y el acabado con sus textiles actuales bajo la misma luz.",
+    "FS-K60-C260S-023": "Sábana bajera ajustable · Algodón · A rayas · 6 ft (12\" de altura) · 260 hilos por pulgada cuadrada. Al calcular las cantidades, distinga las piezas necesarias para cada cama de las existencias de reserva.",
+    "FS-K60-C230P-024": "Sábana bajera ajustable · Algodón · Liso · 6 ft (12\" de altura) · 230 hilos por pulgada cuadrada. Solicite la etiqueta de cuidado de este artículo y compruebe que sus instrucciones sean compatibles con sus equipos de lavado y secado.",
+    "FS-K60-C260P-025": "Sábana bajera ajustable · Algodón · Liso · 6 ft (12\" de altura) · 260 hilos por pulgada cuadrada. Conserve el SKU y las medidas en su registro de compras para facilitar futuras consultas de reposición.",
+    "FS-K60-C260S-026": "Sábana bajera ajustable · Algodón · A rayas · 6 ft (12\" de altura) · 260 hilos por pulgada cuadrada. Vuelva a medir al añadir un sobrecolchón o cambiar el relleno; puede ser necesario revisar el ajuste anterior.",
+    "FS-K60-C310P-027": "Sábana bajera ajustable · Algodón · Liso · 6 ft (12\" de altura) · 310 hilos por pulgada cuadrada. Examine una muestra física junto con la tabla de especificaciones cuando la textura y el acabado sean importantes.",
+    "FS-K60-C310S-028": "Sábana bajera ajustable · Algodón · A rayas · 6 ft (12\" de altura) · 310 hilos por pulgada cuadrada. Planifique las cantidades de reserva según los cambios de textiles y el tiempo de secado de cada carga de lavandería.",
+    "FS-K60-CVC50-195P-029": "Sábana bajera ajustable · Mezcla CVC · Liso · 6 ft (12\" de altura) · 195 hilos por pulgada cuadrada. Al combinar varias piezas, confirme el material y el diseño de cada artículo por separado.",
+    "FS-K60-CVC60-260S-030": "Sábana bajera ajustable · Mezcla CVC · A rayas · 6 ft (12\" de altura) · 260 hilos por pulgada cuadrada. Antes de pagar, compruebe las cantidades, las unidades de venta y los gastos de envío en el presupuesto desglosado.",
+    "FL-S35-ST370P-031": "Sábana encimera · Soft-Tex · Liso · 72 × 110 in · 370 hilos por pulgada cuadrada. Mida el colchón o el relleno que utiliza antes de elegir una medida; los nombres de las camas varían según la región.",
+    "DC-K60-CVC60-260S-090": "Funda nórdica · Mezcla CVC · A rayas · 100 × 90 in · 260 hilos por pulgada cuadrada. Mida el colchón o el relleno que utiliza antes de elegir una medida; los nombres de las camas varían según la región.",
+    "PC-STD-ST370P-091": "Funda de almohada · Soft-Tex · Liso · 20 × 30 in · 370 hilos por pulgada cuadrada. Mida el colchón o el relleno que utiliza antes de elegir una medida; los nombres de las camas varían según la región.",
+    "PC-STD-ST370S-092": "Funda de almohada · Soft-Tex · A rayas · 20 × 30 in · 370 hilos por pulgada cuadrada. Para las reposiciones, compare el material y el acabado con sus textiles actuales bajo la misma luz.",
+    "PC-STD-C260S-093": "Funda de almohada · Algodón · A rayas · 20 × 30 in · 260 hilos por pulgada cuadrada. Al calcular las cantidades, distinga las piezas necesarias para cada cama de las existencias de reserva.",
+    "PC-STD-C230P-094": "Funda de almohada · Algodón · Liso · 20 × 30 in · 230 hilos por pulgada cuadrada. Solicite la etiqueta de cuidado de este artículo y compruebe que sus instrucciones sean compatibles con sus equipos de lavado y secado.",
+    "PC-STD-C260P-095": "Funda de almohada · Algodón · Liso · 20 × 30 in · 260 hilos por pulgada cuadrada. Conserve el SKU y las medidas en su registro de compras para facilitar futuras consultas de reposición.",
+    "PC-STD-C260S-096": "Funda de almohada · Algodón · A rayas · 20 × 30 in · 260 hilos por pulgada cuadrada. Vuelva a medir al añadir un sobrecolchón o cambiar el relleno; puede ser necesario revisar el ajuste anterior.",
+    "PC-STD-C310P-097": "Funda de almohada · Algodón · Liso · 20 × 30 in · 310 hilos por pulgada cuadrada. Examine una muestra física junto con la tabla de especificaciones cuando la textura y el acabado sean importantes.",
+    "PC-STD-C310S-098": "Funda de almohada · Algodón · A rayas · 20 × 30 in · 310 hilos por pulgada cuadrada. Planifique las cantidades de reserva según los cambios de textiles y el tiempo de secado de cada carga de lavandería.",
+    "PC-STD-CVC50-195P-099": "Funda de almohada · Mezcla CVC · Liso · 20 × 30 in · 195 hilos por pulgada cuadrada. Al combinar varias piezas, confirme el material y el diseño de cada artículo por separado.",
+    "PC-STD-CVC60-260S-100": "Funda de almohada · Mezcla CVC · A rayas · 20 × 30 in · 260 hilos por pulgada cuadrada. Antes de pagar, compruebe las cantidades, las unidades de venta y los gastos de envío en el presupuesto desglosado.",
+    "FL-S35-ST370S-101": "Sábana encimera · Soft-Tex · A rayas · 72 × 110 in · 370 hilos por pulgada cuadrada. Para las reposiciones, compare el material y el acabado con sus textiles actuales bajo la misma luz.",
+    "FL-S35-C260S-102": "Sábana encimera · Algodón · A rayas · 72 × 110 in · 260 hilos por pulgada cuadrada. Al calcular las cantidades, distinga las piezas necesarias para cada cama de las existencias de reserva.",
+    "FL-S35-C230P-103": "Sábana encimera · Algodón · Liso · 72 × 110 in · 230 hilos por pulgada cuadrada. Solicite la etiqueta de cuidado de este artículo y compruebe que sus instrucciones sean compatibles con sus equipos de lavado y secado.",
+    "FL-S35-C260P-104": "Sábana encimera · Algodón · Liso · 72 × 110 in · 260 hilos por pulgada cuadrada. Conserve el SKU y las medidas en su registro de compras para facilitar futuras consultas de reposición.",
+    "FL-S35-C260S-105": "Sábana encimera · Algodón · A rayas · 72 × 110 in · 260 hilos por pulgada cuadrada. Vuelva a medir al añadir un sobrecolchón o cambiar el relleno; puede ser necesario revisar el ajuste anterior.",
+    "FL-S35-C310P-106": "Sábana encimera · Algodón · Liso · 72 × 110 in · 310 hilos por pulgada cuadrada. Examine una muestra física junto con la tabla de especificaciones cuando la textura y el acabado sean importantes.",
+    "FL-S35-C310S-107": "Sábana encimera · Algodón · A rayas · 72 × 110 in · 310 hilos por pulgada cuadrada. Planifique las cantidades de reserva según los cambios de textiles y el tiempo de secado de cada carga de lavandería.",
+    "FL-S35-CVC50P-108": "Sábana encimera · Mezcla CVC · Liso · 72 × 110 in · 195 hilos por pulgada cuadrada. Al combinar varias piezas, confirme el material y el diseño de cada artículo por separado.",
+    "FL-S35-CVC60S-109": "Sábana encimera · Mezcla CVC · A rayas · 72 × 110 in · 260 hilos por pulgada cuadrada. Antes de pagar, compruebe las cantidades, las unidades de venta y los gastos de envío en el presupuesto desglosado.",
+    "FL-Q50-ST370P-110": "Sábana encimera · Soft-Tex · Liso · 90 × 110 in · 370 hilos por pulgada cuadrada. Mida el colchón o el relleno que utiliza antes de elegir una medida; los nombres de las camas varían según la región.",
+    "FL-Q50-ST370S-111": "Sábana encimera · Soft-Tex · A rayas · 90 × 110 in · 370 hilos por pulgada cuadrada. Para las reposiciones, compare el material y el acabado con sus textiles actuales bajo la misma luz.",
+    "FL-Q50-C260S-112": "Sábana encimera · Algodón · A rayas · 90 × 110 in · 260 hilos por pulgada cuadrada. Al calcular las cantidades, distinga las piezas necesarias para cada cama de las existencias de reserva.",
+    "FL-Q50-C230P-113": "Sábana encimera · Algodón · Liso · 90 × 110 in · 230 hilos por pulgada cuadrada. Solicite la etiqueta de cuidado de este artículo y compruebe que sus instrucciones sean compatibles con sus equipos de lavado y secado.",
+    "FL-Q50-C260P-114": "Sábana encimera · Algodón · Liso · 90 × 110 in · 260 hilos por pulgada cuadrada. Conserve el SKU y las medidas en su registro de compras para facilitar futuras consultas de reposición.",
+    "FL-Q50-C260S-115": "Sábana encimera · Algodón · A rayas · 90 × 110 in · 260 hilos por pulgada cuadrada. Vuelva a medir al añadir un sobrecolchón o cambiar el relleno; puede ser necesario revisar el ajuste anterior.",
+    "FL-Q50-C310P-116": "Sábana encimera · Algodón · Liso · 90 × 110 in · 310 hilos por pulgada cuadrada. Examine una muestra física junto con la tabla de especificaciones cuando la textura y el acabado sean importantes.",
+    "FL-Q50-C310S-117": "Sábana encimera · Algodón · A rayas · 90 × 110 in · 310 hilos por pulgada cuadrada. Planifique las cantidades de reserva según los cambios de textiles y el tiempo de secado de cada carga de lavandería.",
+    "FL-Q50-CVC50P-118": "Sábana encimera · Mezcla CVC · Liso · 90 × 110 in · 195 hilos por pulgada cuadrada. Al combinar varias piezas, confirme el material y el diseño de cada artículo por separado.",
+    "FL-Q50-CVC60S-119": "Sábana encimera · Mezcla CVC · A rayas · 90 × 110 in · 260 hilos por pulgada cuadrada. Antes de pagar, compruebe las cantidades, las unidades de venta y los gastos de envío en el presupuesto desglosado.",
+    "FL-K60-ST370P-120": "Sábana encimera · Soft-Tex · Liso · 110 × 110 in · 370 hilos por pulgada cuadrada. Mida el colchón o el relleno que utiliza antes de elegir una medida; los nombres de las camas varían según la región.",
+    "FL-K60-ST370S-121": "Sábana encimera · Soft-Tex · A rayas · 110 × 110 in · 370 hilos por pulgada cuadrada. Para las reposiciones, compare el material y el acabado con sus textiles actuales bajo la misma luz.",
+    "FL-K60-C260S-122": "Sábana encimera · Algodón · A rayas · 110 × 110 in · 260 hilos por pulgada cuadrada. Al calcular las cantidades, distinga las piezas necesarias para cada cama de las existencias de reserva.",
+    "FL-K60-C230P-123": "Sábana encimera · Algodón · Liso · 110 × 110 in · 230 hilos por pulgada cuadrada. Solicite la etiqueta de cuidado de este artículo y compruebe que sus instrucciones sean compatibles con sus equipos de lavado y secado.",
+    "FL-K60-C260P-124": "Sábana encimera · Algodón · Liso · 110 × 110 in · 260 hilos por pulgada cuadrada. Conserve el SKU y las medidas en su registro de compras para facilitar futuras consultas de reposición.",
+    "FL-K60-C260S-125": "Sábana encimera · Algodón · A rayas · 110 × 110 in · 260 hilos por pulgada cuadrada. Vuelva a medir al añadir un sobrecolchón o cambiar el relleno; puede ser necesario revisar el ajuste anterior.",
+    "FL-K60-C310P-126": "Sábana encimera · Algodón · Liso · 110 × 110 in · 310 hilos por pulgada cuadrada. Examine una muestra física junto con la tabla de especificaciones cuando la textura y el acabado sean importantes.",
+    "FL-K60-C310S-127": "Sábana encimera · Algodón · A rayas · 110 × 110 in · 310 hilos por pulgada cuadrada. Planifique las cantidades de reserva según los cambios de textiles y el tiempo de secado de cada carga de lavandería.",
+    "FL-K60-CVC50P-128": "Sábana encimera · Mezcla CVC · Liso · 110 × 110 in · 195 hilos por pulgada cuadrada. Al combinar varias piezas, confirme el material y el diseño de cada artículo por separado.",
+    "FL-K60-CVC60S-129": "Sábana encimera · Mezcla CVC · A rayas · 110 × 110 in · 260 hilos por pulgada cuadrada. Antes de pagar, compruebe las cantidades, las unidades de venta y los gastos de envío en el presupuesto desglosado.",
+    "DC-S35-ST370P-130": "Funda nórdica · Soft-Tex · Liso · 70 × 90 in · 370 hilos por pulgada cuadrada. Para las reposiciones, compare el material y el acabado con sus textiles actuales bajo la misma luz.",
+    "DC-S35-ST370S-131": "Funda nórdica · Soft-Tex · A rayas · 70 × 90 in · 370 hilos por pulgada cuadrada. Al calcular las cantidades, distinga las piezas necesarias para cada cama de las existencias de reserva.",
+    "DC-S35-C260S-132": "Funda nórdica · Algodón · A rayas · 70 × 90 in · 260 hilos por pulgada cuadrada. Solicite la etiqueta de cuidado de este artículo y compruebe que sus instrucciones sean compatibles con sus equipos de lavado y secado.",
+    "DC-S35-C230P-133": "Funda nórdica · Algodón · Liso · 70 × 90 in · 230 hilos por pulgada cuadrada. Conserve el SKU y las medidas en su registro de compras para facilitar futuras consultas de reposición.",
+    "DC-S35-C260P-134": "Funda nórdica · Algodón · Liso · 70 × 90 in · 260 hilos por pulgada cuadrada. Vuelva a medir al añadir un sobrecolchón o cambiar el relleno; puede ser necesario revisar el ajuste anterior.",
+    "DC-S35-C260S-135": "Funda nórdica · Algodón · A rayas · 70 × 90 in · 260 hilos por pulgada cuadrada. Examine una muestra física junto con la tabla de especificaciones cuando la textura y el acabado sean importantes.",
+    "DC-S35-C310P-136": "Funda nórdica · Algodón · Liso · 70 × 90 in · 310 hilos por pulgada cuadrada. Planifique las cantidades de reserva según los cambios de textiles y el tiempo de secado de cada carga de lavandería.",
+    "DC-S35-C310S-137": "Funda nórdica · Algodón · A rayas · 70 × 90 in · 310 hilos por pulgada cuadrada. Al combinar varias piezas, confirme el material y el diseño de cada artículo por separado.",
+    "DC-S35-CVC50P-138": "Funda nórdica · Mezcla CVC · Liso · 70 × 90 in · 195 hilos por pulgada cuadrada. Antes de pagar, compruebe las cantidades, las unidades de venta y los gastos de envío en el presupuesto desglosado.",
+    "DC-S35-CVC60S-139": "Funda nórdica · Mezcla CVC · A rayas · 70 × 90 in · 260 hilos por pulgada cuadrada. Mida el colchón o el relleno que utiliza antes de elegir una medida; los nombres de las camas varían según la región.",
+    "DC-Q50-ST370P-140": "Funda nórdica · Soft-Tex · Liso · 90 × 90 in · 370 hilos por pulgada cuadrada. Para las reposiciones, compare el material y el acabado con sus textiles actuales bajo la misma luz.",
+    "DC-Q50-ST370S-141": "Funda nórdica · Soft-Tex · A rayas · 90 × 90 in · 370 hilos por pulgada cuadrada. Al calcular las cantidades, distinga las piezas necesarias para cada cama de las existencias de reserva.",
+    "DC-Q50-C260S-142": "Funda nórdica · Algodón · A rayas · 90 × 90 in · 260 hilos por pulgada cuadrada. Solicite la etiqueta de cuidado de este artículo y compruebe que sus instrucciones sean compatibles con sus equipos de lavado y secado.",
+    "DC-Q50-C230P-143": "Funda nórdica · Algodón · Liso · 90 × 90 in · 230 hilos por pulgada cuadrada. Conserve el SKU y las medidas en su registro de compras para facilitar futuras consultas de reposición.",
+    "DC-Q50-C260P-144": "Funda nórdica · Algodón · Liso · 90 × 90 in · 260 hilos por pulgada cuadrada. Vuelva a medir al añadir un sobrecolchón o cambiar el relleno; puede ser necesario revisar el ajuste anterior.",
+    "DC-Q50-C260S-145": "Funda nórdica · Algodón · A rayas · 90 × 90 in · 260 hilos por pulgada cuadrada. Examine una muestra física junto con la tabla de especificaciones cuando la textura y el acabado sean importantes.",
+    "DC-Q50-C310P-146": "Funda nórdica · Algodón · Liso · 90 × 90 in · 310 hilos por pulgada cuadrada. Planifique las cantidades de reserva según los cambios de textiles y el tiempo de secado de cada carga de lavandería.",
+    "DC-Q50-C310S-147": "Funda nórdica · Algodón · A rayas · 90 × 90 in · 310 hilos por pulgada cuadrada. Al combinar varias piezas, confirme el material y el diseño de cada artículo por separado.",
+    "DC-Q50-CVC50P-148": "Funda nórdica · Mezcla CVC · Liso · 90 × 90 in · 195 hilos por pulgada cuadrada. Antes de pagar, compruebe las cantidades, las unidades de venta y los gastos de envío en el presupuesto desglosado.",
+    "DC-Q50-CVC60S-149": "Funda nórdica · Mezcla CVC · A rayas · 90 × 90 in · 260 hilos por pulgada cuadrada. Mida el colchón o el relleno que utiliza antes de elegir una medida; los nombres de las camas varían según la región.",
+    "DC-K60-ST370P-150": "Funda nórdica · Soft-Tex · Liso · 100 × 90 in · 370 hilos por pulgada cuadrada. Para las reposiciones, compare el material y el acabado con sus textiles actuales bajo la misma luz.",
+    "DC-K60-ST370S-151": "Funda nórdica · Soft-Tex · A rayas · 100 × 90 in · 370 hilos por pulgada cuadrada. Al calcular las cantidades, distinga las piezas necesarias para cada cama de las existencias de reserva.",
+    "DC-K60-C260S-152": "Funda nórdica · Algodón · A rayas · 100 × 90 in · 260 hilos por pulgada cuadrada. Solicite la etiqueta de cuidado de este artículo y compruebe que sus instrucciones sean compatibles con sus equipos de lavado y secado.",
+    "DC-K60-C230P-153": "Funda nórdica · Algodón · Liso · 100 × 90 in · 230 hilos por pulgada cuadrada. Conserve el SKU y las medidas en su registro de compras para facilitar futuras consultas de reposición.",
+    "DC-K60-C260P-154": "Funda nórdica · Algodón · Liso · 100 × 90 in · 260 hilos por pulgada cuadrada. Vuelva a medir al añadir un sobrecolchón o cambiar el relleno; puede ser necesario revisar el ajuste anterior.",
+    "DC-K60-C260S-155": "Funda nórdica · Algodón · A rayas · 100 × 90 in · 260 hilos por pulgada cuadrada. Examine una muestra física junto con la tabla de especificaciones cuando la textura y el acabado sean importantes.",
+    "DC-K60-C310P-156": "Funda nórdica · Algodón · Liso · 100 × 90 in · 310 hilos por pulgada cuadrada. Planifique las cantidades de reserva según los cambios de textiles y el tiempo de secado de cada carga de lavandería.",
+    "DC-K60-C310S-157": "Funda nórdica · Algodón · A rayas · 100 × 90 in · 310 hilos por pulgada cuadrada. Al combinar varias piezas, confirme el material y el diseño de cada artículo por separado.",
+    "DC-K60-CVC50P-158": "Funda nórdica · Mezcla CVC · Liso · 100 × 90 in · 195 hilos por pulgada cuadrada. Antes de pagar, compruebe las cantidades, las unidades de venta y los gastos de envío en el presupuesto desglosado.",
+    "TWL-STD-12LBS-WHT-01": "Toalla · Toalla de algodón · Liso · 27 × 54 in. Mida el colchón o el relleno que utiliza antes de elegir una medida; los nombres de las camas varían según la región.",
+    "TWL-MED-14LBS-WHT-02": "Toalla · Toalla de algodón · Liso · 27 × 54 in. Para las reposiciones, compare el material y el acabado con sus textiles actuales bajo la misma luz.",
+    "TWL-LRG-16LBS-WHT-03": "Toalla · Toalla de algodón · Liso · 30 × 60 in. Al calcular las cantidades, distinga las piezas necesarias para cada cama de las existencias de reserva.",
+    "TWL-LUX-18LBS-WHT-04": "Toalla · Toalla de algodón · Liso · 30 × 60 in. Solicite la etiqueta de cuidado de este artículo y compruebe que sus instrucciones sean compatibles con sus equipos de lavado y secado.",
+    "BC-C100-406S-01": "Funda de almohada cilíndrica · Algodón · A rayas · 14 × 44 in · 406 hilos por pulgada cuadrada. Mida el colchón o el relleno que utiliza antes de elegir una medida; los nombres de las camas varían según la región.",
+    "BC-CAD-500S-02": "Funda de almohada cilíndrica · Algodón · A rayas · 27 × 40 in · 500 hilos por pulgada cuadrada. Para las reposiciones, compare el material y el acabado con sus textiles actuales bajo la misma luz."
+  },
+  "selectionGuide": {
+    "fitTitle": "¿Esta sábana bajera ajustable sirve para su colchón?",
+    "fitIntro": "Mida las tres dimensiones, incluido cualquier sobrecolchón, antes de comparar una sábana del catálogo.",
+    "width": "Ancho",
+    "length": "Largo",
+    "depth": "Altura con sobrecolchón",
+    "fitNote": "Las indicaciones de 3.5, 5 y 6 ft describen el ancho. Compruebe por separado el largo y la altura total.",
+    "fitAction": "Encuentre sábanas según sus medidas",
+    "diagram": "Diagrama que muestra dónde medir el ancho, el largo y la altura del colchón",
+    "setTitle": "Elija las piezas de su juego de cama",
+    "setIntro": "Empiece por una sábana que se ajuste y elija después las fundas de almohada y la funda nórdica que necesite. Indique la cantidad de cada pieza en el presupuesto.",
+    "sheet": "Elija una sábana bajera ajustable",
+    "pillow": "Elija las fundas de almohada",
+    "duvet": "Elija una funda nórdica",
+    "sheetNote": "Compruebe las medidas del colchón y la altura total con sobrecolchón.",
+    "pillowNote": "Mida cada almohada e indique cuántas fundas necesita.",
+    "duvetNote": "Compruebe las medidas del relleno nórdico. La funda y el relleno son artículos separados.",
+    "browse": "Explorar opciones",
+    "setAction": "Indíquenos las piezas y cantidades",
+    "setNote": "Los dibujos ilustran los tipos de piezas. El contenido incluido y los precios requieren un presupuesto confirmado.",
+    "towelTitle": "Elija las toallas según el uso previsto",
+    "towelIntro": "Compare las medidas desplegadas, el peso indicado y los requisitos de lavandería; después examine una muestra física.",
+    "texture": "El rizo y los dobladillos de cerca",
+    "textureNote": "Textura de rizo ilustrativa; no es una fotografía de un SKU concreto. Examine una muestra real antes de elegir.",
+    "towelAction": "Compare toallas y alfombrillas de baño",
+    "careAction": "Lea la guía del primer lavado",
+    "steps": "Elija las piezas de ropa de cama"
+  },
+  "_site": {
+    "copy": {
+      "nav": [
+        "Inicio",
+        "Colecciones",
+        "Catálogo",
+        "Materiales",
+        "Medidas",
+        "Hoteles y B2B",
+        "Contacto"
+      ],
+      "titles": [
+        "El descanso, elegido con cuidado",
+        "Elija su ropa de cama",
+        "Catálogo de ropa de cama",
+        "Sábanas blancas",
+        "Consultas sobre colores",
+        "Componga su juego de cama",
+        "Toallas para hostelería",
+        "Guía práctica de tejidos",
+        "Conocer TENCEL™",
+        "Mida para un mejor ajuste",
+        "Consultas para hoteles y empresas",
+        "Envíos, devoluciones y cuidado",
+        "Hable con SlumbaZEN",
+        "El diario de la ropa de cama"
+      ],
+      "intro": "Textiles elegidos con cuidado para dormitorios tranquilos y espacios acogedores para sus huéspedes. Explore el catálogo y consulte los detalles que le importan.",
+      "shop": "Explorar el catálogo",
+      "enquire": "Preparar una consulta",
+      "copy": "Copiar los detalles de la consulta",
+      "copied": "Copiado",
+      "email": "Abrir consulta por correo electrónico",
+      "request": "Tipo de solicitud",
+      "quote": "Presupuesto",
+      "sample": "Consulta sobre muestras",
+      "quantity": "Cantidad",
+      "requirements": "Medidas, cantidades, material preferido, destino y plazos",
+      "availability": "Los precios registrados del catálogo se muestran en THB. Confirme el precio actual, la unidad de venta, la disponibilidad y las especificaciones finales antes de realizar el pedido.",
+      "representative": "Fotografía de catálogo compartida; confirme el artículo y el acabado exactos antes de pedir.",
+      "illustration": "Fotografía editorial ilustrativa",
+      "all": "Todos",
+      "filter": "Filtrar productos",
+      "reset": "Restablecer",
+      "results": "artículos",
+      "empty": "No hay artículos que coincidan. Pruebe otro filtro.",
+      "type": "Tipo de producto",
+      "material": "Material",
+      "size": "Medida",
+      "color": "Color",
+      "white": "Blanco",
+      "plain": "Liso",
+      "striped": "A rayas",
+      "price": "Precio (THB)",
+      "details": "Ver detalles",
+      "back": "Volver al catálogo",
+      "next": "Siguiente",
+      "previous": "Anterior",
+      "homeText": "Empiece por las medidas y el acabado que necesita. Explore sábanas blancas lisas o a rayas, piezas individuales y toallas; envíe una consulta detallada cuando lo desee.",
+      "colorText": "El catálogo actual incluye productos blancos. Indíquenos el color, las medidas y la cantidad que prefiere para que podamos comprobar si hay alguna opción adecuada. Esta consulta no confirma que el color esté disponible ni que pueda fabricarse por encargo.",
+      "setText": "Elija cada pieza que necesite: sábana bajera ajustable, fundas de almohada y, si lo desea, una funda nórdica aparte. Antes de realizar el pedido, solicite confirmación por escrito de todas las piezas incluidas, sus medidas y el precio total. La funda nórdica no incluye el relleno.",
+      "towelText": "Compare las medidas de las toallas con el uso previsto y su proceso de lavandería. El peso en libras por docena corresponde a doce toallas juntas; no es GSM. Solicite confirmación de la base del peso, la cantidad, la unidad de precio y las medidas del artículo concreto.",
+      "fabricText": "El algodón es una fibra; liso y a rayas describen el aspecto del tejido. CVC es una categoría de mezclas, por lo que debe comprobar la proporción exacta de algodón y poliéster de cada artículo. «Soft-Tex» es un nombre de catálogo y no determina la composición de las fibras. Compare productos equivalentes utilizando la ficha del proveedor y, cuando esté disponible, una muestra física.",
+      "threadText": "El número de hilos se basa en el recuento de los hilos de urdimbre y trama en una longitud determinada. Debe especificar el método de recuento y la unidad. Las bases de medición distintas no se pueden comparar simplemente cambiando una cifra. Solicite la especificación original del proveedor para el artículo que le interese.",
+      "tencelText": "TENCEL™ es la marca de fibras celulósicas de Lenzing, entre ellas Lyocell y Modal. El nombre de la fibra por sí solo no identifica la mezcla, la estructura ni los cuidados de un tejido terminado. Consulte la composición exacta y la documentación del producto antes de elegir su ropa de cama. La información general sobre fibras no confirma un producto ni una certificación de SlumbaZEN.",
+      "sizesText": "Mida el ancho, el largo y la altura total del colchón, incluido cualquier sobrecolchón. Compare las tres medidas con las de la sábana bajera ajustable concreta. Las indicaciones actuales del catálogo incluyen alturas de 10 y 12 pulgadas; no existe un ajuste universal para 14 pulgadas. Las fundas de almohada, de almohada cilíndrica y nórdicas requieren sus propias medidas.",
+      "width": "Ancho",
+      "length": "Largo",
+      "depth": "Altura del colchón",
+      "b2bText": "Describa su establecimiento, el número de habitaciones, las cantidades de cada pieza, las medidas de las camas, el tejido preferido y el destino de entrega. Elija a continuación una solicitud de presupuesto o una consulta sobre muestras. Debemos confirmar la disponibilidad, las cantidades mínimas, las condiciones de las muestras y los plazos de entrega antes de asumir cualquier compromiso.",
+      "policyText": "Antes de pagar, solicite un presupuesto desglosado que confirme los gastos de envío, si puede optar al envío gratuito, el plazo de entrega estimado, las condiciones de los artículos a medida y la garantía aplicable. Para devoluciones, solicite confirmación por escrito de los requisitos, quién asume el envío de devolución y el método y plazo de reembolso. Conserve el presupuesto y contacte con nosotros con la referencia del pedido y fotografías si un artículo llega dañado.",
+      "contactText": "Utilice los datos de contacto siguientes para consultar sobre un producto o un presupuesto. Confirme las visitas y las condiciones de recogida antes de desplazarse.",
+      "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Bangrak, Bangkok 10500, Thailand",
+      "map": "Buscar esta dirección en Google Maps",
+      "phone": "Llamar",
+      "articles": [
+        "Cómo cuidar sus sábanas",
+        "Algodón, estructura del tejido y número de hilos",
+        "Cómo elegir toallas para habitaciones de huéspedes"
+      ],
+      "care": [
+        "Empiece por la etiqueta de cuidado. Separe la ropa blanca de la de color y las sábanas de los artículos con cremalleras o ganchos que puedan enganchar el tejido. Trate las manchas cuanto antes con un método adecuado para el textil; no mezcle productos de limpieza.",
+        "Utilice la dosis de detergente adecuada para la carga y las condiciones locales del agua. Deje espacio suficiente para el aclarado. Siga la etiqueta respecto a la temperatura, los blanqueadores y el secado, en lugar de aplicar una misma regla a todos los tejidos.",
+        "Seque por completo antes de doblar y guarde en un lugar limpio y seco. Rote los textiles entre usos y revise los dobladillos y las gomas. Solicite las instrucciones de cuidado del producto concreto al realizar su consulta."
+      ],
+      "cotton": [
+        "La fibra y la estructura describen aspectos distintos. El algodón identifica la fibra; la estructura indica cómo se entrelazan los hilos. El aspecto a rayas por sí solo no determina la composición ni el número de hilos.",
+        "Compare las especificaciones de los proveedores con el mismo método de medición. El número de hilos combina los recuentos de urdimbre y trama en una longitud determinada; importan la unidad indicada y el tratamiento de los hilos de varios cabos. Una cifra mayor por sí sola no garantiza calidad.",
+        "Elija teniendo en cuenta el confort, el lavado y el ajuste. Solicite la mezcla exacta, la estructura, las medidas y la etiqueta de cuidado, y examine una muestra adecuada si está disponible. Compruebe las fundas de almohada y las sábanas por separado al componer un juego."
+      ],
+      "towels": [
+        "Empiece por el uso previsto: el secado de manos, el baño y la rotación de huéspedes requieren distintas medidas y formas de manejo. Adapte las toallas a sus estantes, equipos de lavandería y capacidad de secado.",
+        "Las libras por docena son una forma de expresar el peso de un lote: el peso corresponde a doce toallas. GSM indica la masa por metro cuadrado. Para convertir una unidad en otra se necesitan las medidas de cada toalla y una base de peso acordada; no compare directamente las cifras.",
+        "Para un presupuesto, especifique las medidas, la cantidad, el uso previsto y el destino de entrega. Consulte si el precio es por pieza o por docena y confirme las instrucciones de cuidado. Pruebe el lavado y el secado con una muestra adecuada si está disponible."
+      ],
+      "published": "Publicado",
+      "notFound": "Página no encontrada",
+      "sendNote": "Copie y revise los detalles; después llámenos para comentar su consulta. Abrir una opción de contacto no realiza un pedido."
+    },
+    "materialComparison": [
+      "Compare nombres de materiales",
+      "Qué indica la etiqueta",
+      "Nombre de una fibra; confirme la composición del producto terminado.",
+      "Categoría de mezclas de algodón y poliéster; confirme las proporciones exactas.",
+      "Nombre de catálogo; la composición debe confirmarse por separado.",
+      "Marca que abarca fibras Lyocell y Modal; confirme la fibra y la mezcla concretas."
+    ],
+    "delivery": [
+      "Envíe su consulta",
+      "Su nombre",
+      "Correo electrónico para nuestra respuesta",
+      "Enviar consulta",
+      "Enviando…",
+      "Hemos recibido su consulta. Esto no confirma un pedido. La disponibilidad, el precio y el plazo de entrega aún deben confirmarse.",
+      "No hemos podido confirmar la recepción. Sus datos siguen aquí; vuelva a intentarlo o copie el mensaje y contacte con nosotros.",
+      "Utilizamos los datos de contacto y los requisitos que facilita para responder a esta consulta. El mensaje se procesa y almacena a través del proveedor de alojamiento de nuestro sitio web, Netlify. Evite incluir información sensible.",
+      "Complete las cantidades anteriores antes de enviar.",
+      "Volver a SlumbaZEN",
+      "Seguir explorando"
+    ],
+    "photography": {
+      "short": "Ambientación ilustrativa",
+      "detail": "Ambientación de habitación ilustrativa; no es una fotografía de este SKU exacto. Utilice las especificaciones indicadas para comparar."
+    },
+    "shopping": {
+      "finder": "Encuentre su ropa de cama",
+      "finderIntro": "Empiece por las medidas que conoce. Compare las opciones del catálogo y confirme las demás especificaciones antes de pedir.",
+      "width": "Ancho nominal del colchón",
+      "depth": "Altura del colchón y el sobrecolchón (cm)",
+      "family": "Familia de materiales",
+      "finish": "Aspecto",
+      "any": "Cualquiera",
+      "show": "Buscar opciones",
+      "match": "Opciones del catálogo",
+      "matchNote": "Son opciones para considerar; el ajuste no está confirmado. Aún deben confirmarse el largo del colchón, las medidas finales y las tolerancias de fabricación.",
+      "noMatch": "Ninguna opción del catálogo coincide con estas preferencias. Modifique la selección o incluya sus medidas en una consulta.",
+      "compare": "Comparar",
+      "selected": "Seleccionado",
+      "remove": "Quitar",
+      "clear": "Borrar todo",
+      "compareTitle": "Su comparación",
+      "compareIntro": "Compare hasta tres productos con los mismos campos del catálogo. Las especificaciones que faltan siguen sin confirmar.",
+      "limit": "Puede comparar hasta tres productos. Quite uno para añadir otro.",
+      "close": "Cerrar",
+      "quoteSelected": "Preparar una consulta sobre estos artículos",
+      "recentClear": "Borrar los vistos recientemente",
+      "sessionNote": "Las selecciones se guardan en esta pestaña del navegador durante la sesión. Puede borrarlas en cualquier momento.",
+      "property": "Tipo de establecimiento",
+      "rooms": "Número de habitaciones",
+      "destination": "Destino de entrega",
+      "timing": "Fecha de entrega solicitada",
+      "dimensions": "Medidas o especificaciones necesarias",
+      "optional": "Opcional",
+      "hotel": "Hotel",
+      "resort": "Complejo turístico",
+      "apartment": "Apartamento con servicios",
+      "home": "Hogar",
+      "other": "Otro",
+      "choose": "Elegir",
+      "search": "Buscar en el catálogo",
+      "searchPlaceholder": "SKU o nombre del producto",
+      "clearDraft": "Borrar el borrador de la consulta",
+      "draftNote": "Revise o copie su mensaje y envíe la consulta con el formulario siguiente. Una consulta no realiza un pedido.",
+      "selection": "Productos seleccionados",
+      "quantityError": "Introduzca un número entero entre 1 y 1.000.000.",
+      "copyError": "No se ha podido copiar. Seleccione y copie el mensaje siguiente.",
+      "heroKicker": "Un confort más sereno",
+      "heroTitle": "Dé espacio a los momentos de descanso.",
+      "heroIntro": "Ropa de cama elegida con cuidado para su dormitorio y los espacios donde recibe a otros. Explore los detalles que le ayudarán a elegir.",
+      "heroShop": "Explorar la colección",
+      "heroHotel": "Para hoteles y hostelería",
+      "heroAlt": "Dormitorio ilustrativo con ropa de cama marfil y suave luz de la mañana",
+      "finderAlt": "Muestras ilustrativas de ropa de cama doblada y una cinta métrica",
+      "widthMatch": "El ancho del catálogo coincide con su selección",
+      "depthMatch": "La altura indicada cubre la medida introducida",
+      "category": "Tipo de producto",
+      "viewAll": "Ver todas las coincidencias",
+      "confirmed": "Compruebe los detalles",
+      "prepare": "Prepare su consulta",
+      "emptyCompare": "Elija productos del catálogo para iniciar una comparación.",
+      "fitNote": "Mida el ancho, el largo y la altura con cualquier sobrecolchón. Los nombres regionales de las medidas de cama por sí solos no determinan el ajuste.",
+      "finderLength": "Largo del colchón (cm)",
+      "finderLengthNote": "Este largo se incluirá en su consulta. Confirme el largo real de la sábana antes de pedir cualquier opción.",
+      "comparisonScroll": "Desplácese horizontalmente para ver los demás productos."
+    },
+    "spec": {
+      "specs": "Especificaciones del producto",
+      "recommendation": "Nota sobre este artículo",
+      "width": "Ancho",
+      "length": "Largo",
+      "nominal": "Ancho nominal del colchón",
+      "fit": "Altura de colchón especificada",
+      "size": "Medidas indicadas en el catálogo",
+      "thread": "Número de hilos",
+      "threadPending": "Solicite al proveedor el recuento por pulgada cuadrada y el método de recuento antes de pedir.",
+      "weight": "Peso indicado",
+      "weightPending": "Confirme si este peso corresponde a una docena (12 toallas) o a otra unidad antes de pedir. No es GSM.",
+      "confirm": "Confirme, por favor",
+      "inch": "in",
+      "cm": "cm",
+      "lb": "lb",
+      "care": "Requisitos de cuidado",
+      "careText": "Siga la etiqueta de cuidado del artículo concreto respecto al proceso de lavado, la temperatura y el método de secado. Compruebe la compatibilidad antes de incorporarlo a la lavandería de un hotel.",
+      "contents": "Contenido y cantidad de venta",
+      "pack": "Esta página describe un tipo de producto. Confirme en el presupuesto la cantidad por paquete de venta y cada pieza incluida.",
+      "questions": "Preguntas antes de elegir",
+      "qSize": "¿Qué medidas tiene este artículo?",
+      "qCount": "¿Se ha confirmado la base del número de hilos o del peso de la toalla?",
+      "qSet": "¿Qué incluye y cómo se pide?",
+      "pillow": "Compruebe el tipo de cierre y las medidas de la almohada antes de elegir.",
+      "bolster": "Confirme si las medidas corresponden al tejido en plano o a la circunferencia; no las interprete como un diámetro.",
+      "related": "Comparar artículos relacionados",
+      "viewImage": "Ampliar fotografía",
+      "close": "Cerrar fotografía",
+      "guide": "En esta página",
+      "top": "Volver arriba",
+      "recent": "Vistos recientemente"
+    },
+    "catalogue": {
+      "price": "Precio de catálogo",
+      "salesUnit": "Unidad de venta",
+      "salesPending": "Confirme si el precio corresponde a una pieza, un paquete o una docena.",
+      "note": "Detalles por confirmar",
+      "pillowNote": "El catálogo indica 20 × 30 × 6 pulgadas. Confirme a qué corresponde la medida de 6 pulgadas antes de elegir para su almohada.",
+      "fittedNote": "La medida nominal describe el ancho del colchón. Mida el largo y la altura total con cualquier sobrecolchón y confirme las medidas finales de la sábana.",
+      "countBasis": "Los recuentos proceden del catálogo y el propietario ha confirmado que se expresan por pulgada cuadrada. Consulte el método de recuento del proveedor al comparar artículos."
+    },
+    "productLabels": {
+      "Fitted Sheet": "Sábana bajera ajustable",
+      "Flat Sheet": "Sábana encimera",
+      "Duvet Cover": "Funda nórdica",
+      "Pillow Case": "Funda de almohada",
+      "Bolster Case": "Funda de almohada cilíndrica",
+      "Bedding Set": "Juego de cama",
+      "Towel": "Toalla",
+      "Soft-Tex": "Soft-Tex",
+      "Cotton": "Algodón",
+      "Cotton towel": "Toalla de algodón",
+      "CVC blend": "Mezcla CVC",
+      "Plain": "Liso",
+      "Striped": "A rayas",
+      "White": "Blanco",
+      "Standard Pillowcase": "Funda de almohada estándar",
+      "3.5 ft (10\" depth)": "3.5 ft (10\" de altura)",
+      "5 ft (10\" depth)": "5 ft (10\" de altura)",
+      "6 ft (12\" depth)": "6 ft (12\" de altura)"
+    },
+    "productUnits": {
+      "for": "para",
+      "ft": "ft",
+      "inch": "in",
+      "depth": "altura"
+    },
+    "productTemplates": {
+      "description": "{{type}} {{size}}, acabado {{pattern}}, de la familia de materiales {{material}}. Referencia {{sku}}.",
+      "meta": "{{type}} {{size}} · {{material}} · {{pattern}}. Consulte las especificaciones y solicite un presupuesto para {{sku}}.",
+      "reference": "Incluya la referencia {{sku}} en su consulta.",
+      "tips": {
+        "fittedSheet": "Mida el ancho, el largo y la altura total del colchón con el sobrecolchón. Solicite que confirmemos el ajuste.",
+        "flatSheet": "Compare las medidas del tejido con su colchón y deje margen para remeter la sábana por debajo.",
+        "duvetCover": "Compruebe las medidas reales del relleno nórdico y consulte el tipo de cierre. El relleno no está incluido.",
+        "pillowCase": "Compruebe las medidas de la almohada y consulte a qué corresponde la tercera medida del catálogo.",
+        "bolsterCase": "Confirme si las medidas se toman en plano o corresponden a la circunferencia; no las interprete como un diámetro.",
+        "towel": "Confirme el peso por docena y la unidad de venta. Las lb por docena no son GSM."
+      }
+    },
+    "ui": {
+      "routeLoading": "Cargando página…",
+      "routeError": "No se ha podido cargar esta página. Vuelva a intentarlo.",
+      "retry": "Volver a intentar",
+      "toolsError": "No se han podido cargar las herramientas de la página. Vuelva a cargarla.",
+      "pagination": "Paginación de resultados",
+      "footer": [
+        "Punto de contacto en Bangkok · Jewelry Trade Center",
+        "Abrir en Google Maps",
+        "Contactar por WhatsApp"
+      ],
+      "attributes": [
+        "Estructura y aspecto del tejido",
+        "Liso y a rayas describen el acabado visible; no determinan una estructura de percal o satén. Consulte la estructura de este artículo concreto.",
+        "Compare las características"
+      ],
+      "originalGallery": [
+        "Explore la galería de imágenes original",
+        "Imágenes de referencia conservadas del sitio web original. Confirme el artículo y el acabado reales antes de pedir."
+      ],
+      "heroCaption": "Ambientación ilustrativa",
+      "contact": {
+        "eyebrow": "El confort empieza con una conversación",
+        "heroAlt": "Luz cálida del día sobre una cama marfil y muestras de tejido en una mesa de madera",
+        "detailAlt": "Ropa de cama doblada y una cinta métrica sobre una mesa de madera",
+        "detailTitle": "Hablemos de medidas, tejidos y uso cotidiano",
+        "detailText": "Comparta las medidas de su colchón, las cantidades y el uso previsto, o las referencias de producto que esté considerando, para que podamos comprobar los detalles y preparar un presupuesto adecuado.",
+        "caption": "Ambientación ilustrativa"
+      },
+      "hospitality": {
+        "title": "Ambientes de hostelería pensados con cuidado",
+        "intro": "Imágenes editoriales para situar la elección de ropa de cama y de baño en el contexto de un alojamiento. Son escenas ilustrativas, no proyectos hoteleros identificados ni fotografías de un SKU concreto.",
+        "items": [
+          {
+            "title": "Una habitación lista para recibir huéspedes",
+            "alt": "Habitación de hotel acogedora con una cama blanca hecha y luz natural de la ventana",
+            "description": "Valore cómo encajan la textura, el color y la escala de los textiles en la habitación."
+          },
+          {
+            "title": "Preparar la cama",
+            "alt": "Manos del personal de habitaciones remetiendo una sábana encimera blanca bajo el colchón",
+            "description": "Elija los textiles teniendo en cuenta las medidas de la cama y su rutina real para prepararla."
+          },
+          {
+            "title": "Textiles de baño en uso",
+            "alt": "Toallas blancas dobladas sobre un mueble de lavabo de piedra en el baño de un hotel",
+            "description": "Adapte las medidas y las cantidades al uso de los huéspedes y a los ciclos de lavandería."
+          }
+        ]
+      }
+    }
+  }
+}

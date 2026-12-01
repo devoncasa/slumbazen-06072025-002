@@ -26,7 +26,8 @@
     "mobileNavigation": "Menu",
     "languageSwitcher": "Taal kiezen",
     "blog": "Het beddengoedjournal",
-    "collections": "Collecties"
+    "collections": "Collecties",
+    "languageError": "De taal kon niet laden. Probeer opnieuw of open de link in een nieuw tabblad."
   },
   "footer": {
     "companyName": "Slumba ZEN",
@@ -252,24 +253,45 @@
       "item1": {
         "title": "1. Katoen begrijpen",
         "description": "Katoen is een vezel. Effen en gestreept beschrijven het uiterlijk van een stof. CVC is een mengweefsel waarvan de verhouding katoen en polyester per artikel moet worden bevestigd. Soft-Tex is een catalogusnaam en zegt op zichzelf niets over de samenstelling. Vergelijk leveranciersspecificaties en, waar beschikbaar, een stofstaal.",
-        "linkText": "Meer over katoen"
+        "linkText": "Meer over katoen",
+        "image": {
+          "title": "Katoen begrijpen",
+          "alt": "Wit hotelbeddengoed met een matte katoenachtige afwerking, schuin vanaf het voeteneinde gezien",
+          "description": "Wit hotelbeddengoed met een matte katoenachtige afwerking, schuin vanaf het voeteneinde gezien. Illustratieve hotelscène. Bevestig vezelsamenstelling, constructie en prestaties aan de hand van de productspecificatie."
+        }
       },
       "item2": {
         "title": "2. TENCEL™ Lyocell en zachtheid",
         "description": "TENCEL™ is een merk van Lenzing voor cellulosevezels, waaronder Lyocell en Modal. De vezelnaam vertelt niet wat de samenstelling, weving of het onderhoud van een eindproduct is. Vraag om productspecificaties. Algemene vezelinformatie bevestigt geen SlumbaZEN-artikel of certificering.",
-        "linkText": "Wat is TENCEL™?"
+        "linkText": "Wat is TENCEL™?",
+        "image": {
+          "title": "TENCEL™ Lyocell en zachtheid",
+          "alt": "Licht beddengoed valt in zachte plooien op een hotelbed naast een helder raam",
+          "description": "Licht beddengoed valt in zachte plooien op een hotelbed naast een helder raam. Illustratieve hotelscène. Bevestig vezelsamenstelling, constructie en prestaties aan de hand van de productspecificatie."
+        }
       },
       "item3": {
         "title": "3. Soft-Tex en CVC vergelijken",
         "description": "Katoen is een vezel. Effen en gestreept beschrijven het uiterlijk van een stof. CVC is een mengweefsel waarvan de verhouding katoen en polyester per artikel moet worden bevestigd. Soft-Tex is een catalogusnaam en zegt op zichzelf niets over de samenstelling. Vergelijk leveranciersspecificaties en, waar beschikbaar, een stofstaal.",
-        "linkText": "Meer over Soft-Tex en CVC"
+        "linkText": "Meer over Soft-Tex en CVC",
+        "image": {
+          "title": "Soft-Tex en CVC vergelijken",
+          "alt": "Effen wit laken gevouwen op fijn gestreept beddengoed in een warm verlichte hotelkamer",
+          "description": "Effen wit laken gevouwen op fijn gestreept beddengoed in een warm verlichte hotelkamer. Illustratieve hotelscène. Bevestig vezelsamenstelling, constructie en prestaties aan de hand van de productspecificatie."
+        }
       },
       "item4": {
         "title": "4. Duidelijke specificaties",
         "description": "Draaddichtheid combineert de telling van ketting- en inslagdraden over een vastgelegde lengte. Vergelijk alleen dezelfde eenheid en telmethode. Vraag naar de oorspronkelijke specificatie van de leverancier.",
-        "linkText": "Stofkwaliteit beoordelen"
+        "linkText": "Stofkwaliteit beoordelen",
+        "image": {
+          "title": "Duidelijke specificaties",
+          "alt": "Kamermedewerker controleert de zoom en stiksels van een witte kussensloop naast het bed",
+          "description": "Kamermedewerker controleert de zoom en stiksels van een witte kussensloop naast het bed. Illustratieve hotelscène. Bevestig vezelsamenstelling, constructie en prestaties aan de hand van de productspecificatie."
+        }
       },
-      "ctaButton": "Alle stofinformatie bekijken"
+      "ctaButton": "Alle stofinformatie bekijken",
+      "imageCaption": "Illustratieve hotelscène"
     },
     "problems": {
       "mainTitle": "Kies voor comfort én dagelijks gebruik",
@@ -360,16 +382,16 @@
       "title": "Katoen en stofkwaliteit",
       "intro": "Katoen is een natuurlijke vezel. De kwaliteit van de stof hangt ook af van garen, weving en afwerking. Controleer de samenstelling en constructie per artikel.",
       "advantagesTitle": "Waarop letten bij katoen?",
-      "advantage1": "Beoordeel het ademend vermogen voor gebruik in een warm en vochtig klimaat.",
+      "advantage1": "Vergelijk het ademend vermogen aan de hand van een stofstaal en houd rekening met de vezelmix, weving en omstandigheden in de kamer.",
       "advantage2": "Controleer de vezelsamenstelling en ga niet alleen af op een handelsnaam.",
       "advantage3": "Controleer de krimptolerantie en het waslabel.",
-      "advantage4": "Voel zelf of de stof het natuurlijke comfort biedt dat u zoekt.",
+      "advantage4": "Voel aan een staal om de textuur en het comfort te kiezen die u prettig vindt.",
       "cta": "Katoenen artikelen bekijken"
     },
     "softTex": {
-      "title": "Soft-Tex in de catalogus",
+      "title": "Soft-Tex — gevoel en onderhoud vergelijken",
       "description": "Katoen is een vezel. Effen en gestreept beschrijven het uiterlijk van een stof. CVC is een mengweefsel waarvan de verhouding katoen en polyester per artikel moet worden bevestigd. Soft-Tex is een catalogusnaam en zegt op zichzelf niets over de samenstelling. Vergelijk leveranciersspecificaties en, waar beschikbaar, een stofstaal.",
-      "advantagesTitle": "Wat controleren bij Soft-Tex?",
+      "advantagesTitle": "Wat u aan een Soft-Tex-staal kunt beoordelen",
       "advantage1": "Beoordeel de gewenste zachtheid met een staal.",
       "advantage2": "Vraag naar de was- en strijkvoorschriften van het artikel.",
       "advantage3": "Test het drooggedrag in uw eigen wasproces.",
@@ -385,10 +407,10 @@
       "advantage4": "Beoordeel geschiktheid voor vaak wassen en uw vervangingsbudget."
     },
     "tencel": {
-      "title": "TENCEL™ Lyocell en comfort",
+      "title": "TENCEL™ Lyocell — gevoel en valling",
       "description": "TENCEL™ is een merk van Lenzing voor cellulosevezels, waaronder Lyocell en Modal. De vezelnaam vertelt niet wat de samenstelling, weving of het onderhoud van een eindproduct is. Vraag om productspecificaties. Algemene vezelinformatie bevestigt geen SlumbaZEN-artikel of certificering.",
-      "advantage1": "Beoordeel de gladde, zachte uitstraling op een stofstaal.",
-      "advantage2": "Beoordeel ademend vermogen en vochtgedrag van de afgewerkte stof.",
+      "advantage1": "Vergelijk gladheid, zachtheid en valling aan de hand van een staal van de afgewerkte stof.",
+      "advantage2": "Beoordeel ademend vermogen en vochtcomfort samen met de vezelmix, weving en omstandigheden in de kamer.",
       "advantage3": "Vraag om tests voordat u uitgaat van antibacteriële eigenschappen.",
       "advantage4": "Huidcomfort verschilt. Beoordeel eerst een staal.",
       "cta": "TENCEL™ begrijpen"
@@ -398,7 +420,7 @@
       "item1": {
         "title": "Is een hogere draaddichtheid altijd beter?",
         "content": "Nee. Naast draaddichtheid tellen ook de vezel, het garen, de weving en de afwerking mee.",
-        "point1": "Vezelkwaliteit beoordelen, bijvoorbeeld de lengte van katoenvezels.",
+        "point1": "Vezellengte en vezelkwaliteit zijn van belang, maar de aanduiding langstapelig katoen alleen garandeert geen kwaliteit van de afgewerkte stof.",
         "point2": "Draaddichtheid combineert de telling van ketting- en inslagdraden over een vastgelegde lengte. Vergelijk alleen dezelfde eenheid en telmethode. Vraag naar de oorspronkelijke specificatie van de leverancier."
       },
       "item2": {
@@ -419,9 +441,9 @@
         "link": "ons team raadplegen",
         "segment2": " en vragen naar samenstelling en dikte, zeker bij grotere bestellingen."
       },
-      "tip2": "Controleer de garenkwaliteit en beoordeel pluisvorming na een proefwas. De vezelnaam alleen voorspelt de levensduur niet.",
-      "tip3": "Katoensatijn voelt doorgaans glad aan en heeft een lichte glans. Percale heeft meestal een matter, frisser en knisperender gevoel. Vergelijk een staal.",
-      "tip4": "Een hoge telling kan ontstaan door getwijnde draden anders te tellen. Vraag de telmethode op en beoordeel ook vezel, weving en stofgewicht.",
+      "tip2": "Vergelijk vezelkwaliteit en stofconstructie en beoordeel een staal na het wassen op pilling, losse pluisjes en comfort. Vraag waar beschikbaar om relevante producttests.",
+      "tip3": "Satijnbinding heeft vaak een glad, licht glanzend oppervlak; perkal voelt vaak wat knisperender aan. Vergelijk de afgewerkte stof, inclusief vezelmix en afwerking, om het gewenste gevoel te kiezen.",
+      "tip4": "Vraag hoe getwijnde garens worden geteld, omdat telmethoden verschillende aantallen kunnen opleveren. Beoordeel vezelkwaliteit, weving en gevoel samen met de draaddichtheid.",
       "tip5": "Stem de hoekhoogte van het hoeslaken af op de totale matrasdikte, inclusief topper."
     },
     "faq": {
@@ -459,11 +481,11 @@
     "featuresTitle": "Eigenschappen om te beoordelen",
     "features": {
       "item1": {
-        "title": "Een glad en zacht gevoel",
-        "description": "Voel op een staal hoe zacht en glad het weefsel daadwerkelijk is."
+        "title": "Oppervlaktegevoel en valling",
+        "description": "Voel aan een staal van de afgewerkte stof om gladheid, zachtheid en valling te beoordelen. Vergelijk hoe de stof op uw huid aanvoelt voordat u kiest."
       },
       "item2": {
-        "title": "Ademend vermogen en slaapcomfort",
+        "title": "Ademend vermogen en comfort",
         "description": "Cellulosevezels nemen vocht op. Het comfort hangt ook af van samenstelling, weving en het slaapkamerklimaat."
       },
       "item3": {
@@ -471,7 +493,7 @@
         "description": "Ga zonder producttests niet uit van antibacteriële of anti-huisstofmijteigenschappen. Volg het waslabel voor wassen en opbergen."
       },
       "item4": {
-        "title": "Comfort voor de gevoelige huid",
+        "title": "Beoordeel het huidcomfort met een staal",
         "description": "Comfort verschilt per persoon en stof. Beoordeel een staal en controleer de samenstelling."
       },
       "item5": {
@@ -851,7 +873,7 @@
       "step3_item1": "Kies een mild wasmiddel dat bij de katoenvezels en uw machine past.",
       "step3_item2": "Gebruik bleekmiddel alleen als label en leverancier dit toestaan.",
       "step4_title": "4. Zorgvuldig drogen",
-      "step4_item1": "Volg de toegestane droogtemperatuur om krimp en stugheid te beperken.",
+      "step4_item1": "Gebruik de droogmethode en temperatuur die het waslabel van dit artikel en de leverancier toestaan.",
       "step4_item2": "Drogerballen kunnen de vezels helpen losmaken, mits geschikt voor het artikel en uw droger.",
       "step5_title": "5. Onderhoud op langere termijn",
       "step5_item1": "Plan het wassen volgens gebruik en de hygiëneprocedures van uw accommodatie.",
@@ -866,7 +888,7 @@
       "step9_item1": "Laat de voorraad regelmatig rouleren voor gelijkmatige slijtage in plaats van steeds dezelfde handdoeken te gebruiken.",
       "step10_title": "10. Stugge of muffe handdoeken",
       "step10_item1": "Controleer dosering, spoeling en droging. Overleg met de leverancier voordat u bijzondere middelen of behandelprogramma’s gebruikt.",
-      "conclusion": "✅ Een passende eerste wasbeurt, goede spoeling en volledig drogen helpen bij absorptie, geurbeheersing en zorgvuldig voorraadonderhoud."
+      "conclusion": "Een passende eerste was helpt resten te verwijderen en maakt handdoeken klaar voor gebruik. Volg het waslabel en beoordeel het absorptievermogen na wassen en drogen."
     },
     "careInstructions": {
       "title": "Handdoeken onderhouden",
@@ -879,8 +901,8 @@
         "explanation": "Agressieve middelen kunnen katoenvezels aantasten. Gebruik een mild middel en volg de voorschriften van label en leverancier."
       },
       "tip3": {
-        "title": "Op lage temperatuur drogen of aan de lijn laten drogen",
-        "explanation": "Kies de toegestane droogtemperatuur. Drogen aan de lijn kan energie besparen. Zorg altijd voor volledige droging."
+        "title": "Drogen volgens het waslabel van het artikel",
+        "explanation": "Controleer welke droogmethode en temperatuur zijn toegestaan. Laat handdoeken volledig drogen voordat u ze opbergt en bevestig de geschiktheid met de leverancier voordat u een hotelwasprogramma gebruikt."
       },
       "tip4": {
         "title": "Wasverzachter kan de absorptie verminderen",

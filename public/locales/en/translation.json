@@ -26,7 +26,8 @@
     "mobileNavigation": "Menu",
     "languageSwitcher": "Language switcher",
     "blog": "The linen journal",
-    "collections": "Collections"
+    "collections": "Collections",
+    "languageError": "The language could not load. Try again or open the link in a new tab."
   },
   "footer": {
     "companyName": "Slumba ZEN",
@@ -75,7 +76,7 @@
       "all": "All Fabrics",
       "softTex": "Soft-Tex",
       "cotton100": "Cotton 100%",
-      "cottonAntiDust": "Anti-Dust Mite Cotton",
+      "cottonAntiDust": "Cotton",
       "cvc50": "CVC 50/50",
       "cvc60": "CVC 60/40",
       "cottonTowel": "Cotton Towel",
@@ -138,7 +139,7 @@
     "showLess": "Show Less"
   },
   "product": {
-    "tcUnitFormat": "{{count}} threads per 10 cm²",
+    "tcUnitFormat": "{{count}} threads per square inch",
     "weightUnitFormat": "{{count}} lbs per dozen",
     "per_dozen": "dozen"
   },
@@ -252,24 +253,45 @@
       "item1": {
         "title": "1. Understanding cotton",
         "description": "Cotton is a fiber; plain and striped describe a fabric’s appearance. CVC is a blend category, so the exact cotton/polyester proportions must be checked for each item. “Soft-Tex” is a catalogue name and does not establish fiber composition. Compare like-for-like using the supplier’s specification and a physical sample where available.",
-        "linkText": "Learn About Cotton"
+        "linkText": "Learn About Cotton",
+        "image": {
+          "title": "Understanding cotton",
+          "alt": "White hotel bedding with a matte cotton-style finish, seen diagonally from the foot of the bed",
+          "description": "White hotel bedding with a matte cotton-style finish, seen diagonally from the foot of the bed. Illustrative hotel-room scene. Confirm fibre composition, construction and performance from each product’s specification."
+        }
       },
       "item2": {
         "title": "2. Tencel™ Lyocell: Softness, Innovated",
         "description": "TENCEL™ is Lenzing’s brand of cellulosic fibers, including Lyocell and Modal. The fiber name alone does not identify a finished fabric’s blend, weave or care requirements. Ask about the exact composition and supporting product information before selecting bedding. General fiber information does not confirm a SlumbaZEN product or certification.",
-        "linkText": "What is Tencel™?"
+        "linkText": "What is Tencel™?",
+        "image": {
+          "title": "Tencel™ Lyocell: Softness, Innovated",
+          "alt": "Pale bedding draping softly on a hotel bed beside a bright window",
+          "description": "Pale bedding draping softly on a hotel bed beside a bright window. Illustrative hotel-room scene. Confirm fibre composition, construction and performance from each product’s specification."
+        }
       },
       "item3": {
         "title": "3. Compare Soft-Tex & CVC",
         "description": "Cotton is a fiber; plain and striped describe a fabric’s appearance. CVC is a blend category, so the exact cotton/polyester proportions must be checked for each item. “Soft-Tex” is a catalogue name and does not establish fiber composition. Compare like-for-like using the supplier’s specification and a physical sample where available.",
-        "linkText": "Explore Soft-Tex & CVC"
+        "linkText": "Explore Soft-Tex & CVC",
+        "image": {
+          "title": "Compare Soft-Tex & CVC",
+          "alt": "Plain folded white sheet over fine striped bedding in a warmly lit hotel room",
+          "description": "Plain folded white sheet over fine striped bedding in a warmly lit hotel room. Illustrative hotel-room scene. Confirm fibre composition, construction and performance from each product’s specification."
+        }
       },
       "item4": {
         "title": "4. Transparent Quality & Reliable Information",
         "description": "Thread count is based on warp and filling yarn counts over a stated length. It should include the counting method and unit. Different measurement bases cannot be compared by simply changing a number. Enquire for the supplier’s original specification for the item you want.",
-        "linkText": "Understand Fabric Quality"
+        "linkText": "Understand Fabric Quality",
+        "image": {
+          "title": "Transparent Quality & Reliable Information",
+          "alt": "Hotel housekeeper checking a white pillowcase hem and stitching beside the bed",
+          "description": "Hotel housekeeper checking a white pillowcase hem and stitching beside the bed. Illustrative hotel-room scene. Confirm fibre composition, construction and performance from each product’s specification."
+        }
       },
-      "ctaButton": "View All Fabric Details"
+      "ctaButton": "View All Fabric Details",
+      "imageCaption": "Illustrative hotel-room scene"
     },
     "problems": {
       "mainTitle": "Choose for comfort and practical use",
@@ -360,16 +382,16 @@
       "title": "Cotton — understanding the fabric",
       "intro": "Cotton is a natural fiber. Finished fabric performance depends on fiber quality, yarn, weave and finishing. Confirm composition and construction for each item.",
       "advantagesTitle": "What to compare when selecting cotton",
-      "advantage1": "Excellent breathability allows your skin to breathe, perfect for hot and humid climates.",
+      "advantage1": "Compare breathability using a finished-fabric sample, considering the blend, weave and room conditions.",
       "advantage2": "Check fiber composition rather than relying on a trade name.",
       "advantage3": "Check shrinkage allowance and the item’s care label.",
-      "advantage4": "Provides a relaxing, authentically natural feeling for every rest.",
+      "advantage4": "Feel a sample to choose the texture and comfort you prefer.",
       "cta": "Browse cotton items"
     },
     "softTex": {
-      "title": "Soft-Tex™ - Extra Soft, Easy Care",
+      "title": "Soft-Tex — compare feel and care",
       "description": "Cotton is a fiber; plain and striped describe a fabric’s appearance. CVC is a blend category, so the exact cotton/polyester proportions must be checked for each item. “Soft-Tex” is a catalogue name and does not establish fiber composition. Compare like-for-like using the supplier’s specification and a physical sample where available.",
-      "advantagesTitle": "Advantages of Soft-Tex™:",
+      "advantagesTitle": "What to assess in a Soft-Tex sample",
       "advantage1": "Assess a sample for the softness you prefer.",
       "advantage2": "Ask about the item’s wash process and ironing needs.",
       "advantage3": "Check drying performance with the actual laundry system.",
@@ -385,10 +407,10 @@
       "advantage4": "Assess suitability for repeated laundering and the replacement budget."
     },
     "tencel": {
-      "title": "Tencel™ Lyocell - The Ultimate in Softness",
+      "title": "TENCEL™ Lyocell — feel and drape",
       "description": "TENCEL™ is Lenzing’s brand of cellulosic fibers, including Lyocell and Modal. The fiber name alone does not identify a finished fabric’s blend, weave or care requirements. Ask about the exact composition and supporting product information before selecting bedding. General fiber information does not confirm a SlumbaZEN product or certification.",
-      "advantage1": "Silky smooth, offering an exceptionally soft and luxurious feel on the skin.",
-      "advantage2": "Excellent breathability and moisture management, keeping you cool and comfortable.",
+      "advantage1": "Compare smoothness, softness and drape on a finished-fabric sample.",
+      "advantage2": "Assess breathability and moisture comfort alongside the blend, weave and room conditions.",
       "advantage3": "Ask for test evidence before assuming antibacterial performance of a finished fabric.",
       "advantage4": "Skin comfort varies; assess a sample before choosing.",
       "cta": "Understanding TENCEL™"
@@ -398,7 +420,7 @@
       "item1": {
         "title": "'Higher Thread Density = Always Better?'",
         "content": "Not always true! Fabric quality is not measured by density alone but also depends on other crucial factors:",
-        "point1": "Fiber Type: For example, long-staple cotton is better than short-staple.",
+        "point1": "Fibre length and quality matter, but a long-staple cotton label alone does not guarantee finished-fabric quality.",
         "point2": "Thread count is based on warp and filling yarn counts over a stated length. It should include the counting method and unit. Different measurement bases cannot be compared by simply changing a number. Enquire for the supplier’s original specification for the item you want."
       },
       "item2": {
@@ -419,9 +441,9 @@
         "link": "consult our experts",
         "segment2": " to ask about the fabric and thickness before deciding, especially for large orders."
       },
-      "tip2": "Avoid fabrics made from short-staple Cotton or low-quality Polyester Blends, as they tend to pill easily and shed during washing, leading to a short lifespan and discomfort.",
-      "tip3": "A Sateen weave will give a soft, slightly glossy surface, ideal for luxury. A Percale weave will provide a firm, crisp, and cool feel, suitable for hot weather and those who prefer freshness.",
-      "tip4": "Beware of overly inflated density numbers, as it's often achieved by counting multi-ply threads as single threads, making the fabric too thick and heavy, stuffy, and not adding to comfort. Focus on fiber quality and weave.",
+      "tip2": "Compare fibre quality and fabric construction, then assess a washed sample for pilling, loose lint and comfort. Ask for relevant product test information where available.",
+      "tip3": "Sateen often has a smooth, slightly lustrous surface; percale often feels crisper. Compare the finished fabric, including its blend and finish, to choose the feel you prefer.",
+      "tip4": "Ask how plied yarns are counted, as counting methods can produce different numbers. Assess fibre quality, weave and feel alongside thread count.",
       "tip5": "Consider the thickness of your mattress: Choose a fitted sheet with a pocket depth appropriate for your mattress thickness to ensure a snug fit that doesn't slip off easily."
     },
     "faq": {
@@ -459,11 +481,11 @@
     "featuresTitle": "Key Features of Tencel™ Fabric You'll Love",
     "features": {
       "item1": {
-        "title": "Silky Smooth, Luxurious Feel",
-        "description": "Tencel™ has an exceptionally smooth and soft surface, providing superior skin comfort, like a gentle caress, creating a luxurious sleep experience."
+        "title": "Surface feel and drape",
+        "description": "Feel a finished-fabric sample to assess smoothness, softness and drape. Compare how it feels against your skin before choosing."
       },
       "item2": {
-        "title": "Excellent Breathability for a Cool Night",
+        "title": "Breathability and comfort",
         "description": "Cellulosic fibers interact with moisture, while comfort in use also depends on composition, weave and room conditions."
       },
       "item3": {
@@ -471,7 +493,7 @@
         "description": "Do not assume antibacterial or anti-mite performance without item-specific tests. Follow the care label for laundering and storage."
       },
       "item4": {
-        "title": "Gentle on Sensitive Skin, Like a Soothing Embrace",
+        "title": "Assess comfort on your skin with a sample",
         "description": "Skin comfort varies by person and fabric. Assess a sample and confirm composition before selecting."
       },
       "item5": {
@@ -851,7 +873,7 @@
       "step3_item1": "Use a mild, non-bio or low-sudsing detergent that won't damage the cotton fibers.",
       "step3_item2": "Use bleach only if permitted by the care label and supplier.",
       "step4_title": "4. Proper Drying",
-      "step4_item1": "Use a medium heat setting for drying to prevent shrinkage or stiffness.",
+      "step4_item1": "Use the drying method and temperature permitted by this item’s care label and supplier.",
       "step4_item2": "If using a dryer, add dryer balls to help fluff the towel fibers and prevent them from clumping.",
       "step5_title": "5. Long-Term Care",
       "step5_item1": "Schedule laundering according to use and the property’s hygiene process.",
@@ -866,7 +888,7 @@
       "step9_item1": "For hotels and high-use environments, regularly rotate your stock of towels. This ensures even wear and tear across all towels, extending the overall life of your inventory instead of overusing a few favorites.",
       "step10_title": "10. Refreshing Stiff or Musty Towels",
       "step10_item1": "If towels become stiff or musty, check detergent dosage, rinsing and drying. Ask the supplier before using special chemicals or treatment cycles.",
-      "conclusion": "✅ Summary: Washing towels correctly the first time helps them achieve maximum absorbency, prevents residual odors, and reduces long-term linting or pilling. Ideal for hotels looking to maintain quality and a professional, clean brand image."
+      "conclusion": "An appropriate first wash helps remove residues and prepares towels for use. Follow the care label and assess absorbency after washing and drying."
     },
     "careInstructions": {
       "title": "Towel Care Instructions",
@@ -879,8 +901,8 @@
         "explanation": "Harsh chemicals like bleach and optical brighteners can damage the cotton fibers, reducing the towel's lifespan and softness. For long-term durability and guest safety, we recommend using a mild, bleach-free detergent."
       },
       "tip3": {
-        "title": "Tumble dry low or hang to air-dry",
-        "explanation": "Use a low heat setting when tumble drying to prevent fiber breakdown and stiffness. For maximum energy efficiency and to maintain the fabric's natural softness, hanging them to air-dry is an excellent alternative."
+        "title": "Dry according to the item’s care label",
+        "explanation": "Check which drying method and temperature are permitted. Dry towels completely before storing, and confirm suitability with the supplier before using a hotel laundry cycle."
       },
       "tip4": {
         "title": "Do not use fabric softeners – it may reduce absorbency",

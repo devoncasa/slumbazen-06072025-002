@@ -1,0 +1,1405 @@
+{
+  "nav": {
+    "home": "Kediaman",
+    "bedding": "Kelengkapan katil & lain-lain",
+    "towels": "Tuala hotel",
+    "learn": "Maklumat teknikal",
+    "shopItems": {
+      "collections": "Koleksi utama",
+      "gallery": "Katalog utama",
+      "whiteSheets": "Cadar putih",
+      "premiumColors": "Warna pilihan",
+      "beddingSets": "Set kelengkapan katil lengkap"
+    },
+    "learnItems": {
+      "materials": "Maklumat jenis fabrik",
+      "whatIsTencel": "Apakah Tencel™?",
+      "sizes": "Saiz yang tersedia",
+      "blog": "Blog"
+    },
+    "hotelB2B": "Untuk hotel & rakan niaga (B2B)",
+    "shippingWarranty": "Penghantaran & waranti",
+    "contact": "Hubungi kami",
+    "openMenu": "Buka menu utama",
+    "closeMenu": "Tutup menu",
+    "mainNavigation": "Navigasi utama",
+    "mobileNavigation": "Menu",
+    "languageSwitcher": "Pilihan bahasa",
+    "blog": "Jurnal linen",
+    "collections": "Koleksi",
+    "languageError": "Bahasa tidak dapat dimuatkan. Cuba lagi atau buka pautan dalam tab baharu."
+  },
+  "footer": {
+    "companyName": "Slumba ZEN",
+    "companyNameRich": "Slumba ZEN",
+    "contactUs": "Hubungi kami",
+    "allRightsReserved": "Hak cipta terpelihara",
+    "sitemapLinks": {
+      "collections": "Koleksi",
+      "materials": "Bahan",
+      "hotels": "Untuk hotel & B2B",
+      "gallery": "Galeri",
+      "delivery": "Penghantaran & waranti",
+      "contact": "Hubungi kami"
+    },
+    "exploreTitle": "Terokai",
+    "aboutUsSnippet": "Tekstil yang dipilih dengan teliti untuk bilik tidur yang tenang dan ruang tetamu yang mesra. Terokai katalog dan tanyakan butiran yang penting bagi anda.",
+    "followOnFacebook": "Ikuti kami di Facebook",
+    "followOnInstagram": "Ikuti kami di Instagram",
+    "followOnTikTok": "Ikuti kami di TikTok",
+    "followOnYouTube": "Ikuti kami di YouTube",
+    "followOnTwitter": "Ikuti kami di Twitter",
+    "followOnLinkedIn": "Ikuti kami di LinkedIn",
+    "followOnPinterest": "Ikuti kami di Pinterest"
+  },
+  "galleryPage": {
+    "title": "Galeri produk",
+    "description": "Lihat tekstur, warna dan idea penggayaan kelengkapan katil, kemudian bandingkan ukuran serta butiran produk katalog yang menarik minat anda.",
+    "filterTitle": "Tapis mengikut keperluan anda",
+    "filterProductType": "Jenis produk:",
+    "filterFabric": "Jenis fabrik:",
+    "filterSize": "Saiz:",
+    "filterTC": "Kiraan benang:",
+    "filterPrice": "Julat harga (THB):",
+    "productTypes": {
+      "all": "Semua jenis",
+      "fittedSheet": "Cadar bergetah",
+      "flatSheet": "Cadar rata",
+      "duvetCover": "Sarung duvet",
+      "pillowCase": "Sarung bantal",
+      "bolsterCase": "Sarung bantal peluk",
+      "beddingSet": "Set kelengkapan katil",
+      "towel": "Tuala",
+      "title": "Jenis produk"
+    },
+    "fabricTypes": {
+      "all": "Semua fabrik",
+      "softTex": "Soft-Tex",
+      "cotton100": "Kapas 100%",
+      "cottonAntiDust": "Kapas",
+      "cvc50": "CVC 50/50",
+      "cvc60": "CVC 60/40",
+      "cottonTowel": "Tuala kapas",
+      "title": "Bahan"
+    },
+    "sizes": {
+      "all": "Semua saiz",
+      "s35_10": "3.5 kaki (kedalaman 10 inci)",
+      "q50_10": "5 kaki (kedalaman 10 inci)",
+      "k60_12": "6 kaki (kedalaman 12 inci)",
+      "flat_s35": "72\" × 110\" (untuk 3.5 kaki)",
+      "flat_q50": "90\" × 110\" (untuk 5 kaki)",
+      "flat_k60": "110\" × 110\" (untuk 6 kaki)",
+      "duvet_s35": "70\" × 90\" (untuk 3.5 kaki)",
+      "duvet_q50": "90\" × 90\" (untuk 5 kaki)",
+      "duvet_k60": "100\" × 90\" (untuk 6 kaki)",
+      "pillow_std": "Sarung bantal standard",
+      "bolster_14x44": "14″ × 44″",
+      "bolster_27x40": "27″ × 40″",
+      "towel_std": "27\" × 54\"",
+      "towel_large": "30\" × 60\"",
+      "title": "Saiz"
+    },
+    "tcRanges": {
+      "all": "Semua peringkat",
+      "low": "400",
+      "medium": "500",
+      "high": "600+",
+      "title": "Kiraan benang"
+    },
+    "resultsInfoPaginated": "Memaparkan {{count}} daripada {{total}} produk (Halaman {{currentPage}} daripada {{totalPages}})",
+    "noResults": {
+      "title": "Tiada produk yang sepadan",
+      "description": "Cuba ubah penapis anda.",
+      "button": "Tetapkan semula penapis"
+    },
+    "noProductsFound": "Tiada produk ditemui",
+    "noProductsSuggestion": "Cuba laraskan penapis carian anda.",
+    "clearFilters": "Kosongkan penapis",
+    "prevPage": "Sebelumnya",
+    "nextPage": "Seterusnya",
+    "paginationLabel": "Penomboran halaman hasil carian",
+    "paginationNav": "Halaman {{currentPage}} daripada {{totalPages}}",
+    "filtersTitle": "Penapis",
+    "resetFilters": "Tetapkan semula penapis",
+    "resultsFound": "{{count}} produk",
+    "priceRange": {
+      "title": "Harga"
+    }
+  },
+  "beddingSetCard": {
+    "specFabric": "Fabrik",
+    "specTC": "Kiraan benang",
+    "specWeight": "Berat",
+    "specSize": "Saiz",
+    "productType": "Jenis",
+    "specPattern": "Corak",
+    "contactToOrder": "Hubungi kami untuk memesan",
+    "showMore": "Baca lagi",
+    "showLess": "Tunjukkan kurang"
+  },
+  "product": {
+    "tcUnitFormat": "{{count}} benang setiap inci persegi",
+    "weightUnitFormat": "{{count}} lb setiap dozen",
+    "per_dozen": "dozen"
+  },
+  "deliveryWarrantyPage": {
+    "mainTitle": "Dasar penghantaran & waranti",
+    "shippingPolicyTitle": "📦 Dasar penghantaran",
+    "domesticShippingTitle": "🚚 Penghantaran dalam negara (Thailand)",
+    "domesticTimeTitle": "Tempoh penghantaran",
+    "domesticTimeDesc": "Sahkan anggaran penghantaran dalam sebut harga mengikut produk, kuantiti dan destinasi.",
+    "domesticServicesTitle": "Perkhidmatan penghantaran",
+    "domesticServicesDesc": "Sahkan syarikat penghantaran dan kaedah pembayaran yang disokong sebelum membuat pesanan.",
+    "domesticFreeShippingTitle": "Penghantaran percuma",
+    "domesticFreeShippingDesc": "Tanyakan caj penghantaran dan kelayakan penghantaran percuma untuk pesanan anda sebelum membuat pembayaran.",
+    "domesticPackagingTitle": "Pembungkusan",
+    "domesticPackagingDesc": "Sahkan pembungkusan yang sesuai untuk produk dan destinasi. Gambar editorial tidak menunjukkan pembungkusan sebenar kedai.",
+    "internationalShippingTitle": "✈️ Penghantaran antarabangsa",
+    "internationalCountriesTitle": "Negara destinasi penghantaran",
+    "internationalCountriesDesc": "Berikan negara, bandar dan poskod supaya ketersediaan perkhidmatan serta sekatan dapat disemak.",
+    "internationalCompaniesTitle": "Syarikat penghantaran",
+    "internationalCompaniesDesc": "Sahkan syarikat penghantaran, kaedah penjejakan dan pihak yang bertanggungjawab terhadap urusan di destinasi dalam sebut harga.",
+    "internationalCostTitle": "Kos penghantaran",
+    "internationalCostDesc": "Minta jumlah terperinci bagi barangan, penghantaran, cukai dan caj berkaitan sebelum membuat pembayaran.",
+    "internationalDocsTitle": "Dokumen penghantaran",
+    "internationalDocsDesc": "Nyatakan dokumen yang diperlukan serta butiran pengimport supaya dokumen yang boleh disediakan dapat disahkan.",
+    "warrantyPolicyTitle": "✅ Dasar waranti dan pemulangan",
+    "returnExchangePolicyTitle": "Dasar pertukaran/pemulangan",
+    "returnPeriodTitle": "Tempoh permohonan pertukaran/pemulangan",
+    "returnPeriodDesc": "Sahkan tempoh pelaporan yang terpakai kepada pesanan dalam sebut harga atau terma bertulis.",
+    "returnConditionsTitle": "Syarat pertukaran/pemulangan",
+    "returnCondition1": "Rekodkan keadaan produk semasa diterima.",
+    "returnCondition2": "Dapatkan nasihat sebelum membasuh atau menggunakan produk sementara isu sedang disemak.",
+    "returnCondition3": "Simpan pembungkusan, label dan butiran pesanan untuk penilaian.",
+    "returnReasonTitle": "Nota",
+    "returnReasonDesc": "Laporkan isu berserta rujukan pesanan dan gambar supaya terma yang berkenaan dapat disemak.",
+    "returnProcessTitle": "Proses pertukaran/pemulangan",
+    "returnProcessStep1": "Hubungi pasukan kami, jelaskan isu dan lampirkan gambar produk yang jelas.",
+    "returnProcessStep2": "Tunggu pasukan kami memeriksa produk dan memaklumkan hasil penilaian.",
+    "returnProcessStep3": "Sahkan penilaian, tanggungjawab kos penghantaran balik serta kaedah dan tempoh bayaran balik secara bertulis.",
+    "careInstructionsTitle": "🧼 Arahan penjagaan produk",
+    "careWashTitle": "Membasuh",
+    "careWashDesc": "Gunakan program dan suhu basuhan yang dinyatakan pada label penjagaan produk.",
+    "careBleachTitle": "Peluntur",
+    "careBleachDesc": "Gunakan peluntur hanya jika dibenarkan pada label penjagaan, dan jangan mencampurkan bahan kimia sendiri.",
+    "careDryTitle": "Mengeringkan",
+    "careDryDesc": "Keringkan mengikut label penjagaan dan elakkan menyimpan tekstil yang masih lembap.",
+    "careIronTitle": "Menyeterika",
+    "careIronDesc": "Semak simbol seterika dan tahap haba yang sesuai dengan komposisi fabrik.",
+    "moreQuestionsTitle": "📲 Ada soalan lain?",
+    "moreQuestionsDesc": "Hubungi +66 81 851 9922 untuk membincangkan pesanan anda.",
+    "commitmentText": "🌟 Kami berusaha menyediakan produk dan khidmat selepas jualan yang menyokong keselesaan tidur anda."
+  },
+  "contactPage": {
+    "mainTitle": "Hubungi Slumba ZEN",
+    "subtitle": "Hubungi kami jika anda mempunyai soalan tentang produk, memerlukan sebut harga B2B atau ingin melawat bilik pameran. Pasukan kami sedia membantu.",
+    "detailsTitle": "Maklumat hubungan dan lokasi",
+    "legalNameEntity": "Slumba ZEN",
+    "addressLabel": "Alamat",
+    "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Silom District, Bangrak, Bangkok 10500 THAILAND",
+    "structuredAddress": {
+      "streetAddress": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road",
+      "addressLocality": "Bangrak",
+      "addressRegion": "Bangkok",
+      "postalCode": "10500",
+      "addressCountry": "TH"
+    },
+    "phoneWhatsAppLabel": "Telefon / WhatsApp",
+    "phone1": "+66 81 851 9922",
+    "lineLabel": "ID LINE",
+    "lineId": "kris.bkk",
+    "emailLabel": "E-mel",
+    "emailValue": "info@slumbazen.com",
+    "hoursLabel": "Waktu perniagaan",
+    "hoursValue": "Isnin–Sabtu: 8:00 pagi–9:00 malam; Ahad: 9:00 pagi–6:00 petang",
+    "mapTitle": "Lokasi kami",
+    "mapAriaLabel": "Lihat lokasi kami di Google Maps",
+    "callLabel": "Telefon"
+  },
+  "homePage": {
+    "missionQuote": "Kelengkapan katil dan tuala untuk kediaman serta hospitaliti",
+    "missionExplanation": "Terokai cadar bergetah, sarung bantal, sarung duvet dan tuala mengikut saiz serta spesifikasi. Bandingkan produk katalog dan hantarkan butirannya kepada SlumbaZEN untuk mendapatkan sebut harga.",
+    "hero": {
+      "title": "Kelengkapan katil yang dipilih teliti untuk penginapan lebih tenang",
+      "subtitle": "Tekstil yang dipilih dengan teliti untuk bilik tidur yang tenang dan ruang tetamu yang mesra. Terokai katalog dan tanyakan butiran yang penting bagi anda.",
+      "ctaButton": "Terokai semua koleksi"
+    },
+    "visualShowcase": {
+      "alt1": "Set kelengkapan katil putih yang disusun kemas di atas katil",
+      "alt2": "Kelengkapan katil kelabu dalam bilik tidur moden",
+      "alt3": "Pandangan dekat cadar kuning air yang memperlihatkan tekstur fabrik",
+      "alt4": "Bilik tidur moden dengan kelengkapan katil hotel berwarna biru",
+      "alt5": "Katil yang digayakan dengan selimut hiasan tebal dan lembut",
+      "alt6": "Bilik tidur minimalis dengan kelengkapan katil putih dan kelabu",
+      "alt7": "Pandangan dekat katil dengan beberapa lapisan tekstil",
+      "alt8": "Kelengkapan katil putih yang digayakan dalam bilik cerah dan lapang",
+      "alt9": "Pandangan dekat tekstur fabrik untuk kelengkapan katil hotel",
+      "alt10": "Katil yang digayakan dengan pelbagai bantal empuk"
+    },
+    "brandStory": {
+      "mainTitle": "Seni berehat… di kediaman anda sendiri",
+      "intro_p1": "Slumba ZEN lahir daripada kepercayaan ringkas: tidur yang memulihkan tenaga ialah sebahagian penting daripada kehidupan yang seimbang. Kami menggabungkan “Slumber” dengan “Zen” untuk membawa suasana tenang ke bilik tidur anda.",
+      "intro_p2": "Mulakan dengan saiz dan kemasan yang anda perlukan. Lihat cadar putih polos atau berjalur, kelengkapan berasingan dan tuala; hantarkan pertanyaan terperinci apabila anda bersedia.",
+      "quality_title": "Kualiti bermula pada setiap serat",
+      "quality_intro": "Kapas ialah sejenis serat; polos dan berjalur menerangkan rupa fabrik. CVC ialah kategori campuran, jadi nisbah tepat kapas/poliester perlu disemak bagi setiap produk. “Soft-Tex” ialah nama dalam katalog dan tidak mengesahkan komposisi serat. Bandingkan spesifikasi yang setara menggunakan maklumat pembekal dan sampel fizikal jika tersedia.",
+      "quality_point1": "Bandingkan rasa pada sentuhan dan kebolehtelapan udara menggunakan sampel fabrik.",
+      "quality_point2": "Padankan proses penjagaan dengan fabrik dan penggunaannya.",
+      "quality_point3": "Semak ukuran, jahitan dan butiran produk sebelum membuat pesanan."
+    },
+    "whyUs": {
+      "mainTitle": "★ Mengapa memilih Slumba ZEN?",
+      "subTitle": "Tekstil yang dipilih dengan teliti untuk bilik tidur yang tenang dan ruang tetamu yang mesra. Terokai katalog dan tanyakan butiran yang penting bagi anda.",
+      "item1": {
+        "title": "1. Memahami kapas",
+        "description": "Kapas ialah sejenis serat; polos dan berjalur menerangkan rupa fabrik. CVC ialah kategori campuran, jadi nisbah tepat kapas/poliester perlu disemak bagi setiap produk. “Soft-Tex” ialah nama dalam katalog dan tidak mengesahkan komposisi serat. Bandingkan spesifikasi yang setara menggunakan maklumat pembekal dan sampel fizikal jika tersedia.",
+        "linkText": "Ketahui tentang kapas",
+        "image": {
+          "title": "Kelengkapan katil kapas dalam bilik hotel",
+          "alt": "Kelengkapan katil hotel putih dengan kemasan kusam seperti kapas, dilihat secara menyerong dari hujung katil",
+          "description": "Ilustrasi bilik hotel yang memperlihatkan kelengkapan katil berkemasan kusam, kedutan semula jadi dan bucu cadar yang diselit kemas. Sahkan komposisi serat serta pembinaan sebenar bagi setiap produk."
+        }
+      },
+      "item2": {
+        "title": "2. Tencel™ Lyocell: mengenali kelembutannya",
+        "description": "TENCEL™ ialah jenama serat selulosa Lenzing, termasuk Lyocell dan Modal. Nama serat sahaja tidak menentukan campuran, tenunan atau keperluan penjagaan fabrik siap. Tanyakan komposisi tepat serta maklumat sokongan produk sebelum memilih kelengkapan katil. Maklumat umum serat tidak mengesahkan produk atau pensijilan SlumbaZEN.",
+        "linkText": "Apakah Tencel™?",
+        "image": {
+          "title": "Jatuhan fabrik ala Lyocell dalam bilik hotel",
+          "alt": "Kelengkapan katil berwarna pucat yang jatuh lembut di atas katil hotel di sebelah tingkap cerah",
+          "description": "Ilustrasi bilik hotel untuk panduan Lyocell. Jatuhan fabrik yang lembut tidak mengesahkan kandungan serat TENCEL™ atau pensijilan produk."
+        }
+      },
+      "item3": {
+        "title": "3. Bandingkan Soft-Tex & CVC",
+        "description": "Kapas ialah sejenis serat; polos dan berjalur menerangkan rupa fabrik. CVC ialah kategori campuran, jadi nisbah tepat kapas/poliester perlu disemak bagi setiap produk. “Soft-Tex” ialah nama dalam katalog dan tidak mengesahkan komposisi serat. Bandingkan spesifikasi yang setara menggunakan maklumat pembekal dan sampel fizikal jika tersedia.",
+        "linkText": "Terokai Soft-Tex & CVC",
+        "image": {
+          "title": "Pilihan fabrik hotel polos dan berjalur",
+          "alt": "Cadar putih polos berlipat di atas kelengkapan katil berjalur halus dalam bilik hotel bercahaya hangat",
+          "description": "Ilustrasi bilik hotel untuk membandingkan pilihan fabrik dalam katalog. Rupa sahaja tidak mengesahkan komposisi Soft-Tex atau campuran CVC."
+        }
+      },
+      "item4": {
+        "title": "4. Butiran kualiti dan maklumat yang jelas",
+        "description": "Kiraan benang merangkumi benang lungsin dan pakan bagi setiap inci persegi. Kaedah pengiraan dan unit hendaklah dinyatakan. Asas ukuran yang berbeza tidak boleh dibandingkan dengan sekadar menukar nombor. Minta spesifikasi asal pembekal bagi produk yang anda inginkan.",
+        "linkText": "Fahami kualiti fabrik",
+        "image": {
+          "title": "Memeriksa butiran kelengkapan katil hotel",
+          "alt": "Petugas pengemasan hotel memeriksa kelepet dan jahitan sarung bantal putih di sisi katil",
+          "description": "Ilustrasi bilik hotel yang menunjukkan pemeriksaan jahitan dan kemasan. Gunakan spesifikasi produk dan kaedah pengiraan pembekal untuk membandingkan kualiti fabrik."
+        }
+      },
+      "ctaButton": "Lihat semua butiran fabrik",
+      "imageCaption": "Ilustrasi bilik hotel"
+    },
+    "problems": {
+      "mainTitle": "Pilih mengikut keselesaan dan kegunaan harian",
+      "item1": {
+        "problem": "Fabrik kasar yang mengganggu keselesaan",
+        "solution": "Rasai sampel fabrik dan semak komposisi produk yang anda inginkan."
+      },
+      "item2": {
+        "problem": "Malam yang panas, bahang dan berpeluh",
+        "solution": "Pertimbangkan serat, tenunan, berat fabrik dan keadaan bilik bersama-sama."
+      },
+      "item3": {
+        "problem": "Cadar mudah tertanggal",
+        "solution": "Ukur lebar, panjang dan jumlah ketebalan tilam, termasuk pelapik tambahan. Bandingkan ketiga-tiganya dengan cadar bergetah yang dipilih. Label kesesuaian dalam katalog semasa termasuk kedalaman 10 inci dan 12 inci; tiada kesesuaian 14 inci yang terpakai untuk semua produk. Sarung bantal, sarung bantal peluk dan sarung duvet memerlukan ukuran masing-masing."
+      },
+      "item4": {
+        "problem": "Warna cepat pudar",
+        "solution": "Semak pilihan warna sebenar dan label penjagaan sebelum membuat pesanan."
+      }
+    },
+    "discoverWorld": {
+      "mainTitle": "Terokai dunia Slumba ZEN",
+      "item1": {
+        "title": "Jenis fabrik kami",
+        "description": "Kenali kapas, Tencel™ dan fabrik lain dengan lebih lanjut.",
+        "buttonText": "Lihat maklumat fabrik"
+      },
+      "item2": {
+        "title": "Galeri inspirasi",
+        "description": "Terokai gambar kelengkapan katil dan butiran katalog.",
+        "buttonText": "Lihat galeri"
+      },
+      "item3": {
+        "title": "Untuk perniagaan B2B",
+        "description": "Pilihan kelengkapan katil untuk hotel dan rakan niaga.",
+        "buttonText": "Lihat pilihan B2B"
+      },
+      "item4": {
+        "title": "Hubungi kami",
+        "description": "Kongsikan keperluan anda dan rujukan produk yang sedang anda pertimbangkan.",
+        "buttonText": "Hubungi untuk pertanyaan"
+      }
+    },
+    "consultation": {
+      "title": "Bincangkan keperluan kelengkapan katil anda",
+      "description": "Nyatakan jenis premis, bilangan bilik, kuantiti setiap kelengkapan, ukuran katil, fabrik pilihan dan destinasi penghantaran. Pilih pertanyaan sebut harga atau sampel di bawah. Ketersediaan, kuantiti minimum, syarat sampel dan tempoh penghantaran perlu disahkan sebelum sebarang persetujuan.",
+      "ctaButton1": "Hubungi untuk sebut harga",
+      "ctaButton2": "Lihat produk"
+    }
+  },
+  "collectionsPage": {
+    "mainTitle": "Pilih mengikut kategori produk",
+    "mainDescription": "Terokai kelengkapan katil putih, kelengkapan berasingan, perancangan set dan tekstil bilik mandi. Pilih kategori untuk melihat butiran serta pilihan pertanyaan.",
+    "categoryWhite": {
+      "title": "Cadar putih",
+      "description": "Gaya klasik yang mewujudkan suasana bersih, selesa dan elegan di bilik tidur.",
+      "buttonText": "Lihat cadar putih"
+    },
+    "categoryColors": {
+      "title": "Pertanyaan warna",
+      "description": "Katalog semasa menyenaraikan produk putih. Nyatakan warna, saiz dan kuantiti pilihan anda supaya kami dapat menyemak pilihan yang sesuai. Pertanyaan ini tidak mengesahkan stok atau pengeluaran warna mengikut tempahan.",
+      "buttonText": "Sediakan pertanyaan"
+    },
+    "categorySets": {
+      "title": "Set kelengkapan katil lengkap",
+      "description": "Pilih setiap kelengkapan yang diperlukan secara berasingan: cadar bergetah, sarung bantal dan sarung duvet jika perlu. Minta kami mengesahkan setiap kelengkapan yang disertakan, saiznya dan jumlah harga secara bertulis sebelum membuat pesanan. Sarung duvet tidak termasuk isian duvet.",
+      "buttonText": "Lihat butiran"
+    },
+    "cta": {
+      "title": "Masih belum pasti? Ketahui lebih lanjut tentang fabrik kami",
+      "description": "Fahami sifat setiap fabrik untuk membuat pilihan yang sesuai.",
+      "button": "Buka panduan fabrik"
+    }
+  },
+  "materialsPage": {
+    "mainTitle": "Panduan fabrik kelengkapan katil",
+    "mainDescription": "Bezakan jenis serat, rupa fabrik dan kiraan benang. Kenali kapas, CVC dan nama katalog Soft-Tex serta spesifikasi yang perlu ditanyakan sebelum memilih.",
+    "qualityVsPrice": {
+      "title": "Bandingkan fabrik menggunakan spesifikasi yang jelas",
+      "p1": "Kapas ialah sejenis serat; polos dan berjalur menerangkan rupa fabrik. CVC ialah kategori campuran, jadi nisbah tepat kapas/poliester perlu disemak bagi setiap produk. “Soft-Tex” ialah nama dalam katalog dan tidak mengesahkan komposisi serat. Bandingkan spesifikasi yang setara menggunakan maklumat pembekal dan sampel fizikal jika tersedia.",
+      "p2": "Kiraan benang merangkumi benang lungsin dan pakan bagi setiap inci persegi. Kaedah pengiraan dan unit hendaklah dinyatakan. Asas ukuran yang berbeza tidak boleh dibandingkan dengan sekadar menukar nombor. Minta spesifikasi asal pembekal bagi produk yang anda inginkan.",
+      "p3": "Kiraan dengan unit atau kaedah pengiraan yang berbeza tidak wajar dibandingkan secara langsung. Minta spesifikasi asal pembekal sebelum membuat kesimpulan.",
+      "p4": "Pensijilan hendaklah disokong oleh dokumen untuk produk berkenaan. Maklumat umum serat bukan pensijilan produk SlumbaZEN.",
+      "p5": "Ukur lebar, panjang dan jumlah ketebalan tilam, termasuk pelapik tambahan. Bandingkan ketiga-tiganya dengan cadar bergetah yang dipilih. Label kesesuaian dalam katalog semasa termasuk kedalaman 10 inci dan 12 inci; tiada kesesuaian 14 inci yang terpakai untuk semua produk. Sarung bantal, sarung bantal peluk dan sarung duvet memerlukan ukuran masing-masing.",
+      "p6": "Bandingkan harga bersama kegunaan, proses basuhan dan kos penggantian dari semasa ke semasa."
+    },
+    "cotton": {
+      "title": "Kapas — memahami fabrik",
+      "intro": "Kapas ialah serat semula jadi. Prestasi fabrik siap bergantung pada kualiti serat, benang, tenunan dan kemasan. Sahkan komposisi serta pembinaan bagi setiap produk.",
+      "advantagesTitle": "Perkara yang perlu dibandingkan semasa memilih kapas",
+      "advantage1": "Bandingkan kebolehtelapan udara menggunakan sampel fabrik siap dengan mengambil kira campuran, tenunan dan keadaan bilik.",
+      "advantage2": "Semak komposisi serat dan jangan bergantung pada nama dagangan sahaja.",
+      "advantage3": "Semak kelonggaran pengecutan dan label penjagaan produk.",
+      "advantage4": "Rasai sampel untuk memilih tekstur dan keselesaan yang anda sukai.",
+      "cta": "Lihat produk kapas"
+    },
+    "softTex": {
+      "title": "Soft-Tex — bandingkan rasa fabrik dan penjagaan",
+      "description": "Kapas ialah sejenis serat; polos dan berjalur menerangkan rupa fabrik. CVC ialah kategori campuran, jadi nisbah tepat kapas/poliester perlu disemak bagi setiap produk. “Soft-Tex” ialah nama dalam katalog dan tidak mengesahkan komposisi serat. Bandingkan spesifikasi yang setara menggunakan maklumat pembekal dan sampel fizikal jika tersedia.",
+      "advantagesTitle": "Perkara yang perlu dinilai pada sampel Soft-Tex",
+      "advantage1": "Nilai sampel untuk mendapatkan kelembutan yang anda sukai.",
+      "advantage2": "Tanyakan proses basuhan dan keperluan menyeterika produk.",
+      "advantage3": "Uji prestasi pengeringan dengan sistem dobi sebenar.",
+      "advantage4": "Bandingkan kos pembelian, penjagaan dan penggantian bersama-sama."
+    },
+    "cvc": {
+      "title": "CVC — pertimbangan keselesaan dan ketahanan",
+      "description": "Kapas ialah sejenis serat; polos dan berjalur menerangkan rupa fabrik. CVC ialah kategori campuran, jadi nisbah tepat kapas/poliester perlu disemak bagi setiap produk. “Soft-Tex” ialah nama dalam katalog dan tidak mengesahkan komposisi serat. Bandingkan spesifikasi yang setara menggunakan maklumat pembekal dan sampel fizikal jika tersedia.",
+      "advantagesTitle": "Perkara yang perlu dinilai untuk CVC:",
+      "advantage1": "Sahkan nisbah campuran untuk produk yang dipilih.",
+      "advantage2": "Bandingkan kedutan, basuhan dan pengeringan menggunakan sampel.",
+      "advantage3": "Semak label penjagaan serta maklumat ketahanan warna yang tersedia.",
+      "advantage4": "Nilai kesesuaian untuk basuhan berulang dan bajet penggantian."
+    },
+    "tencel": {
+      "title": "TENCEL™ Lyocell — rasa fabrik dan jatuhannya",
+      "description": "TENCEL™ ialah jenama serat selulosa Lenzing, termasuk Lyocell dan Modal. Nama serat sahaja tidak menentukan campuran, tenunan atau keperluan penjagaan fabrik siap. Tanyakan komposisi tepat serta maklumat sokongan produk sebelum memilih kelengkapan katil. Maklumat umum serat tidak mengesahkan produk atau pensijilan SlumbaZEN.",
+      "advantage1": "Bandingkan kelicinan, kelembutan dan jatuhan pada sampel fabrik siap.",
+      "advantage2": "Nilai kebolehtelapan udara dan keselesaan berkaitan lembapan bersama campuran, tenunan dan keadaan bilik.",
+      "advantage3": "Minta bukti ujian sebelum menganggap fabrik siap mempunyai prestasi antibakteria.",
+      "advantage4": "Keselesaan pada kulit berbeza-beza; nilai sampel sebelum memilih.",
+      "cta": "Memahami TENCEL™"
+    },
+    "misconceptions": {
+      "title": "Salah faham lazim tentang kelengkapan katil",
+      "item1": {
+        "title": "“Kiraan benang lebih tinggi sentiasa lebih baik?”",
+        "content": "Tidak semestinya. Kualiti fabrik tidak bergantung pada kiraan benang sahaja, malah turut dipengaruhi faktor lain:",
+        "point1": "Panjang dan kualiti serat penting, tetapi label kapas berserat panjang sahaja tidak menjamin kualiti fabrik siap.",
+        "point2": "Kiraan benang merangkumi benang lungsin dan pakan bagi setiap inci persegi. Kaedah pengiraan dan unit hendaklah dinyatakan. Asas ukuran yang berbeza tidak boleh dibandingkan dengan sekadar menukar nombor. Minta spesifikasi asal pembekal bagi produk yang anda inginkan."
+      },
+      "item2": {
+        "title": "“Adakah Tencel sama dengan sutera tiruan?”",
+        "content": "TENCEL™ ialah jenama serat selulosa Lenzing, termasuk Lyocell dan Modal. Nama serat sahaja tidak menentukan campuran, tenunan atau keperluan penjagaan fabrik siap. Tanyakan komposisi tepat serta maklumat sokongan produk sebelum memilih kelengkapan katil. Maklumat umum serat tidak mengesahkan produk atau pensijilan SlumbaZEN."
+      },
+      "item3": {
+        "title": "“Adakah cadar putih mudah kotor dan sukar dijaga?”",
+        "content": "Fabrik putih mempunyai beberapa kelebihan praktikal:",
+        "point1": "Kesan kotoran lebih mudah dilihat pada fabrik putih, tetapi warna sahaja tidak menjamin kebersihan. Basuhan dan penyimpanan tetap penting.",
+        "point2": "Gunakan peluntur hanya jika dibenarkan oleh label penjagaan dan pembekal."
+      }
+    },
+    "shopTips": {
+      "title": "✨ Petua memilih kelengkapan katil daripada kami ✨",
+      "tip1": {
+        "segment1": "Jangan menilai fabrik berdasarkan gambar atau angka kiraan benang sahaja. Jika kurang pasti, ",
+        "link": "dapatkan nasihat pasukan kami",
+        "segment2": " tentang fabrik dan ketebalannya sebelum membuat keputusan, terutamanya bagi pesanan besar."
+      },
+      "tip2": "Bandingkan kualiti serat dan pembinaan fabrik, kemudian nilai sampel selepas basuhan untuk memeriksa gumpalan serat, serat tertanggal dan keselesaan. Minta maklumat ujian produk yang berkaitan jika tersedia.",
+      "tip3": "Tenunan sateen lazimnya mempunyai permukaan licin yang sedikit berkilat; percale pula lazimnya terasa lebih kemas dan segar. Bandingkan fabrik siap, termasuk campuran dan kemasannya, untuk memilih rasa yang anda sukai.",
+      "tip4": "Tanyakan cara benang berbilang lapis dikira kerana kaedah pengiraan boleh menghasilkan angka berbeza. Nilai kualiti serat, tenunan dan rasa fabrik bersama kiraan benang.",
+      "tip5": "Pertimbangkan ketebalan tilam: pilih cadar bergetah dengan kedalaman poket yang sesuai supaya cadar terpasang kemas dan tidak mudah tertanggal."
+    },
+    "faq": {
+      "title": "Soalan lazim (FAQ)",
+      "item1": {
+        "q": "Apakah perbezaan antara cadar hotel dengan cadar biasa?",
+        "a": "Pemilihan untuk hotel perlu mengambil kira basuhan berulang, saiz yang konsisten, penyimpanan dan bajet penggantian. Semak prestasi sebenar menggunakan sampel serta dokumen produk."
+      },
+      "item2": {
+        "q": "Jenis kapas manakah yang paling sesuai untuk hotel?",
+        "a": "Pilih berdasarkan spesifikasi fabrik siap, sampel, label penjagaan dan proses dobi anda. Asal kapas atau label benang sikat sahaja tidak menentukan ketahanan atau rintangan terhadap gumpalan serat. Minta maklumat ujian khusus produk sebelum membandingkan prestasi."
+      },
+      "item3": {
+        "q": "Adakah terdapat cadar yang tidak perlu diseterika?",
+        "a": "Kedutan bergantung pada komposisi, tenunan dan kemasan, bukan nama serat sahaja. Minta arahan penjagaan produk yang berkenaan."
+      },
+      "item4": {
+        "q": "Bagaimanakah cara menjaga jenis cadar yang berbeza?",
+        "a": "Secara umum, air sejuk atau suam sehingga 40°C, putaran rendah serta pengeringan teduh atau haba rendah mungkin sesuai bagi sesetengah fabrik. Elakkan peluntur klorin pada fabrik berwarna. Utamakan arahan khusus pada label penjagaan produk atau tanyakan kepada kami."
+      }
+    }
+  },
+  "whatIsTencelPage": {
+    "mainTitle": "Memahami TENCEL™",
+    "mainDescription": "TENCEL™ ialah jenama serat selulosa Lenzing, termasuk Lyocell dan Modal. Nama serat sahaja tidak menentukan campuran, tenunan atau keperluan penjagaan fabrik siap. Tanyakan komposisi tepat serta maklumat sokongan produk sebelum memilih kelengkapan katil. Maklumat umum serat tidak mengesahkan produk atau pensijilan SlumbaZEN.",
+    "introSection": {
+      "title": "Apakah Tencel™ dan apakah cirinya?"
+    },
+    "whatIsIt": {
+      "intro": "Tencel™ ialah jenama serat Lyocell dan Modal yang dikeluarkan oleh syarikat Austria, Lenzing AG. Berikut ialah maklumat tentang bahan asal dan proses pengeluarannya:",
+      "point1": "Serat selulosa ini diperbuat daripada pulpa kayu. Semak jenis serat dan dokumen pengilang.",
+      "point2": "Lenzing menerangkan pengeluaran TENCEL™ Lyocell sebagai proses gelung tertutup. Maklumat serat ini tidak mengesahkan asal atau pensijilan setiap produk siap.",
+      "point3": "Komposisi, tenunan dan kemasan mempengaruhi fabrik siap, jadi semak maklumat khusus produk."
+    },
+    "featuresTitle": "Ciri fabrik Tencel™ yang perlu diketahui",
+    "features": {
+      "item1": {
+        "title": "Rasa permukaan dan jatuhan fabrik",
+        "description": "Rasai sampel fabrik siap untuk menilai kelicinan, kelembutan dan jatuhannya. Bandingkan rasa pada kulit sebelum memilih."
+      },
+      "item2": {
+        "title": "Kebolehtelapan udara dan keselesaan",
+        "description": "Serat selulosa berinteraksi dengan lembapan, manakala keselesaan penggunaan turut bergantung pada komposisi, tenunan dan keadaan bilik."
+      },
+      "item3": {
+        "title": "Penjagaan dan kebersihan",
+        "description": "Jangan menganggap produk mempunyai prestasi antibakteria atau antitungau tanpa ujian khusus produk. Ikuti label penjagaan untuk basuhan dan penyimpanan."
+      },
+      "item4": {
+        "title": "Nilai keselesaan pada kulit menggunakan sampel",
+        "description": "Keselesaan pada kulit berbeza mengikut individu dan fabrik. Nilai sampel dan sahkan komposisi sebelum memilih."
+      },
+      "item5": {
+        "title": "Warna dan penjagaan fabrik siap",
+        "description": "Semak warna yang benar-benar tersedia, arahan basuhan dan maklumat ketahanan warna bagi produk siap; jangan membuat andaian berdasarkan nama serat sahaja."
+      }
+    },
+    "care": {
+      "title": "Menjaga fabrik Tencel™ anda",
+      "intro": "Untuk membantu mengekalkan keadaan fabrik Tencel™ anda:",
+      "item1": "Basuh menggunakan suhu dan program yang dibenarkan pada label penjagaan; elakkan geseran yang tidak perlu.",
+      "item2": "Gunakan detergen yang sesuai untuk fabrik; gunakan peluntur hanya jika dibenarkan pada label.",
+      "item3": "Keringkan dengan mesin atau jemur mengikut label dan pastikan benar-benar kering sebelum disimpan.",
+      "item4": "Sahkan suhu dan kaedah menyeterika; jangan anggap satu tetapan sesuai untuk semua campuran."
+    }
+  },
+  "hotelsPage": {
+    "mainTitle": "Kelengkapan katil untuk hotel & rakan niaga B2B",
+    "mainDescription": "Nyatakan jenis premis, bilangan bilik, kuantiti setiap kelengkapan, ukuran katil, fabrik pilihan dan destinasi penghantaran. Pilih pertanyaan sebut harga atau sampel di bawah. Ketersediaan, kuantiti minimum, syarat sampel dan tempoh penghantaran perlu disahkan sebelum sebarang persetujuan.",
+    "whyChooseUs": {
+      "title": "Rancang kelengkapan katil untuk operasi hospitaliti anda",
+      "slideshowAlt": "Paparan visual B2B — suasana hotel mewah",
+      "card1": {
+        "title": "Penggunaan dan basuhan",
+        "content": "Jelaskan penggunaan serta sistem dobi anda untuk membandingkan fabrik dan keperluan penjagaan yang sesuai."
+      },
+      "card2": {
+        "title": "✓ Pelbagai pilihan",
+        "content": "Kapas ialah sejenis serat; polos dan berjalur menerangkan rupa fabrik. CVC ialah kategori campuran, jadi nisbah tepat kapas/poliester perlu disemak bagi setiap produk. “Soft-Tex” ialah nama dalam katalog dan tidak mengesahkan komposisi serat. Bandingkan spesifikasi yang setara menggunakan maklumat pembekal dan sampel fizikal jika tersedia.",
+        "link": "Lihat semua jenis fabrik"
+      },
+      "card3": {
+        "title": "Sebut harga terperinci",
+        "content": "Sahkan SKU, kuantiti, unit harga, penghantaran dan cukai berkenaan sebelum membuat pembayaran."
+      },
+      "card4": {
+        "title": "Ukuran dan keperluan projek",
+        "content": "Hantarkan keperluan saiz, warna atau sulaman supaya kebolehlaksanaannya dapat disemak. Pertanyaan tidak mengesahkan ketersediaan perkhidmatan atau keupayaan pengeluaran."
+      },
+      "card5": {
+        "title": "✓ Khidmat nasihat",
+        "content": "Nyatakan jenis premis, bilangan bilik, kuantiti setiap kelengkapan, ukuran katil, fabrik pilihan dan destinasi penghantaran. Pilih pertanyaan sebut harga atau sampel di bawah. Ketersediaan, kuantiti minimum, syarat sampel dan tempoh penghantaran perlu disahkan sebelum sebarang persetujuan."
+      },
+      "card6": {
+        "title": "Tanyakan tentang sampel fabrik",
+        "content": "Tanyakan ketersediaan, caj dan syarat sampel sebelum penghantaran. Sampel tidak semestinya percuma.",
+        "button": "Minta sampel untuk B2B"
+      }
+    },
+    "expertAdvice": {
+      "title": "Memilih linen untuk premis anda",
+      "header1": "Jenis hotel/kegunaan",
+      "header2": "Asas pemilihan",
+      "header3": "Sebab",
+      "row1": {
+        "useCase": "Hotel butik / kecil",
+        "recommendation": "Mulakan dengan kapas atau CVC dan bandingkan sampel",
+        "reason": "Bagi bilangan bilik yang lebih kecil, bandingkan rupa sampel dengan reka bentuk bilik anda dan sahkan cara memesan kelengkapan ganti secara berasingan."
+      },
+      "row2": {
+        "useCase": "Hotel / resort tepi pantai",
+        "recommendation": "Bandingkan rasa fabrik dan keperluan pengeringan",
+        "reason": "Bincangkan proses basuhan serta pengeringan sebenar anda dengan pembekal dan uji sampel dalam keadaan tersebut sebelum memilih fabrik."
+      },
+      "row3": {
+        "useCase": "Hotel bandar 3–4 bintang",
+        "recommendation": "Bandingkan fabrik polos dan berjalur mengikut bajet",
+        "reason": "Senaraikan saiz katil dan kelengkapan bagi setiap bilik, kemudian bandingkan sebut harga lengkap menggunakan kuantiti dan unit jualan yang sama."
+      },
+      "row4": {
+        "useCase": "Hotel mewah 5 bintang / bilik VIP",
+        "recommendation": "Bandingkan rasa sampel, tenunan dan penjagaan",
+        "reason": "Periksa rupa permukaan, rasa pada sentuhan dan kemasan sampel fizikal; pastikan keperluan penjagaannya sesuai dengan proses dobi anda."
+      },
+      "row5": {
+        "useCase": "Apartmen servis / asrama premium",
+        "recommendation": "Pertimbangkan basuhan berulang dan kos penggantian",
+        "reason": "Sahkan rujukan pembelian berulang, ukuran dan kuantiti pek supaya pembelian ganti kekal konsisten dengan linen sedia ada."
+      }
+    },
+    "cta": {
+      "title": "Pertanyaan hotel & perniagaan",
+      "description": "Nyatakan jenis premis, bilangan bilik, kuantiti setiap kelengkapan, ukuran katil, fabrik pilihan dan destinasi penghantaran. Pilih pertanyaan sebut harga atau sampel di bawah. Ketersediaan, kuantiti minimum, syarat sampel dan tempoh penghantaran perlu disahkan sebelum sebarang persetujuan.",
+      "button1": "Minta sebut harga B2B",
+      "button2": "Telefon untuk nasihat: 081-851-9922"
+    }
+  },
+  "whiteSheetsPage": {
+    "mainTitle": "Koleksi cadar putih: keanggunan klasik",
+    "mainDescription": "Terokai cadar bergetah dan cadar rata putih, ukuran yang disenaraikan, bahan serta harga katalog. Ukur tilam bersama pelapik tambahannya sebelum memilih produk untuk dipertimbangkan.",
+    "featuredTitle": "Pilihan cadar putih untuk bilik tidur anda",
+    "benefitsTitle": "Mengapa memilih cadar putih?",
+    "benefit1": "Gaya klasik: warna putih mudah dipadankan dengan pelbagai hiasan bilik tidur.",
+    "benefit2": "Rasa bersih dan segar: cadar putih memberikan suasana cerah dan lapang yang mengundang anda berehat.",
+    "benefit3": "Keanggunan ringkas: cadar putih sering digunakan dalam penggayaan bilik hotel untuk penampilan yang kemas dan teliti.",
+    "benefit4": "Mudah dipadankan: gabungkan dengan kelengkapan katil, sarung bantal atau hiasan dalam pelbagai warna untuk mengubah gaya bilik tidur anda.",
+    "viewAllInGallery": "Lihat semua cadar putih dalam galeri",
+    "ctaTitle": "Cari kelengkapan katil putih yang sesuai di Slumba ZEN",
+    "ctaButtonContact": "Dapatkan nasihat pasukan kami",
+    "ctaButtonCollections": "Lihat semua koleksi"
+  },
+  "premiumColorsPage": {
+    "mainTitle": "Pertanyaan warna",
+    "mainDescription": "Katalog semasa menyenaraikan produk putih. Nyatakan warna, saiz dan kuantiti pilihan anda supaya kami dapat menyemak pilihan yang sesuai. Pertanyaan ini tidak mengesahkan stok atau pengeluaran warna mengikut tempahan.",
+    "featuredTitle": "Idea warna cadar untuk menceriakan hari anda",
+    "benefitsTitle": "Serikan bilik tidur dengan warna pilihan anda",
+    "benefit1": "Wujudkan suasana tersendiri: pilih warna yang mencerminkan gaya peribadi dan suasana yang anda sukai.",
+    "benefit2": "Tambah dimensi dan tarikan: warna gelap boleh memberi suasana nyaman dan intim, manakala warna cerah membantu ruang kelihatan lebih lapang.",
+    "benefit3": "Pelbagaikan hiasan: padankan idea warna cadar dengan langsir, permaidani atau hiasan lain untuk mencipta gaya baharu.",
+    "benefit4": "Cerminkan personaliti anda: pilih warna yang menepati cita rasa untuk ruang rehat yang terasa milik anda.",
+    "viewAllInGallery": "Terokai katalog",
+    "ctaTitle": "Pilih warna yang mencerminkan gaya anda",
+    "ctaButtonContact": "Tanyakan pilihan warna lain",
+    "ctaButtonCollections": "Lihat semua koleksi"
+  },
+  "beddingSetsPage": {
+    "mainTitle": "Pilih kelengkapan untuk set katil anda",
+    "mainDescription": "Mulakan dengan cadar yang muat, kemudian pilih sarung bantal dan sarung duvet yang anda perlukan. Nyatakan kuantiti setiap kelengkapan dalam permintaan sebut harga.",
+    "featuredTitle": "Idea set kelengkapan katil untuk bilik tidur anda",
+    "benefitsTitle": "Pilih kelengkapan untuk set katil anda",
+    "benefit1": "Nyatakan kuantiti setiap kelengkapan sebelum mengesahkan harga.",
+    "benefit2": "Semak padanan fabrik, warna dan corak bagi setiap kelengkapan.",
+    "benefit3": "Bandingkan jumlah harga bagi kandungan yang telah disahkan. Tiada diskaun atau waranti automatik tersirat.",
+    "componentsTitle": "Pilih kelengkapan dan sahkan kandungan sebut harga",
+    "component1": "Cadar bergetah — pilih saiz dan kedalaman",
+    "component2": "Sarung bantal — sahkan ukuran dan kuantiti",
+    "component4": "Sarung duvet — tanyakan secara berasingan jika perlu; isian duvet tidak dianggap termasuk",
+    "viewAllInGallery": "Lihat semua set kelengkapan katil dalam galeri",
+    "ctaTitle": "Cari set kelengkapan katil yang sesuai untuk anda",
+    "ctaDescription": "Pilih setiap kelengkapan yang diperlukan secara berasingan: cadar bergetah, sarung bantal dan sarung duvet jika perlu. Minta kami mengesahkan setiap kelengkapan yang disertakan, saiznya dan jumlah harga secara bertulis sebelum membuat pesanan. Sarung duvet tidak termasuk isian duvet.",
+    "ctaButtonContact": "Dapatkan nasihat pasukan kami",
+    "ctaButtonCollections": "Lihat semua koleksi"
+  },
+  "sizesPage": {
+    "mainTitle": "Panduan saiz kelengkapan katil",
+    "mainDescription": "Bandingkan ukuran kelengkapan katil dengan tilam anda menggunakan panduan saiz ini. Apakah saiz cadar yang lazim digunakan di Thailand?",
+    "standardSizesTitle": "Saiz kelengkapan katil standard",
+    "sizeTable": {
+      "header1": "Jenis",
+      "header2": "Saiz",
+      "header3": "Ukuran (inci/cm)",
+      "header4": "Butiran",
+      "footerNote": "Ukur lebar, panjang dan jumlah ketebalan tilam, termasuk pelapik tambahan. Bandingkan ketiga-tiganya dengan cadar bergetah yang dipilih. Label kesesuaian dalam katalog semasa termasuk kedalaman 10 inci dan 12 inci; tiada kesesuaian 14 inci yang terpakai untuk semua produk. Sarung bantal, sarung bantal peluk dan sarung duvet memerlukan ukuran masing-masing.",
+      "row1": {
+        "category": "Cadar bergetah",
+        "size": "3.5 kaki",
+        "dimensions": "Lebar 42 inci; kedalaman 10 inci",
+        "details": "Sahkan panjang produk yang dipilih"
+      },
+      "row2": {
+        "category": "Cadar bergetah",
+        "size": "5 kaki",
+        "dimensions": "Lebar 60 inci; kedalaman 10 inci",
+        "details": "Sertakan pelapik tambahan semasa mengukur ketebalan"
+      },
+      "row3": {
+        "category": "Cadar bergetah",
+        "size": "6 kaki",
+        "dimensions": "Lebar 72 inci; kedalaman 12 inci",
+        "details": "Tiada kesesuaian 14 inci yang terpakai untuk semua produk"
+      },
+      "row4": {
+        "category": "Sarung bantal",
+        "size": "Standard",
+        "dimensions": "20 × 30 inci",
+        "details": "Sahkan jenis penutup dan saiz bantal"
+      },
+      "row5": {
+        "category": "Cadar rata",
+        "size": "3.5 kaki",
+        "dimensions": "72 × 110 inci",
+        "details": "Ukuran fabrik, bukan ukuran tilam"
+      },
+      "row6": {
+        "category": "Sarung bantal peluk",
+        "size": "Mengikut SKU",
+        "dimensions": "14 × 44 / 27 × 40 inci",
+        "details": "Sahkan sama ada ukuran rata atau lilitan; bukan diameter"
+      },
+      "row7": {
+        "category": "Sarung duvet",
+        "size": "3.5 kaki",
+        "dimensions": "70 × 90 inci",
+        "details": "Isian duvet tidak disertakan secara automatik"
+      },
+      "row8": {
+        "category": "Cadar rata",
+        "size": "5 kaki",
+        "dimensions": "90 × 110 inci",
+        "details": "Ambil kira lebihan untuk diselit di bawah tilam"
+      },
+      "row9": {
+        "category": "Sarung duvet",
+        "size": "5 kaki",
+        "dimensions": "90 × 90 inci",
+        "details": "Padankan dengan isian duvet sebenar"
+      },
+      "row10": {
+        "category": "Sarung duvet",
+        "size": "6 kaki",
+        "dimensions": "100 × 90 inci",
+        "details": "Sahkan arah lebar dan panjang"
+      },
+      "row11": {
+        "category": "Cadar rata",
+        "size": "6 kaki",
+        "dimensions": "110 × 110 inci",
+        "details": "Ukuran fabrik, bukan ukuran tilam"
+      },
+      "row12": {
+        "category": "Tuala mandi",
+        "size": "Mengikut varian",
+        "dimensions": "27 × 54 / 30 × 60 inci",
+        "details": "Sahkan berat setiap dozen dan unit harga sebelum membuat pesanan"
+      }
+    },
+    "mattressDepth": {
+      "title": "Mengapakah ketebalan tilam penting?",
+      "p1": "Untuk memilih cadar bergetah yang sesuai, anda perlu mengukur ketebalan atau kedalaman tilam.",
+      "p2": "Ukur lebar, panjang dan jumlah ketebalan tilam, termasuk pelapik tambahan. Bandingkan ketiga-tiganya dengan cadar bergetah yang dipilih. Label kesesuaian dalam katalog semasa termasuk kedalaman 10 inci dan 12 inci; tiada kesesuaian 14 inci yang terpakai untuk semua produk. Sarung bantal, sarung bantal peluk dan sarung duvet memerlukan ukuran masing-masing.",
+      "example": "Contoh: tilam setebal 12 inci tidak sesuai menggunakan cadar yang dinyatakan untuk ketebalan 10 inci sahaja."
+    },
+    "customSizes": {
+      "title": "Perlukan saiz khas?",
+      "description": "Hantarkan lebar, panjang dan ketebalan supaya pilihan yang sesuai dapat disemak. Pertanyaan tidak mengesahkan pengeluaran mengikut ukuran khas.",
+      "ctaButton": "Hubungi untuk pertanyaan saiz khas"
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Kelengkapan katil dan tuala untuk kediaman serta hospitaliti",
+      "description": "Terokai cadar bergetah, sarung bantal, sarung duvet dan tuala mengikut saiz serta spesifikasi. Bandingkan produk katalog dan hantarkan butirannya kepada SlumbaZEN untuk mendapatkan sebut harga.",
+      "keywords": "Kelengkapan katil dan tuala untuk kediaman serta hospitaliti"
+    },
+    "collections": {
+      "title": "Pilih kelengkapan katil mengikut jenis produk",
+      "description": "Lihat cadar putih, pilih kelengkapan berasingan untuk set katil atau terokai tuala bilik tetamu. Gunakan panduan ukuran dan fabrik untuk menyediakan pertanyaan anda.",
+      "keywords": "Pilih kelengkapan katil mengikut jenis produk"
+    },
+    "materials": {
+      "title": "Panduan kapas, CVC dan fabrik kelengkapan katil",
+      "description": "Bezakan jenis serat, rupa fabrik dan kiraan benang. Kenali kapas, CVC dan nama katalog Soft-Tex serta spesifikasi yang perlu ditanyakan sebelum memilih.",
+      "keywords": "Panduan kapas, CVC dan fabrik kelengkapan katil"
+    },
+    "hotels": {
+      "title": "Minta sebut harga kelengkapan katil dan tuala hotel",
+      "description": "Sediakan bilangan bilik, saiz katil, jenis linen, kuantiti dan destinasi. Pilih pertanyaan sebut harga atau sampel dan hantarkan keperluan anda kepada SlumbaZEN.",
+      "keywords": "Minta sebut harga kelengkapan katil dan tuala hotel"
+    },
+    "gallery": {
+      "title": "Katalog kelengkapan katil dan tuala",
+      "description": "Cari mengikut SKU, bahan atau ukuran, tapis katalog dan bandingkan sehingga tiga produk. Sediakan pertanyaan produk yang terperinci bersama SlumbaZEN.",
+      "keywords": "Katalog kelengkapan katil dan tuala"
+    },
+    "sizes": {
+      "title": "Ukur tilam dan bandingkan saiz kelengkapan katil",
+      "description": "Ukur lebar, panjang dan ketebalan termasuk pelapik tambahan. Semak poket 10 atau 12 inci mengikut SKU serta saiz sarung bantal, sarung bantal peluk dan sarung duvet dalam katalog.",
+      "keywords": "Ukur tilam dan bandingkan saiz kelengkapan katil"
+    },
+    "whatIsTencel": {
+      "title": "Memahami TENCEL™ dan kelengkapan katil siap",
+      "description": "Kenali nama serat TENCEL™ dan perbezaan antara maklumat umum serat dengan produk siap. Semak komposisi dan label penjagaan sebelum membuat pesanan.",
+      "keywords": "Memahami TENCEL™ dan kelengkapan katil siap"
+    },
+    "deliveryWarranty": {
+      "title": "Penghantaran, pemulangan dan penjagaan pesanan",
+      "description": "Semak butiran yang perlu disahkan sebelum pembayaran, termasuk caj penghantaran, anggaran tempoh dan terma pemulangan. Simpan dokumen untuk pertanyaan pesanan.",
+      "keywords": "Penghantaran, pemulangan dan penjagaan pesanan"
+    },
+    "contact": {
+      "title": "Hubungi SlumbaZEN untuk sebut harga produk",
+      "description": "Bincangkan cadar dan tuala dengan menyatakan SKU, ukuran dan kuantiti yang diperlukan. Dapatkan nombor telefon serta lokasi dan aturkan lawatan sebelum datang.",
+      "keywords": "Hubungi SlumbaZEN untuk sebut harga produk"
+    },
+    "whiteSheets": {
+      "title": "Cadar putih polos dan berjalur",
+      "description": "Terokai cadar bergetah dan cadar rata putih, ukuran yang disenaraikan, bahan serta harga katalog. Ukur tilam bersama pelapik tambahannya sebelum memilih produk untuk dipertimbangkan.",
+      "keywords": "Cadar putih polos dan berjalur"
+    },
+    "premiumColors": {
+      "title": "Tanyakan warna kelengkapan katil",
+      "description": "Katalog semasa menyenaraikan produk putih. Nyatakan warna, ukuran dan kuantiti yang diperlukan kepada SlumbaZEN supaya pilihan sesuai dapat disemak sebelum sebut harga disediakan.",
+      "keywords": "Tanyakan warna kelengkapan katil"
+    },
+    "beddingSets": {
+      "title": "Pilih cadar, sarung bantal dan sarung duvet bersama",
+      "description": "Pilih kelengkapan katil secara berasingan mengikut kegunaan anda. Padankan setiap saiz dan minta produk yang disertakan, kuantiti serta jumlah harga disahkan dalam sebut harga.",
+      "keywords": "Pilih cadar, sarung bantal dan sarung duvet bersama"
+    },
+    "towels": {
+      "title": "Tuala mandi dan alas kaki bilik mandi hotel",
+      "description": "Bandingkan ukuran tuala mandi dan alas kaki bilik mandi, berat yang disenaraikan serta unit berat. Baca panduan basuhan pertama dan penjagaan untuk kegunaan bilik tetamu.",
+      "keywords": "Tuala mandi dan alas kaki bilik mandi hotel"
+    },
+    "blog": {
+      "title": "Panduan praktikal cadar dan tuala hospitaliti",
+      "description": "Baca panduan penjagaan cadar, fahami kapas dan kiraan benang serta pilih tuala untuk bilik tetamu. Ikuti pautan ke panduan dan produk katalog yang berkaitan.",
+      "keywords": "Panduan praktikal cadar dan tuala hospitaliti"
+    },
+    "beddingFinder": {
+      "title": "Cari cadar mengikut ukuran tilam anda",
+      "description": "Masukkan lebar, jumlah ketebalan dan panjang tilam, kemudian pilih fabrik serta rupa kemasan. Sertakan ukuran dalam pertanyaan untuk disemak oleh kedai.",
+      "keywords": "Cari cadar mengikut ukuran tilam anda"
+    },
+    "sheetCare": {
+      "title": "Cara menjaga cadar anda",
+      "description": "Mulakan dengan label penjagaan, asingkan cucian, pilih detergen serta suhu yang sesuai dan keringkan sepenuhnya sebelum disimpan. Ketahui soalan yang perlu ditanya sebelum membeli.",
+      "keywords": "Cara menjaga cadar anda",
+      "headings": [
+        "Asingkan cucian dan baca label penjagaan",
+        "Pilih detergen dan suhu",
+        "Keringkan sepenuhnya sebelum disimpan"
+      ]
+    },
+    "cottonFabrics": {
+      "title": "Kapas, tenunan dan kiraan benang",
+      "description": "Fahami serat dan tenunan, bandingkan unit serta kaedah kiraan benang, kemudian pertimbangkan ukuran, keperluan penjagaan dan sampel semasa memilih kelengkapan katil.",
+      "keywords": "Kapas, tenunan dan kiraan benang",
+      "headings": [
+        "Serat dan tenunan menerangkan perkara yang berbeza",
+        "Bandingkan unit dan kaedah kiraan benang",
+        "Semak ukuran, penjagaan dan sampel"
+      ]
+    },
+    "hospitalityTowels": {
+      "title": "Memilih tuala untuk bilik tetamu",
+      "description": "Pilih mengikut ukuran, kegunaan dan kapasiti dobi. Fahami paun setiap dozen serta GSM dan sediakan maklumat yang diperlukan untuk sebut harga tuala.",
+      "keywords": "Memilih tuala untuk bilik tetamu",
+      "headings": [
+        "Mulakan dengan saiz dan kegunaan",
+        "Fahami paun setiap dozen dan GSM",
+        "Sediakan keperluan untuk sebut harga anda"
+      ]
+    }
+  },
+  "towelsPage": {
+    "mainTitle": "Tuala hotel",
+    "mainDescription": "Bandingkan ukuran tuala mandi dan alas kaki bilik mandi, berat yang disenaraikan serta unit berat. Baca panduan basuhan pertama dan penjagaan untuk kegunaan bilik tetamu.",
+    "suitability": "Kesesuaian",
+    "bathTowel": {
+      "name": "Tuala mandi hotel",
+      "description": "Pilih tuala mandi mengikut ukuran, berat, pembinaan gelung dan proses dobi. Sahkan komposisi serta berat produk berkenaan sebelum membuat pesanan.",
+      "techTip": "Petua: pilih berat tuala mengikut kapasiti dobi hotel.",
+      "variant1_name": "Berat standard",
+      "variant1_spec": "Saiz 27″ × 54″, 12 lb — sahkan asas berat dan ukuran sebelum membuat pesanan",
+      "variant1_suitability": "Hotel kelas pertengahan dengan pertukaran tetamu yang kerap",
+      "variant2_name": "Ketebalan sederhana",
+      "variant2_spec": "Saiz 27″ × 54″, 14 lb — sahkan asas berat dan ukuran sebelum membuat pesanan",
+      "variant2_suitability": "Hotel yang mengutamakan rasa premium",
+      "variant3_name": "Saiz besar dan selesa",
+      "variant3_spec": "Saiz 30″ × 60″, 16 lb — sahkan asas berat dan ukuran sebelum membuat pesanan",
+      "variant3_suitability": "Hotel dengan tetamu antarabangsa",
+      "variant4_name": "Pilihan mewah",
+      "variant4_spec": "Saiz 30″ × 60″, 18 lb — sahkan asas berat dan ukuran sebelum membuat pesanan",
+      "variant4_suitability": "Bandingkan keempukan dengan kapasiti pengeringan"
+    },
+    "bathMat": {
+      "name": "Alas kaki bilik mandi hotel",
+      "description": "Alas kaki bilik mandi menyerap air selepas mandi dan perlu dibasuh berasingan daripada tuala. Jangan menganggap alas kapas mempunyai ciri antiegelincir tanpa maklumat sokongan.",
+      "techTip": "Petua: untuk kebersihan, basuh alas kaki bilik mandi berasingan daripada tuala.",
+      "variant1_name": "Alas sambutan jacquard",
+      "variant1_spec": "Saiz 18″ × 28″, 8 lb — sahkan asas berat dan ukuran sebelum membuat pesanan",
+      "variant1_suitability": "Semua kategori hotel"
+    },
+    "firstWash": {
+      "title": "Arahan basuhan pertama dan penggunaan tuala hotel",
+      "intro": "Ikuti panduan ini bersama label penjagaan untuk membantu mengekalkan keadaan tuala hotel sejak penggunaan pertama:",
+      "step1_title": "1. Basuh sebelum penggunaan pertama",
+      "step1_reason": "Basuh mengikut label penjagaan sebelum penggunaan pertama untuk menanggalkan serat longgar serta sisa pengeluaran atau penyimpanan.",
+      "step1_practice_item1": "Gunakan suhu yang dibenarkan pada label penjagaan dan oleh pembekal.",
+      "step1_practice_item2": "Elakkan pelembut fabrik dalam basuhan pertama kerana ia boleh menyelaputi serat dan mengurangkan daya serapan.",
+      "step1_practice_item3": "Sukat detergen mengikut keadaan air dan muatan mesin. Jangan sekali-kali mencampurkan cuka dengan peluntur.",
+      "step2_title": "2. Basuh berasingan daripada fabrik lain",
+      "step2_item1": "Basuh tuala berasingan daripada pakaian, cadar atau barangan berzip dan berbutang untuk mengurangkan geseran yang boleh menyebabkan serat tertanggal.",
+      "step2_item2": "Elakkan membasuh bersama fabrik gelap untuk mengelakkan lunturan warna pada tuala putih.",
+      "step3_title": "3. Elakkan peluntur atau detergen yang kuat",
+      "step3_item1": "Gunakan detergen lembut, tanpa enzim atau berbuih rendah yang sesuai untuk serat kapas.",
+      "step3_item2": "Gunakan peluntur hanya jika dibenarkan pada label penjagaan dan oleh pembekal.",
+      "step4_title": "4. Pengeringan yang betul",
+      "step4_item1": "Gunakan kaedah dan suhu pengeringan yang dibenarkan pada label penjagaan produk berkenaan serta oleh pembekal.",
+      "step4_item2": "Jika sesuai dengan arahan mesin dan produk, bebola pengering boleh membantu mengembangkan serat tuala dan mengurangkan gumpalan.",
+      "step5_title": "5. Penjagaan jangka panjang",
+      "step5_item1": "Jadualkan basuhan mengikut penggunaan dan proses kebersihan premis.",
+      "step5_item2": "Elakkan pengeringan di tempat lembap atau pendedahan terlalu lama kepada cahaya matahari yang terik kerana keadaan ini boleh menjejaskan fabrik dan warna.",
+      "step6_title": "6. Elakkan muatan mesin basuh berlebihan",
+      "step6_item1": "Jangan padatkan mesin dengan terlalu banyak tuala. Muatan berlebihan menghalang bilasan menyeluruh dan boleh meninggalkan sisa detergen yang menjadikan tuala keras serta kurang menyerap. Basuh dalam muatan lebih kecil.",
+      "step7_title": "7. Periksa dan rawat kotoran sebelum membasuh",
+      "step7_item1": "Periksa kesan kotoran seperti solekan atau minyak sebelum membasuh. Rawat menggunakan penanggal kotoran yang sesuai. Basuhan dan pengeringan haba boleh menyebabkan sesetengah kotoran lebih sukar ditanggalkan.",
+      "step8_title": "8. Lipatan dan penyimpanan yang betul",
+      "step8_item1": "Lipat tuala setelah benar-benar kering untuk mengurangkan kedutan. Simpan di dalam almari linen yang kering dan mempunyai pengudaraan baik. Elakkan beg plastik yang boleh memerangkap lembapan dan menggalakkan kulapuk.",
+      "step9_title": "9. Gilirkan penggunaan stok tuala",
+      "step9_item1": "Bagi hotel dan tempat dengan penggunaan tinggi, gilirkan stok tuala secara berkala supaya haus berlaku dengan lebih sekata dan penggunaan tidak tertumpu pada beberapa helai sahaja.",
+      "step10_title": "10. Menangani tuala keras atau berbau hapak",
+      "step10_item1": "Jika tuala menjadi keras atau berbau hapak, semak sukatan detergen, bilasan dan pengeringan. Tanyakan kepada pembekal sebelum menggunakan bahan kimia atau kitaran rawatan khas.",
+      "conclusion": "Basuhan pertama yang sesuai membantu menanggalkan sisa dan menyediakan tuala untuk digunakan. Ikuti label penjagaan dan nilai daya serapan selepas dibasuh serta dikeringkan."
+    },
+    "careInstructions": {
+      "title": "Arahan penjagaan tuala",
+      "tip1": {
+        "title": "Basuh pada suhu yang dinyatakan pada label penjagaan",
+        "explanation": "Asingkan warna dan jenis tekstil. Sesuaikan sukatan detergen dengan mesin dan keadaan air."
+      },
+      "tip2": {
+        "title": "Elakkan peluntur atau pencerah optik yang tidak dibenarkan",
+        "explanation": "Bahan kimia yang kuat boleh menjejaskan serat kapas dan kelembutan tuala. Gunakan detergen yang sesuai dan gunakan peluntur atau pencerah optik hanya jika dibenarkan oleh label penjagaan serta pembekal."
+      },
+      "tip3": {
+        "title": "Keringkan mengikut label penjagaan produk",
+        "explanation": "Semak kaedah dan suhu pengeringan yang dibenarkan. Keringkan tuala sepenuhnya sebelum disimpan dan sahkan kesesuaian dengan pembekal sebelum menggunakan kitaran dobi hotel."
+      },
+      "tip4": {
+        "title": "Elakkan pelembut fabrik — ia boleh mengurangkan daya serapan",
+        "explanation": "Pelembut fabrik boleh menyelaputi serat dan mengurangkan daya serapan. Ikuti panduan pengilang dan elakkan mencampurkan bahan kimia sendiri."
+      },
+      "tip5": {
+        "title": "Periksa keadaan dan rancang penggantian",
+        "explanation": "Nilai kotoran kekal, kehausan, kerosakan dan prestasi selepas basuhan. Tiada satu tempoh penggantian yang sesuai untuk semua hotel."
+      }
+    }
+  },
+  "contactOrder": {
+    "title": "Pertanyaan produk",
+    "productName": "Nama produk",
+    "productId": "ID produk",
+    "price": "Harga",
+    "specsTitle": "Spesifikasi",
+    "fabric": "Fabrik",
+    "density": "Kiraan benang",
+    "weight": "Berat",
+    "size": "Saiz",
+    "productImage": "Gambar produk",
+    "noImage": "Tiada gambar tersedia"
+  },
+  "blogPage": {
+    "mainTitle": "Blog",
+    "mainDescription": "Petua, pengetahuan dan inspirasi untuk keselesaan tidur serta penjagaan kelengkapan katil hotel.",
+    "category": "Penjagaan kelengkapan katil",
+    "comingSoon": "Artikel akan datang",
+    "post1": {
+      "title": "Cara membasuh cadar hotel di rumah untuk menjaga kelembutannya",
+      "summary": "Panduan untuk pelanggan Slumba ZEN tentang basuhan cadar. Merangkumi suhu air, pemilihan detergen dan kaedah pengeringan berdasarkan label penjagaan produk.",
+      "keywords": "basuh cadar hotel, kekalkan kelembutan cadar, penjagaan kelengkapan katil, arahan penjagaan slumbazen"
+    },
+    "post2": {
+      "title": "Memahami fabrik kapas untuk kelengkapan katil hotel di Thailand",
+      "summary": "Pengenalan kepada fabrik kapas, kiraan benang dan tenunan. Ketahui butiran yang perlu disahkan serta cara menilai sampel sebelum memilih kelengkapan katil Slumba ZEN.",
+      "keywords": "jenis kapas hotel, kapas untuk cadar, kapas Thailand dan Mesir, penerangan kiraan benang"
+    },
+    "post3": {
+      "title": "Senarai semak memilih tuala untuk Airbnb atau hotel butik",
+      "summary": "Panduan praktikal untuk pengusaha penginapan memilih tuala berdasarkan ketahanan, daya serapan, keperluan dobi dan pengalaman tetamu.",
+      "keywords": "tuala untuk airbnb, tuala komersial, tuala kapas tahan lasak, bekalan hospitaliti Thailand"
+    }
+  },
+  "productImageNotes": {
+    "FS-S35-ST370P-001": "Cadar bergetah · Soft-Tex · Polos · 3.5 kaki (kedalaman 10 inci) · 370 benang setiap inci persegi. Ukur tilam atau isian yang sebenarnya anda gunakan sebelum memilih saiz; nama saiz katil boleh berbeza mengikut rantau.",
+    "FS-S35-ST370S-002": "Cadar bergetah · Soft-Tex · Berjalur · 3.5 kaki (kedalaman 10 inci) · 370 benang setiap inci persegi. Untuk pembelian ganti, bandingkan bahan dan kemasan dengan linen sedia ada di bawah pencahayaan yang sama.",
+    "FS-S35-C260S-003": "Cadar bergetah · Kapas · Berjalur · 3.5 kaki (kedalaman 10 inci) · 260 benang setiap inci persegi. Asingkan kuantiti kelengkapan yang diperlukan bagi setiap katil daripada stok simpanan semasa merancang pesanan.",
+    "FS-S35-C230P-004": "Cadar bergetah · Kapas · Polos · 3.5 kaki (kedalaman 10 inci) · 230 benang setiap inci persegi. Minta label penjagaan produk ini dan semak kesesuaian arahannya dengan peralatan basuhan serta pengeringan anda.",
+    "FS-S35-C260P-005": "Cadar bergetah · Kapas · Polos · 3.5 kaki (kedalaman 10 inci) · 260 benang setiap inci persegi. Simpan SKU dan ukuran dalam rekod pembelian untuk memudahkan pertanyaan pembelian ganti kemudian.",
+    "FS-S35-C260S-006": "Cadar bergetah · Kapas · Berjalur · 3.5 kaki (kedalaman 10 inci) · 260 benang setiap inci persegi. Ukur semula selepas menambah pelapik tilam atau menukar isian; kesesuaian saiz terdahulu mungkin perlu disemak.",
+    "FS-S35-C310P-007": "Cadar bergetah · Kapas · Polos · 3.5 kaki (kedalaman 10 inci) · 310 benang setiap inci persegi. Nilai sampel fabrik fizikal bersama jadual spesifikasi apabila tekstur dan kemasan menjadi pertimbangan.",
+    "FS-S35-C310S-008": "Cadar bergetah · Kapas · Berjalur · 3.5 kaki (kedalaman 10 inci) · 310 benang setiap inci persegi. Rancang kuantiti simpanan berdasarkan pertukaran linen dan masa pengeringan setiap muatan dobi.",
+    "FS-S35-CVC50-195P-009": "Cadar bergetah · Campuran CVC · Polos · 3.5 kaki (kedalaman 10 inci) · 195 benang setiap inci persegi. Apabila memadankan beberapa kelengkapan, sahkan bahan dan corak setiap produk berasingan.",
+    "FS-S35-CVC60-260S-010": "Cadar bergetah · Campuran CVC · Berjalur · 3.5 kaki (kedalaman 10 inci) · 260 benang setiap inci persegi. Sebelum membuat pembayaran, semak kuantiti, unit jualan dan caj penghantaran dalam sebut harga terperinci.",
+    "FS-Q50-ST370P-011": "Cadar bergetah · Soft-Tex · Polos · 5 kaki (kedalaman 10 inci) · 370 benang setiap inci persegi. Ukur tilam atau isian yang sebenarnya anda gunakan sebelum memilih saiz; nama saiz katil boleh berbeza mengikut rantau.",
+    "FS-Q50-ST370S-012": "Cadar bergetah · Soft-Tex · Berjalur · 5 kaki (kedalaman 10 inci) · 370 benang setiap inci persegi. Untuk pembelian ganti, bandingkan bahan dan kemasan dengan linen sedia ada di bawah pencahayaan yang sama.",
+    "FS-Q50-C260S-013": "Cadar bergetah · Kapas · Berjalur · 5 kaki (kedalaman 10 inci) · 260 benang setiap inci persegi. Asingkan kuantiti kelengkapan yang diperlukan bagi setiap katil daripada stok simpanan semasa merancang pesanan.",
+    "FS-Q50-C230P-014": "Cadar bergetah · Kapas · Polos · 5 kaki (kedalaman 10 inci) · 230 benang setiap inci persegi. Minta label penjagaan produk ini dan semak kesesuaian arahannya dengan peralatan basuhan serta pengeringan anda.",
+    "FS-Q50-C260P-015": "Cadar bergetah · Kapas · Polos · 5 kaki (kedalaman 10 inci) · 260 benang setiap inci persegi. Simpan SKU dan ukuran dalam rekod pembelian untuk memudahkan pertanyaan pembelian ganti kemudian.",
+    "FS-Q50-C260S-016": "Cadar bergetah · Kapas · Berjalur · 5 kaki (kedalaman 10 inci) · 260 benang setiap inci persegi. Ukur semula selepas menambah pelapik tilam atau menukar isian; kesesuaian saiz terdahulu mungkin perlu disemak.",
+    "FS-Q50-C310P-017": "Cadar bergetah · Kapas · Polos · 5 kaki (kedalaman 10 inci) · 310 benang setiap inci persegi. Nilai sampel fabrik fizikal bersama jadual spesifikasi apabila tekstur dan kemasan menjadi pertimbangan.",
+    "FS-Q50-C310S-018": "Cadar bergetah · Kapas · Berjalur · 5 kaki (kedalaman 10 inci) · 310 benang setiap inci persegi. Rancang kuantiti simpanan berdasarkan pertukaran linen dan masa pengeringan setiap muatan dobi.",
+    "FS-Q50-CVC50-195P-019": "Cadar bergetah · Campuran CVC · Polos · 5 kaki (kedalaman 10 inci) · 195 benang setiap inci persegi. Apabila memadankan beberapa kelengkapan, sahkan bahan dan corak setiap produk berasingan.",
+    "FS-Q50-CVC60-260S-020": "Cadar bergetah · Campuran CVC · Berjalur · 5 kaki (kedalaman 10 inci) · 260 benang setiap inci persegi. Sebelum membuat pembayaran, semak kuantiti, unit jualan dan caj penghantaran dalam sebut harga terperinci.",
+    "FS-K60-ST370P-021": "Cadar bergetah · Soft-Tex · Polos · 6 kaki (kedalaman 12 inci) · 370 benang setiap inci persegi. Ukur tilam atau isian yang sebenarnya anda gunakan sebelum memilih saiz; nama saiz katil boleh berbeza mengikut rantau.",
+    "FS-K60-ST370S-022": "Cadar bergetah · Soft-Tex · Berjalur · 6 kaki (kedalaman 12 inci) · 370 benang setiap inci persegi. Untuk pembelian ganti, bandingkan bahan dan kemasan dengan linen sedia ada di bawah pencahayaan yang sama.",
+    "FS-K60-C260S-023": "Cadar bergetah · Kapas · Berjalur · 6 kaki (kedalaman 12 inci) · 260 benang setiap inci persegi. Asingkan kuantiti kelengkapan yang diperlukan bagi setiap katil daripada stok simpanan semasa merancang pesanan.",
+    "FS-K60-C230P-024": "Cadar bergetah · Kapas · Polos · 6 kaki (kedalaman 12 inci) · 230 benang setiap inci persegi. Minta label penjagaan produk ini dan semak kesesuaian arahannya dengan peralatan basuhan serta pengeringan anda.",
+    "FS-K60-C260P-025": "Cadar bergetah · Kapas · Polos · 6 kaki (kedalaman 12 inci) · 260 benang setiap inci persegi. Simpan SKU dan ukuran dalam rekod pembelian untuk memudahkan pertanyaan pembelian ganti kemudian.",
+    "FS-K60-C260S-026": "Cadar bergetah · Kapas · Berjalur · 6 kaki (kedalaman 12 inci) · 260 benang setiap inci persegi. Ukur semula selepas menambah pelapik tilam atau menukar isian; kesesuaian saiz terdahulu mungkin perlu disemak.",
+    "FS-K60-C310P-027": "Cadar bergetah · Kapas · Polos · 6 kaki (kedalaman 12 inci) · 310 benang setiap inci persegi. Nilai sampel fabrik fizikal bersama jadual spesifikasi apabila tekstur dan kemasan menjadi pertimbangan.",
+    "FS-K60-C310S-028": "Cadar bergetah · Kapas · Berjalur · 6 kaki (kedalaman 12 inci) · 310 benang setiap inci persegi. Rancang kuantiti simpanan berdasarkan pertukaran linen dan masa pengeringan setiap muatan dobi.",
+    "FS-K60-CVC50-195P-029": "Cadar bergetah · Campuran CVC · Polos · 6 kaki (kedalaman 12 inci) · 195 benang setiap inci persegi. Apabila memadankan beberapa kelengkapan, sahkan bahan dan corak setiap produk berasingan.",
+    "FS-K60-CVC60-260S-030": "Cadar bergetah · Campuran CVC · Berjalur · 6 kaki (kedalaman 12 inci) · 260 benang setiap inci persegi. Sebelum membuat pembayaran, semak kuantiti, unit jualan dan caj penghantaran dalam sebut harga terperinci.",
+    "FL-S35-ST370P-031": "Cadar rata · Soft-Tex · Polos · 72 × 110 inci · 370 benang setiap inci persegi. Ukur tilam atau isian yang sebenarnya anda gunakan sebelum memilih saiz; nama saiz katil boleh berbeza mengikut rantau.",
+    "DC-K60-CVC60-260S-090": "Sarung duvet · Campuran CVC · Berjalur · 100 × 90 inci · 260 benang setiap inci persegi. Ukur tilam atau isian yang sebenarnya anda gunakan sebelum memilih saiz; nama saiz katil boleh berbeza mengikut rantau.",
+    "PC-STD-ST370P-091": "Sarung bantal · Soft-Tex · Polos · 20 × 30 inci · 370 benang setiap inci persegi. Ukur tilam atau isian yang sebenarnya anda gunakan sebelum memilih saiz; nama saiz katil boleh berbeza mengikut rantau.",
+    "PC-STD-ST370S-092": "Sarung bantal · Soft-Tex · Berjalur · 20 × 30 inci · 370 benang setiap inci persegi. Untuk pembelian ganti, bandingkan bahan dan kemasan dengan linen sedia ada di bawah pencahayaan yang sama.",
+    "PC-STD-C260S-093": "Sarung bantal · Kapas · Berjalur · 20 × 30 inci · 260 benang setiap inci persegi. Asingkan kuantiti kelengkapan yang diperlukan bagi setiap katil daripada stok simpanan semasa merancang pesanan.",
+    "PC-STD-C230P-094": "Sarung bantal · Kapas · Polos · 20 × 30 inci · 230 benang setiap inci persegi. Minta label penjagaan produk ini dan semak kesesuaian arahannya dengan peralatan basuhan serta pengeringan anda.",
+    "PC-STD-C260P-095": "Sarung bantal · Kapas · Polos · 20 × 30 inci · 260 benang setiap inci persegi. Simpan SKU dan ukuran dalam rekod pembelian untuk memudahkan pertanyaan pembelian ganti kemudian.",
+    "PC-STD-C260S-096": "Sarung bantal · Kapas · Berjalur · 20 × 30 inci · 260 benang setiap inci persegi. Ukur semula selepas menambah pelapik tilam atau menukar isian; kesesuaian saiz terdahulu mungkin perlu disemak.",
+    "PC-STD-C310P-097": "Sarung bantal · Kapas · Polos · 20 × 30 inci · 310 benang setiap inci persegi. Nilai sampel fabrik fizikal bersama jadual spesifikasi apabila tekstur dan kemasan menjadi pertimbangan.",
+    "PC-STD-C310S-098": "Sarung bantal · Kapas · Berjalur · 20 × 30 inci · 310 benang setiap inci persegi. Rancang kuantiti simpanan berdasarkan pertukaran linen dan masa pengeringan setiap muatan dobi.",
+    "PC-STD-CVC50-195P-099": "Sarung bantal · Campuran CVC · Polos · 20 × 30 inci · 195 benang setiap inci persegi. Apabila memadankan beberapa kelengkapan, sahkan bahan dan corak setiap produk berasingan.",
+    "PC-STD-CVC60-260S-100": "Sarung bantal · Campuran CVC · Berjalur · 20 × 30 inci · 260 benang setiap inci persegi. Sebelum membuat pembayaran, semak kuantiti, unit jualan dan caj penghantaran dalam sebut harga terperinci.",
+    "FL-S35-ST370S-101": "Cadar rata · Soft-Tex · Berjalur · 72 × 110 inci · 370 benang setiap inci persegi. Untuk pembelian ganti, bandingkan bahan dan kemasan dengan linen sedia ada di bawah pencahayaan yang sama.",
+    "FL-S35-C260S-102": "Cadar rata · Kapas · Berjalur · 72 × 110 inci · 260 benang setiap inci persegi. Asingkan kuantiti kelengkapan yang diperlukan bagi setiap katil daripada stok simpanan semasa merancang pesanan.",
+    "FL-S35-C230P-103": "Cadar rata · Kapas · Polos · 72 × 110 inci · 230 benang setiap inci persegi. Minta label penjagaan produk ini dan semak kesesuaian arahannya dengan peralatan basuhan serta pengeringan anda.",
+    "FL-S35-C260P-104": "Cadar rata · Kapas · Polos · 72 × 110 inci · 260 benang setiap inci persegi. Simpan SKU dan ukuran dalam rekod pembelian untuk memudahkan pertanyaan pembelian ganti kemudian.",
+    "FL-S35-C260S-105": "Cadar rata · Kapas · Berjalur · 72 × 110 inci · 260 benang setiap inci persegi. Ukur semula selepas menambah pelapik tilam atau menukar isian; kesesuaian saiz terdahulu mungkin perlu disemak.",
+    "FL-S35-C310P-106": "Cadar rata · Kapas · Polos · 72 × 110 inci · 310 benang setiap inci persegi. Nilai sampel fabrik fizikal bersama jadual spesifikasi apabila tekstur dan kemasan menjadi pertimbangan.",
+    "FL-S35-C310S-107": "Cadar rata · Kapas · Berjalur · 72 × 110 inci · 310 benang setiap inci persegi. Rancang kuantiti simpanan berdasarkan pertukaran linen dan masa pengeringan setiap muatan dobi.",
+    "FL-S35-CVC50P-108": "Cadar rata · Campuran CVC · Polos · 72 × 110 inci · 195 benang setiap inci persegi. Apabila memadankan beberapa kelengkapan, sahkan bahan dan corak setiap produk berasingan.",
+    "FL-S35-CVC60S-109": "Cadar rata · Campuran CVC · Berjalur · 72 × 110 inci · 260 benang setiap inci persegi. Sebelum membuat pembayaran, semak kuantiti, unit jualan dan caj penghantaran dalam sebut harga terperinci.",
+    "FL-Q50-ST370P-110": "Cadar rata · Soft-Tex · Polos · 90 × 110 inci · 370 benang setiap inci persegi. Ukur tilam atau isian yang sebenarnya anda gunakan sebelum memilih saiz; nama saiz katil boleh berbeza mengikut rantau.",
+    "FL-Q50-ST370S-111": "Cadar rata · Soft-Tex · Berjalur · 90 × 110 inci · 370 benang setiap inci persegi. Untuk pembelian ganti, bandingkan bahan dan kemasan dengan linen sedia ada di bawah pencahayaan yang sama.",
+    "FL-Q50-C260S-112": "Cadar rata · Kapas · Berjalur · 90 × 110 inci · 260 benang setiap inci persegi. Asingkan kuantiti kelengkapan yang diperlukan bagi setiap katil daripada stok simpanan semasa merancang pesanan.",
+    "FL-Q50-C230P-113": "Cadar rata · Kapas · Polos · 90 × 110 inci · 230 benang setiap inci persegi. Minta label penjagaan produk ini dan semak kesesuaian arahannya dengan peralatan basuhan serta pengeringan anda.",
+    "FL-Q50-C260P-114": "Cadar rata · Kapas · Polos · 90 × 110 inci · 260 benang setiap inci persegi. Simpan SKU dan ukuran dalam rekod pembelian untuk memudahkan pertanyaan pembelian ganti kemudian.",
+    "FL-Q50-C260S-115": "Cadar rata · Kapas · Berjalur · 90 × 110 inci · 260 benang setiap inci persegi. Ukur semula selepas menambah pelapik tilam atau menukar isian; kesesuaian saiz terdahulu mungkin perlu disemak.",
+    "FL-Q50-C310P-116": "Cadar rata · Kapas · Polos · 90 × 110 inci · 310 benang setiap inci persegi. Nilai sampel fabrik fizikal bersama jadual spesifikasi apabila tekstur dan kemasan menjadi pertimbangan.",
+    "FL-Q50-C310S-117": "Cadar rata · Kapas · Berjalur · 90 × 110 inci · 310 benang setiap inci persegi. Rancang kuantiti simpanan berdasarkan pertukaran linen dan masa pengeringan setiap muatan dobi.",
+    "FL-Q50-CVC50P-118": "Cadar rata · Campuran CVC · Polos · 90 × 110 inci · 195 benang setiap inci persegi. Apabila memadankan beberapa kelengkapan, sahkan bahan dan corak setiap produk berasingan.",
+    "FL-Q50-CVC60S-119": "Cadar rata · Campuran CVC · Berjalur · 90 × 110 inci · 260 benang setiap inci persegi. Sebelum membuat pembayaran, semak kuantiti, unit jualan dan caj penghantaran dalam sebut harga terperinci.",
+    "FL-K60-ST370P-120": "Cadar rata · Soft-Tex · Polos · 110 × 110 inci · 370 benang setiap inci persegi. Ukur tilam atau isian yang sebenarnya anda gunakan sebelum memilih saiz; nama saiz katil boleh berbeza mengikut rantau.",
+    "FL-K60-ST370S-121": "Cadar rata · Soft-Tex · Berjalur · 110 × 110 inci · 370 benang setiap inci persegi. Untuk pembelian ganti, bandingkan bahan dan kemasan dengan linen sedia ada di bawah pencahayaan yang sama.",
+    "FL-K60-C260S-122": "Cadar rata · Kapas · Berjalur · 110 × 110 inci · 260 benang setiap inci persegi. Asingkan kuantiti kelengkapan yang diperlukan bagi setiap katil daripada stok simpanan semasa merancang pesanan.",
+    "FL-K60-C230P-123": "Cadar rata · Kapas · Polos · 110 × 110 inci · 230 benang setiap inci persegi. Minta label penjagaan produk ini dan semak kesesuaian arahannya dengan peralatan basuhan serta pengeringan anda.",
+    "FL-K60-C260P-124": "Cadar rata · Kapas · Polos · 110 × 110 inci · 260 benang setiap inci persegi. Simpan SKU dan ukuran dalam rekod pembelian untuk memudahkan pertanyaan pembelian ganti kemudian.",
+    "FL-K60-C260S-125": "Cadar rata · Kapas · Berjalur · 110 × 110 inci · 260 benang setiap inci persegi. Ukur semula selepas menambah pelapik tilam atau menukar isian; kesesuaian saiz terdahulu mungkin perlu disemak.",
+    "FL-K60-C310P-126": "Cadar rata · Kapas · Polos · 110 × 110 inci · 310 benang setiap inci persegi. Nilai sampel fabrik fizikal bersama jadual spesifikasi apabila tekstur dan kemasan menjadi pertimbangan.",
+    "FL-K60-C310S-127": "Cadar rata · Kapas · Berjalur · 110 × 110 inci · 310 benang setiap inci persegi. Rancang kuantiti simpanan berdasarkan pertukaran linen dan masa pengeringan setiap muatan dobi.",
+    "FL-K60-CVC50P-128": "Cadar rata · Campuran CVC · Polos · 110 × 110 inci · 195 benang setiap inci persegi. Apabila memadankan beberapa kelengkapan, sahkan bahan dan corak setiap produk berasingan.",
+    "FL-K60-CVC60S-129": "Cadar rata · Campuran CVC · Berjalur · 110 × 110 inci · 260 benang setiap inci persegi. Sebelum membuat pembayaran, semak kuantiti, unit jualan dan caj penghantaran dalam sebut harga terperinci.",
+    "DC-S35-ST370P-130": "Sarung duvet · Soft-Tex · Polos · 70 × 90 inci · 370 benang setiap inci persegi. Untuk pembelian ganti, bandingkan bahan dan kemasan dengan linen sedia ada di bawah pencahayaan yang sama.",
+    "DC-S35-ST370S-131": "Sarung duvet · Soft-Tex · Berjalur · 70 × 90 inci · 370 benang setiap inci persegi. Asingkan kuantiti kelengkapan yang diperlukan bagi setiap katil daripada stok simpanan semasa merancang pesanan.",
+    "DC-S35-C260S-132": "Sarung duvet · Kapas · Berjalur · 70 × 90 inci · 260 benang setiap inci persegi. Minta label penjagaan produk ini dan semak kesesuaian arahannya dengan peralatan basuhan serta pengeringan anda.",
+    "DC-S35-C230P-133": "Sarung duvet · Kapas · Polos · 70 × 90 inci · 230 benang setiap inci persegi. Simpan SKU dan ukuran dalam rekod pembelian untuk memudahkan pertanyaan pembelian ganti kemudian.",
+    "DC-S35-C260P-134": "Sarung duvet · Kapas · Polos · 70 × 90 inci · 260 benang setiap inci persegi. Ukur semula selepas menambah pelapik tilam atau menukar isian; kesesuaian saiz terdahulu mungkin perlu disemak.",
+    "DC-S35-C260S-135": "Sarung duvet · Kapas · Berjalur · 70 × 90 inci · 260 benang setiap inci persegi. Nilai sampel fabrik fizikal bersama jadual spesifikasi apabila tekstur dan kemasan menjadi pertimbangan.",
+    "DC-S35-C310P-136": "Sarung duvet · Kapas · Polos · 70 × 90 inci · 310 benang setiap inci persegi. Rancang kuantiti simpanan berdasarkan pertukaran linen dan masa pengeringan setiap muatan dobi.",
+    "DC-S35-C310S-137": "Sarung duvet · Kapas · Berjalur · 70 × 90 inci · 310 benang setiap inci persegi. Apabila memadankan beberapa kelengkapan, sahkan bahan dan corak setiap produk berasingan.",
+    "DC-S35-CVC50P-138": "Sarung duvet · Campuran CVC · Polos · 70 × 90 inci · 195 benang setiap inci persegi. Sebelum membuat pembayaran, semak kuantiti, unit jualan dan caj penghantaran dalam sebut harga terperinci.",
+    "DC-S35-CVC60S-139": "Sarung duvet · Campuran CVC · Berjalur · 70 × 90 inci · 260 benang setiap inci persegi. Ukur tilam atau isian yang sebenarnya anda gunakan sebelum memilih saiz; nama saiz katil boleh berbeza mengikut rantau.",
+    "DC-Q50-ST370P-140": "Sarung duvet · Soft-Tex · Polos · 90 × 90 inci · 370 benang setiap inci persegi. Untuk pembelian ganti, bandingkan bahan dan kemasan dengan linen sedia ada di bawah pencahayaan yang sama.",
+    "DC-Q50-ST370S-141": "Sarung duvet · Soft-Tex · Berjalur · 90 × 90 inci · 370 benang setiap inci persegi. Asingkan kuantiti kelengkapan yang diperlukan bagi setiap katil daripada stok simpanan semasa merancang pesanan.",
+    "DC-Q50-C260S-142": "Sarung duvet · Kapas · Berjalur · 90 × 90 inci · 260 benang setiap inci persegi. Minta label penjagaan produk ini dan semak kesesuaian arahannya dengan peralatan basuhan serta pengeringan anda.",
+    "DC-Q50-C230P-143": "Sarung duvet · Kapas · Polos · 90 × 90 inci · 230 benang setiap inci persegi. Simpan SKU dan ukuran dalam rekod pembelian untuk memudahkan pertanyaan pembelian ganti kemudian.",
+    "DC-Q50-C260P-144": "Sarung duvet · Kapas · Polos · 90 × 90 inci · 260 benang setiap inci persegi. Ukur semula selepas menambah pelapik tilam atau menukar isian; kesesuaian saiz terdahulu mungkin perlu disemak.",
+    "DC-Q50-C260S-145": "Sarung duvet · Kapas · Berjalur · 90 × 90 inci · 260 benang setiap inci persegi. Nilai sampel fabrik fizikal bersama jadual spesifikasi apabila tekstur dan kemasan menjadi pertimbangan.",
+    "DC-Q50-C310P-146": "Sarung duvet · Kapas · Polos · 90 × 90 inci · 310 benang setiap inci persegi. Rancang kuantiti simpanan berdasarkan pertukaran linen dan masa pengeringan setiap muatan dobi.",
+    "DC-Q50-C310S-147": "Sarung duvet · Kapas · Berjalur · 90 × 90 inci · 310 benang setiap inci persegi. Apabila memadankan beberapa kelengkapan, sahkan bahan dan corak setiap produk berasingan.",
+    "DC-Q50-CVC50P-148": "Sarung duvet · Campuran CVC · Polos · 90 × 90 inci · 195 benang setiap inci persegi. Sebelum membuat pembayaran, semak kuantiti, unit jualan dan caj penghantaran dalam sebut harga terperinci.",
+    "DC-Q50-CVC60S-149": "Sarung duvet · Campuran CVC · Berjalur · 90 × 90 inci · 260 benang setiap inci persegi. Ukur tilam atau isian yang sebenarnya anda gunakan sebelum memilih saiz; nama saiz katil boleh berbeza mengikut rantau.",
+    "DC-K60-ST370P-150": "Sarung duvet · Soft-Tex · Polos · 100 × 90 inci · 370 benang setiap inci persegi. Untuk pembelian ganti, bandingkan bahan dan kemasan dengan linen sedia ada di bawah pencahayaan yang sama.",
+    "DC-K60-ST370S-151": "Sarung duvet · Soft-Tex · Berjalur · 100 × 90 inci · 370 benang setiap inci persegi. Asingkan kuantiti kelengkapan yang diperlukan bagi setiap katil daripada stok simpanan semasa merancang pesanan.",
+    "DC-K60-C260S-152": "Sarung duvet · Kapas · Berjalur · 100 × 90 inci · 260 benang setiap inci persegi. Minta label penjagaan produk ini dan semak kesesuaian arahannya dengan peralatan basuhan serta pengeringan anda.",
+    "DC-K60-C230P-153": "Sarung duvet · Kapas · Polos · 100 × 90 inci · 230 benang setiap inci persegi. Simpan SKU dan ukuran dalam rekod pembelian untuk memudahkan pertanyaan pembelian ganti kemudian.",
+    "DC-K60-C260P-154": "Sarung duvet · Kapas · Polos · 100 × 90 inci · 260 benang setiap inci persegi. Ukur semula selepas menambah pelapik tilam atau menukar isian; kesesuaian saiz terdahulu mungkin perlu disemak.",
+    "DC-K60-C260S-155": "Sarung duvet · Kapas · Berjalur · 100 × 90 inci · 260 benang setiap inci persegi. Nilai sampel fabrik fizikal bersama jadual spesifikasi apabila tekstur dan kemasan menjadi pertimbangan.",
+    "DC-K60-C310P-156": "Sarung duvet · Kapas · Polos · 100 × 90 inci · 310 benang setiap inci persegi. Rancang kuantiti simpanan berdasarkan pertukaran linen dan masa pengeringan setiap muatan dobi.",
+    "DC-K60-C310S-157": "Sarung duvet · Kapas · Berjalur · 100 × 90 inci · 310 benang setiap inci persegi. Apabila memadankan beberapa kelengkapan, sahkan bahan dan corak setiap produk berasingan.",
+    "DC-K60-CVC50P-158": "Sarung duvet · Campuran CVC · Polos · 100 × 90 inci · 195 benang setiap inci persegi. Sebelum membuat pembayaran, semak kuantiti, unit jualan dan caj penghantaran dalam sebut harga terperinci.",
+    "TWL-STD-12LBS-WHT-01": "Tuala · Tuala kapas · Polos · 27 × 54 inci. Sahkan ukuran, asas berat dan unit jualan produk ini dalam sebut harga sebelum membuat pesanan.",
+    "TWL-MED-14LBS-WHT-02": "Tuala · Tuala kapas · Polos · 27 × 54 inci. Sahkan ukuran, asas berat dan unit jualan produk ini dalam sebut harga sebelum membuat pesanan.",
+    "TWL-LRG-16LBS-WHT-03": "Tuala · Tuala kapas · Polos · 30 × 60 inci. Sahkan ukuran, asas berat dan unit jualan produk ini dalam sebut harga sebelum membuat pesanan.",
+    "TWL-LUX-18LBS-WHT-04": "Tuala · Tuala kapas · Polos · 30 × 60 inci. Sahkan ukuran, asas berat dan unit jualan produk ini dalam sebut harga sebelum membuat pesanan.",
+    "BC-C100-406S-01": "Sarung bantal peluk · Kapas · Berjalur · 14 × 44 inci · 406 benang setiap inci persegi. Ukur tilam atau isian yang sebenarnya anda gunakan sebelum memilih saiz; nama saiz katil boleh berbeza mengikut rantau.",
+    "BC-CAD-500S-02": "Sarung bantal peluk · Kapas · Berjalur · 27 × 40 inci · 500 benang setiap inci persegi. Untuk pembelian ganti, bandingkan bahan dan kemasan dengan linen sedia ada di bawah pencahayaan yang sama."
+  },
+  "selectionGuide": {
+    "fitTitle": "Adakah cadar bergetah ini muat pada tilam anda?",
+    "fitIntro": "Ukur ketiga-tiga dimensi, termasuk pelapik tambahan, sebelum membandingkan cadar yang disenaraikan.",
+    "width": "Lebar",
+    "length": "Panjang",
+    "depth": "Ketebalan termasuk pelapik tambahan",
+    "fitNote": "Label 3.5, 5 dan 6 kaki merujuk kepada lebar. Semak panjang dan jumlah ketebalan secara berasingan.",
+    "fitAction": "Cari cadar mengikut ukuran anda",
+    "diagram": "Rajah menunjukkan kedudukan ukuran lebar, panjang dan ketebalan tilam",
+    "setTitle": "Pilih kelengkapan untuk set katil anda",
+    "setIntro": "Mulakan dengan cadar yang muat, kemudian pilih sarung bantal dan sarung duvet yang anda perlukan. Nyatakan kuantiti setiap kelengkapan dalam permintaan sebut harga.",
+    "sheet": "Pilih cadar bergetah",
+    "pillow": "Pilih sarung bantal",
+    "duvet": "Pilih sarung duvet",
+    "sheetNote": "Padankan ukuran tilam dan jumlah ketebalan termasuk pelapik tambahan.",
+    "pillowNote": "Ukur setiap bantal dan nyatakan bilangan sarung yang diperlukan.",
+    "duvetNote": "Padankan dengan isian duvet anda. Sarung dan isian ialah produk berasingan.",
+    "browse": "Lihat pilihan",
+    "setAction": "Nyatakan kelengkapan dan kuantiti yang diperlukan",
+    "setNote": "Lukisan garisan menggambarkan jenis kelengkapan. Kandungan yang disertakan dan harga memerlukan sebut harga yang disahkan.",
+    "towelTitle": "Pilih tuala mengikut cara penggunaannya",
+    "towelIntro": "Bandingkan ukuran semasa dibentangkan, berat yang disenaraikan dan keperluan dobi, kemudian periksa sampel fizikal.",
+    "texture": "Lihat gelung fabrik tuala dan kelepet dengan lebih dekat",
+    "textureNote": "Ilustrasi tekstur fabrik tuala, bukan gambar SKU tertentu. Periksa sampel sebenar sebelum memilih.",
+    "towelAction": "Bandingkan tuala mandi dan alas kaki bilik mandi",
+    "careAction": "Baca panduan basuhan pertama",
+    "steps": "Pilih kelengkapan katil"
+  },
+  "_site": {
+    "copy": {
+      "nav": [
+        "Kediaman",
+        "Koleksi",
+        "Katalog",
+        "Bahan",
+        "Saiz",
+        "Hotel & B2B",
+        "Hubungi kami"
+      ],
+      "titles": [
+        "Rehat yang diberi perhatian",
+        "Pilih kelengkapan katil anda",
+        "Katalog kelengkapan katil",
+        "Cadar putih",
+        "Pertanyaan warna",
+        "Susun set kelengkapan katil anda",
+        "Tuala hospitaliti",
+        "Panduan praktikal fabrik",
+        "Memahami TENCEL™",
+        "Ukur untuk padanan yang lebih baik",
+        "Pertanyaan hotel & perniagaan",
+        "Penghantaran, pemulangan & penjagaan",
+        "Bincang bersama SlumbaZEN",
+        "Jurnal linen"
+      ],
+      "intro": "Tekstil yang dipilih dengan teliti untuk bilik tidur yang tenang dan ruang tetamu yang mesra. Terokai katalog dan tanyakan butiran yang penting bagi anda.",
+      "shop": "Terokai katalog",
+      "enquire": "Sediakan pertanyaan",
+      "copy": "Salin butiran pertanyaan",
+      "copied": "Disalin",
+      "email": "Buka pertanyaan e-mel",
+      "request": "Jenis permintaan",
+      "quote": "Sebut harga",
+      "sample": "Pertanyaan sampel",
+      "quantity": "Kuantiti",
+      "requirements": "Saiz, kuantiti, bahan pilihan, destinasi dan tempoh yang diperlukan",
+      "availability": "Harga katalog yang disimpan dipaparkan dalam THB. Sahkan harga semasa, unit jualan, ketersediaan dan spesifikasi akhir sebelum membuat pesanan.",
+      "representative": "Gambar katalog yang dikongsi; sahkan produk dan kemasan yang tepat sebelum membuat pesanan.",
+      "illustration": "Gambar editorial sebagai ilustrasi",
+      "all": "Semua",
+      "filter": "Tapis produk",
+      "reset": "Tetapkan semula",
+      "results": "produk",
+      "empty": "Tiada produk yang sepadan. Cuba penapis lain.",
+      "type": "Jenis produk",
+      "material": "Bahan",
+      "size": "Saiz",
+      "color": "Warna",
+      "white": "Putih",
+      "plain": "Polos",
+      "striped": "Berjalur",
+      "price": "Harga (THB)",
+      "details": "Lihat butiran",
+      "back": "Kembali ke katalog",
+      "next": "Seterusnya",
+      "previous": "Sebelumnya",
+      "homeText": "Mulakan dengan saiz dan kemasan yang anda perlukan. Lihat cadar putih polos atau berjalur, kelengkapan berasingan dan tuala; hantarkan pertanyaan terperinci apabila anda bersedia.",
+      "colorText": "Katalog semasa menyenaraikan produk putih. Nyatakan warna, saiz dan kuantiti pilihan anda supaya kami dapat menyemak pilihan yang sesuai. Pertanyaan ini tidak mengesahkan stok atau pengeluaran warna mengikut tempahan.",
+      "setText": "Pilih setiap kelengkapan yang diperlukan secara berasingan: cadar bergetah, sarung bantal dan sarung duvet jika perlu. Minta kami mengesahkan setiap kelengkapan yang disertakan, saiznya dan jumlah harga secara bertulis sebelum membuat pesanan. Sarung duvet tidak termasuk isian duvet.",
+      "towelText": "Bandingkan ukuran tuala dengan kegunaan yang dirancang dan proses dobi anda. Berat dalam paun setiap dozen merujuk kepada jumlah berat dua belas helai tuala; ia bukan GSM. Minta kami mengesahkan asas berat, kuantiti, unit harga dan ukuran produk berkenaan.",
+      "fabricText": "Kapas ialah sejenis serat; polos dan berjalur menerangkan rupa fabrik. CVC ialah kategori campuran, jadi nisbah tepat kapas/poliester perlu disemak bagi setiap produk. “Soft-Tex” ialah nama dalam katalog dan tidak mengesahkan komposisi serat. Bandingkan spesifikasi yang setara menggunakan maklumat pembekal dan sampel fizikal jika tersedia.",
+      "threadText": "Kiraan benang merangkumi benang lungsin dan pakan bagi setiap inci persegi. Kaedah pengiraan dan unit hendaklah dinyatakan. Asas ukuran yang berbeza tidak boleh dibandingkan dengan sekadar menukar nombor. Minta spesifikasi asal pembekal bagi produk yang anda inginkan.",
+      "tencelText": "TENCEL™ ialah jenama serat selulosa Lenzing, termasuk Lyocell dan Modal. Nama serat sahaja tidak menentukan campuran, tenunan atau keperluan penjagaan fabrik siap. Tanyakan komposisi tepat serta maklumat sokongan produk sebelum memilih kelengkapan katil. Maklumat umum serat tidak mengesahkan produk atau pensijilan SlumbaZEN.",
+      "sizesText": "Ukur lebar, panjang dan jumlah ketebalan tilam, termasuk pelapik tambahan. Bandingkan ketiga-tiganya dengan cadar bergetah yang dipilih. Label kesesuaian dalam katalog semasa termasuk kedalaman 10 inci dan 12 inci; tiada kesesuaian 14 inci yang terpakai untuk semua produk. Sarung bantal, sarung bantal peluk dan sarung duvet memerlukan ukuran masing-masing.",
+      "width": "Lebar",
+      "length": "Panjang",
+      "depth": "Ketebalan tilam",
+      "b2bText": "Nyatakan jenis premis, bilangan bilik, kuantiti setiap kelengkapan, ukuran katil, fabrik pilihan dan destinasi penghantaran. Pilih pertanyaan sebut harga atau sampel di bawah. Ketersediaan, kuantiti minimum, syarat sampel dan tempoh penghantaran perlu disahkan sebelum sebarang persetujuan.",
+      "policyText": "Sebelum pembayaran, minta sebut harga terperinci yang mengesahkan caj penghantaran, kelayakan penghantaran percuma, anggaran tempoh penghantaran, syarat produk khas dan waranti yang berkenaan. Untuk pemulangan, minta kelayakan, tanggungjawab kos penghantaran balik serta kaedah dan tempoh bayaran balik disahkan secara bertulis. Simpan sebut harga dan hubungi kami dengan rujukan pesanan serta gambar jika produk tiba dalam keadaan rosak.",
+      "contactText": "Gunakan maklumat hubungan di bawah untuk membincangkan produk atau sebut harga. Sila sahkan lawatan dan urusan pengambilan sebelum datang.",
+      "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Bangrak, Bangkok 10500, Thailand",
+      "map": "Cari alamat ini di Google Maps",
+      "phone": "Telefon",
+      "articles": [
+        "Cara menjaga cadar anda",
+        "Kapas, tenunan dan kiraan benang",
+        "Memilih tuala untuk bilik tetamu"
+      ],
+      "care": [
+        "Mulakan dengan label penjagaan. Asingkan fabrik putih daripada fabrik berwarna dan asingkan cadar daripada barangan berzip atau bercangkuk yang boleh menyangkut fabrik. Rawat kotoran segera menggunakan kaedah yang sesuai untuk tekstil; jangan campurkan bahan kimia pembersihan.",
+        "Gunakan sukatan detergen yang sesuai dengan muatan dan keadaan air setempat. Pastikan ruang mencukupi untuk bilasan. Ikuti label bagi suhu, peluntur dan tetapan pengeringan; keperluan setiap fabrik mungkin berbeza.",
+        "Keringkan sepenuhnya sebelum dilipat dan simpan di tempat bersih serta kering. Gilirkan penggunaan linen dan periksa kelepet serta getah. Minta arahan penjagaan bagi produk yang tepat semasa membuat pertanyaan."
+      ],
+      "cotton": [
+        "Label serat dan tenunan menerangkan perkara yang berbeza. Kapas mengenal pasti serat; tenunan menerangkan cara benang bersilang. Rupa berjalur sahaja tidak mengesahkan komposisi atau kiraan benang.",
+        "Bandingkan spesifikasi pembekal menggunakan kaedah ukuran yang sama. Kiraan benang menggabungkan benang lungsin dan pakan bagi setiap inci persegi; unit yang dilaporkan serta cara benang berbilang lapis dikira perlu diketahui. Angka lebih besar sahaja bukan jaminan kualiti.",
+        "Pertimbangkan keselesaan, basuhan dan kesesuaian saiz bersama-sama. Tanyakan campuran tepat, tenunan, ukuran dan label penjagaan serta nilai sampel yang sesuai jika tersedia. Semak sarung bantal dan cadar secara berasingan semasa menyusun set."
+      ],
+      "towels": [
+        "Mulakan dengan kegunaan: mengeringkan tangan, mandi dan pertukaran bilik tetamu memerlukan ukuran serta pengendalian berbeza. Padankan tuala dengan rak simpanan, peralatan dobi dan kapasiti pengeringan anda.",
+        "Paun setiap dozen ialah kaedah menyatakan berat satu kelompok: berat tersebut meliputi dua belas helai tuala. GSM ialah jisim setiap meter persegi. Penukaran antara kedua-duanya memerlukan ukuran setiap tuala dan asas berat yang dipersetujui; jangan bandingkan angka secara langsung.",
+        "Untuk sebut harga, nyatakan ukuran, kuantiti, kegunaan dan destinasi penghantaran. Tanyakan sama ada harga adalah setiap helai atau setiap dozen dan sahkan arahan penjagaan. Uji prestasi basuhan serta pengeringan menggunakan sampel yang sesuai jika tersedia."
+      ],
+      "published": "Diterbitkan",
+      "notFound": "Halaman tidak ditemui",
+      "sendNote": "Salin dan semak butiran, kemudian telefon kami untuk membincangkan pertanyaan anda. Membuka pilihan hubungan tidak membuat pesanan."
+    },
+    "materialComparison": [
+      "Bandingkan nama bahan",
+      "Perkara yang disahkan oleh label",
+      "Nama serat; sahkan komposisi produk siap.",
+      "Kategori campuran kapas/poliester; sahkan nisbah tepat.",
+      "Nama dalam katalog; komposisi perlu disahkan secara berasingan.",
+      "Jenama yang merangkumi serat Lyocell dan Modal; sahkan serat serta campuran tertentu."
+    ],
+    "delivery": [
+      "Hantar pertanyaan anda",
+      "Nama anda",
+      "E-mel untuk balasan kami",
+      "Hantar pertanyaan",
+      "Sedang menghantar…",
+      "Pertanyaan anda telah diterima. Ini bukan pengesahan pesanan. Ketersediaan, harga dan tempoh penghantaran masih perlu disahkan.",
+      "Kami tidak dapat mengesahkan penerimaan. Butiran anda masih ada di sini; sila cuba lagi atau salin mesej dan hubungi kami.",
+      "Kami menggunakan maklumat hubungan dan keperluan yang anda berikan untuk menjawab pertanyaan ini. Mesej diproses dan disimpan melalui penyedia hos laman web kami, Netlify. Elakkan menyertakan maklumat sensitif.",
+      "Lengkapkan kuantiti di atas sebelum menghantar.",
+      "Kembali ke SlumbaZEN",
+      "Teruskan melihat produk"
+    ],
+    "photography": {
+      "short": "Ilustrasi penggayaan",
+      "detail": "Ilustrasi penggayaan bilik, bukan gambar SKU ini yang tepat. Gunakan spesifikasi yang disenaraikan semasa membuat perbandingan."
+    },
+    "shopping": {
+      "finder": "Cari kelengkapan katil anda",
+      "finderIntro": "Mulakan dengan ukuran yang anda ketahui. Bandingkan pilihan katalog, kemudian sahkan spesifikasi selebihnya sebelum membuat pesanan.",
+      "width": "Lebar nominal tilam",
+      "depth": "Ketebalan tilam + pelapik tambahan (cm)",
+      "family": "Kumpulan bahan",
+      "finish": "Rupa fabrik",
+      "any": "Mana-mana",
+      "show": "Cari pilihan",
+      "match": "Pilihan katalog",
+      "matchNote": "Pilihan ini belum disahkan muat. Panjang tilam, ukuran siap dan toleransi pengeluaran masih perlu disahkan.",
+      "noMatch": "Tiada pilihan katalog sepadan dengan pilihan ini. Laraskan pilihan anda atau sertakan ukuran dalam pertanyaan.",
+      "compare": "Bandingkan",
+      "selected": "Dipilih",
+      "remove": "Alih keluar",
+      "clear": "Kosongkan semua",
+      "compareTitle": "Perbandingan anda",
+      "compareIntro": "Bandingkan sehingga tiga produk menggunakan maklumat katalog yang sama. Spesifikasi yang tiada masih belum disahkan.",
+      "limit": "Anda boleh membandingkan sehingga tiga produk. Alih keluar satu untuk menambah produk lain.",
+      "close": "Tutup",
+      "quoteSelected": "Sediakan pertanyaan untuk produk ini",
+      "recentClear": "Kosongkan produk yang dilihat baru-baru ini",
+      "sessionNote": "Pilihan disimpan dalam tab pelayar ini sepanjang sesi. Anda boleh mengosongkannya pada bila-bila masa.",
+      "property": "Jenis premis",
+      "rooms": "Bilangan bilik",
+      "destination": "Destinasi penghantaran",
+      "timing": "Tarikh penghantaran yang diminta",
+      "dimensions": "Ukuran / spesifikasi yang diperlukan",
+      "optional": "Pilihan",
+      "hotel": "Hotel",
+      "resort": "Resort",
+      "apartment": "Apartmen servis",
+      "home": "Kediaman",
+      "other": "Lain-lain",
+      "choose": "Pilih",
+      "search": "Cari dalam katalog",
+      "searchPlaceholder": "SKU atau nama produk",
+      "clearDraft": "Kosongkan draf pertanyaan",
+      "draftNote": "Semak atau salin mesej anda, kemudian hantarkan pertanyaan menggunakan borang di bawah. Pertanyaan tidak membuat pesanan.",
+      "selection": "Produk yang dipilih",
+      "quantityError": "Masukkan nombor bulat antara 1 hingga 1,000,000.",
+      "copyError": "Fungsi salin tidak tersedia. Pilih dan salin mesej di bawah.",
+      "heroKicker": "Keselesaan dalam ketenangan",
+      "heroTitle": "Sediakan ruang untuk saat berehat.",
+      "heroIntro": "Kelengkapan katil yang dipilih teliti untuk bilik tidur anda dan ruang menyambut tetamu. Terokai butiran untuk membuat pilihan yang sesuai.",
+      "heroShop": "Terokai koleksi",
+      "heroHotel": "Untuk hotel & hospitaliti",
+      "heroAlt": "Ilustrasi bilik tidur dengan kelengkapan katil putih gading dalam cahaya pagi lembut",
+      "finderAlt": "Ilustrasi sampel kelengkapan katil berlipat dan pita pengukur",
+      "widthMatch": "Lebar dalam katalog sepadan dengan pilihan anda",
+      "depthMatch": "Kedalaman yang disenaraikan meliputi ukuran yang anda masukkan",
+      "category": "Jenis produk",
+      "viewAll": "Lihat semua padanan",
+      "confirmed": "Semak butiran",
+      "prepare": "Sediakan pertanyaan anda",
+      "emptyCompare": "Pilih produk daripada katalog untuk memulakan perbandingan.",
+      "fitNote": "Ukur lebar, panjang dan ketebalan termasuk pelapik tambahan. Nama saiz katil mengikut rantau sahaja tidak mengesahkan kesesuaian.",
+      "finderLength": "Panjang tilam (cm)",
+      "finderLengthNote": "Panjang ini disertakan dalam pertanyaan anda. Sahkan panjang cadar sebenar sebelum memesan mana-mana pilihan.",
+      "comparisonScroll": "Tatal ke sisi untuk melihat produk lain."
+    },
+    "spec": {
+      "specs": "Spesifikasi produk",
+      "recommendation": "Nota untuk produk ini",
+      "width": "Lebar",
+      "length": "Panjang",
+      "nominal": "Lebar nominal tilam",
+      "fit": "Ketebalan tilam yang dinyatakan",
+      "size": "Ukuran yang disenaraikan dalam katalog",
+      "thread": "Kiraan benang",
+      "threadPending": "Minta kiraan benang setiap inci persegi dan kaedah pengiraan pembekal sebelum membuat pesanan.",
+      "weight": "Berat yang disenaraikan",
+      "weightPending": "Sahkan sama ada berat ini adalah setiap dozen (12 helai tuala) atau unit lain sebelum membuat pesanan. Ia bukan GSM.",
+      "confirm": "Sila sahkan",
+      "inch": "inci",
+      "cm": "cm",
+      "lb": "lb",
+      "care": "Keperluan penjagaan",
+      "careText": "Ikuti label penjagaan produk berkenaan untuk proses basuhan, suhu dan kaedah pengeringan. Semak kesesuaian sebelum menggunakannya dalam sistem dobi hotel.",
+      "contents": "Kandungan dan kuantiti jualan",
+      "pack": "Halaman ini menerangkan jenis produk. Sahkan kuantiti pek jualan dan setiap kelengkapan yang disertakan dalam sebut harga.",
+      "questions": "Soalan sebelum memilih",
+      "qSize": "Apakah saiz produk ini?",
+      "qCount": "Adakah asas kiraan benang atau berat tuala telah disahkan?",
+      "qSet": "Apakah yang disertakan dan bagaimana saya membuat pesanan?",
+      "pillow": "Semak jenis penutup dan ukuran bantal sebelum memilih.",
+      "bolster": "Sahkan sama ada ukuran merujuk kepada fabrik rata atau lilitan; jangan anggap sebagai diameter.",
+      "related": "Bandingkan produk berkaitan",
+      "viewImage": "Besarkan gambar",
+      "close": "Tutup gambar",
+      "guide": "Dalam halaman ini",
+      "top": "Kembali ke atas",
+      "recent": "Dilihat baru-baru ini"
+    },
+    "catalogue": {
+      "price": "Harga katalog",
+      "salesUnit": "Unit jualan",
+      "salesPending": "Sahkan sama ada harga adalah setiap helai, pek atau dozen.",
+      "note": "Butiran untuk disahkan",
+      "pillowNote": "Katalog menyenaraikan 20 × 30 × 6 inci. Sahkan maksud ukuran 6 inci sebelum memadankan bantal.",
+      "fittedNote": "Saiz nominal merujuk kepada lebar tilam. Ukur panjang dan jumlah ketebalan tilam termasuk pelapik tambahan, kemudian sahkan ukuran cadar siap.",
+      "countBasis": "Kiraan diambil daripada katalog, dengan unit pelaporan setiap inci persegi yang telah disahkan oleh pemilik. Tanyakan kaedah pengiraan pembekal semasa membandingkan produk."
+    },
+    "productLabels": {
+      "Fitted Sheet": "Cadar bergetah",
+      "Flat Sheet": "Cadar rata",
+      "Duvet Cover": "Sarung duvet",
+      "Pillow Case": "Sarung bantal",
+      "Bolster Case": "Sarung bantal peluk",
+      "Bedding Set": "Set kelengkapan katil",
+      "Towel": "Tuala",
+      "Soft-Tex": "Soft-Tex",
+      "Cotton": "Kapas",
+      "Cotton towel": "Tuala kapas",
+      "CVC blend": "Campuran CVC",
+      "Plain": "Polos",
+      "Striped": "Berjalur",
+      "White": "Putih",
+      "Standard Pillowcase": "Sarung bantal standard",
+      "3.5 ft (10\" depth)": "3.5 kaki (kedalaman 10 inci)",
+      "5 ft (10\" depth)": "5 kaki (kedalaman 10 inci)",
+      "6 ft (12\" depth)": "6 kaki (kedalaman 12 inci)"
+    },
+    "productUnits": {
+      "for": "untuk",
+      "ft": "kaki",
+      "inch": "inci",
+      "depth": "kedalaman"
+    },
+    "productTemplates": {
+      "description": "{{type}} {{size}}, {{pattern}}, daripada kumpulan bahan {{material}}. Rujukan {{sku}}.",
+      "meta": "{{type}} {{size}} · {{material}} · {{pattern}}. Lihat spesifikasi dan minta sebut harga untuk {{sku}}.",
+      "reference": "Sertakan rujukan {{sku}} dalam pertanyaan anda.",
+      "tips": {
+        "fittedSheet": "Ukur lebar, panjang dan jumlah ketebalan tilam termasuk pelapik tambahan. Minta kami mengesahkan kesesuaian.",
+        "flatSheet": "Bandingkan ukuran fabrik dengan tilam anda dan ambil kira lebihan untuk menyelit cadar di bawah tilam.",
+        "duvetCover": "Padankan dengan isian duvet sebenar dan tanyakan jenis penutup. Isian tidak disertakan.",
+        "pillowCase": "Semak ukuran bantal dan tanyakan maksud ukuran ketiga dalam katalog.",
+        "bolsterCase": "Sahkan sama ada ukuran merujuk kepada ukuran rata atau lilitan; jangan anggap sebagai diameter.",
+        "towel": "Sahkan berat setiap dozen dan unit jualan. Lb setiap dozen bukan GSM."
+      }
+    },
+    "ui": {
+      "routeLoading": "Sedang memuatkan halaman…",
+      "routeError": "Halaman ini tidak dapat dimuatkan. Sila cuba lagi.",
+      "retry": "Cuba lagi",
+      "toolsError": "Alat halaman tidak dapat dimuatkan. Sila muat semula halaman ini.",
+      "pagination": "Penomboran halaman hasil carian",
+      "footer": [
+        "Tempat perhubungan di Bangkok · Jewelry Trade Center",
+        "Buka di Google Maps",
+        "Hubungi melalui WhatsApp"
+      ],
+      "attributes": [
+        "Tenunan dan rupa fabrik",
+        "Polos dan berjalur menerangkan kemasan yang kelihatan; ia tidak mengesahkan tenunan percale atau sateen. Tanyakan pembinaan produk khusus ini.",
+        "Bandingkan ciri-ciri"
+      ],
+      "originalGallery": [
+        "Terokai galeri gambar asal",
+        "Gambar rujukan dikekalkan daripada laman web asal. Sahkan produk dan kemasan sebenar sebelum membuat pesanan."
+      ],
+      "heroCaption": "Suasana sebagai ilustrasi",
+      "contact": {
+        "eyebrow": "Keselesaan bermula dengan perbualan",
+        "heroAlt": "Cahaya siang hangat pada katil putih gading dan sampel fabrik di atas meja kayu",
+        "detailAlt": "Kelengkapan katil berlipat dan pita pengukur di atas meja kayu",
+        "detailTitle": "Mari bincangkan saiz, fabrik dan kegunaan harian",
+        "detailText": "Kongsikan ukuran tilam, kuantiti dan kegunaan yang dirancang atau kod produk yang anda pertimbangkan supaya kami dapat membantu menyemak butiran dan menyediakan sebut harga yang sesuai.",
+        "caption": "Suasana sebagai ilustrasi"
+      },
+      "hospitality": {
+        "title": "Pilihan untuk ruang hospitaliti",
+        "intro": "Gambar editorial untuk membantu membayangkan pilihan kelengkapan katil dan linen bilik mandi dalam ruang penginapan tetamu. Ini ialah suasana ilustrasi, bukan projek hotel yang dinamakan atau gambar SKU produk tertentu.",
+        "items": [
+          {
+            "title": "Bilik tetamu sedia menyambut ketibaan",
+            "alt": "Bilik tetamu hotel yang nyaman dengan katil putih yang dikemas dan cahaya semula jadi dari tingkap",
+            "description": "Pertimbangkan padanan tekstur, warna dan skala tekstil dalam bilik."
+          },
+          {
+            "title": "Menyediakan katil",
+            "alt": "Tangan petugas bilik menyelit cadar rata putih di bawah tilam",
+            "description": "Pilih linen dengan mengambil kira ukuran katil dan rutin sebenar mengemas katil anda."
+          },
+          {
+            "title": "Penggunaan linen bilik mandi",
+            "alt": "Tuala putih berlipat di atas meja solek batu dalam bilik mandi hotel",
+            "description": "Padankan ukuran dan kuantiti dengan penggunaan tetamu serta kitaran dobi."
+          }
+        ]
+      }
+    }
+  }
+}

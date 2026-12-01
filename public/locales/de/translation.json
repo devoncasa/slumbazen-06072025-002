@@ -1,0 +1,1405 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "bedding": "Bettwäsche & mehr",
+    "towels": "Hotelhandtücher",
+    "learn": "Fachinformationen",
+    "shopItems": {
+      "collections": "Kollektionen im Überblick",
+      "gallery": "Zum Shop",
+      "whiteSheets": "Weiße Bettlaken",
+      "premiumColors": "Edle Farben",
+      "beddingSets": "Komplette Bettwäsche-Sets"
+    },
+    "learnItems": {
+      "materials": "Stoffkunde",
+      "whatIsTencel": "Was ist Tencel™?",
+      "sizes": "Verfügbare Größen",
+      "blog": "Ratgeber"
+    },
+    "hotelB2B": "Für Hotels & Geschäftspartner (B2B)",
+    "shippingWarranty": "Versand & Gewährleistung",
+    "contact": "Kontakt",
+    "openMenu": "Hauptmenü öffnen",
+    "closeMenu": "Menü schließen",
+    "mainNavigation": "Hauptnavigation",
+    "mobileNavigation": "Menü",
+    "languageSwitcher": "Sprache wechseln",
+    "blog": "Das Wäschejournal",
+    "collections": "Kollektionen",
+    "languageError": "Die Sprache konnte nicht geladen werden. Versuchen Sie es erneut oder öffnen Sie den Link in einem neuen Tab."
+  },
+  "footer": {
+    "companyName": "Slumba ZEN",
+    "companyNameRich": "Slumba ZEN",
+    "contactUs": "Kontakt",
+    "allRightsReserved": "Alle Rechte vorbehalten",
+    "sitemapLinks": {
+      "collections": "Kollektionen",
+      "materials": "Materialien",
+      "hotels": "Für Hotels & Geschäftskunden",
+      "gallery": "Galerie",
+      "delivery": "Versand & Gewährleistung",
+      "contact": "Kontakt"
+    },
+    "exploreTitle": "Entdecken",
+    "aboutUsSnippet": "Sorgfältig ausgewählte Textilien für erholsame Schlafzimmer und einladende Gästezimmer. Entdecken Sie den Katalog und fragen Sie nach den Details, die Ihnen wichtig sind.",
+    "followOnFacebook": "Folgen Sie uns auf Facebook",
+    "followOnInstagram": "Folgen Sie uns auf Instagram",
+    "followOnTikTok": "Folgen Sie uns auf TikTok",
+    "followOnYouTube": "Folgen Sie uns auf YouTube",
+    "followOnTwitter": "Folgen Sie uns auf Twitter",
+    "followOnLinkedIn": "Folgen Sie uns auf LinkedIn",
+    "followOnPinterest": "Folgen Sie uns auf Pinterest"
+  },
+  "galleryPage": {
+    "title": "Produktgalerie",
+    "description": "Entdecken Sie Stoffstrukturen, Farben und Gestaltungsideen für Bettwäsche. Vergleichen Sie anschließend die Maße und Details der Katalogartikel, die Sie interessieren.",
+    "filterTitle": "Nach Ihren Wünschen filtern",
+    "filterProductType": "Produktart:",
+    "filterFabric": "Stoffart:",
+    "filterSize": "Größe:",
+    "filterTC": "Fadendichte:",
+    "filterPrice": "Preisspanne (THB):",
+    "productTypes": {
+      "all": "Alle Produktarten",
+      "fittedSheet": "Spannbettlaken",
+      "flatSheet": "Bettlaken",
+      "duvetCover": "Bettbezug",
+      "pillowCase": "Kissenbezug",
+      "bolsterCase": "Nackenrollenbezug",
+      "beddingSet": "Bettwäsche-Set",
+      "towel": "Handtuch",
+      "title": "Produktart"
+    },
+    "fabricTypes": {
+      "all": "Alle Stoffe",
+      "softTex": "Soft-Tex",
+      "cotton100": "100 % Baumwolle",
+      "cottonAntiDust": "Baumwolle",
+      "cvc50": "CVC 50/50",
+      "cvc60": "CVC 60/40",
+      "cottonTowel": "Baumwollhandtuch",
+      "title": "Material"
+    },
+    "sizes": {
+      "all": "Alle Größen",
+      "s35_10": "3,5 ft (Matratzenhöhe 10 Zoll)",
+      "q50_10": "5 ft (Matratzenhöhe 10 Zoll)",
+      "k60_12": "6 ft (Matratzenhöhe 12 Zoll)",
+      "flat_s35": "72 × 110 Zoll (für 3,5 ft)",
+      "flat_q50": "90 × 110 Zoll (für 5 ft)",
+      "flat_k60": "110 × 110 Zoll (für 6 ft)",
+      "duvet_s35": "70 × 90 Zoll (für 3,5 ft)",
+      "duvet_q50": "90 × 90 Zoll (für 5 ft)",
+      "duvet_k60": "100 × 90 Zoll (für 6 ft)",
+      "pillow_std": "Standard-Kissenbezug",
+      "bolster_14x44": "14″ x 44″",
+      "bolster_27x40": "27″ x 40″",
+      "towel_std": "27\" x 54\"",
+      "towel_large": "30\" x 60\"",
+      "title": "Größe"
+    },
+    "tcRanges": {
+      "all": "Alle Fadendichten",
+      "low": "400",
+      "medium": "500",
+      "high": "600+",
+      "title": "Fadendichte"
+    },
+    "resultsInfoPaginated": "{{count}} von {{total}} Artikeln (Seite {{currentPage}} von {{totalPages}})",
+    "noResults": {
+      "title": "Keine passenden Artikel",
+      "description": "Versuchen Sie es mit anderen Filtern.",
+      "button": "Filter zurücksetzen"
+    },
+    "noProductsFound": "Keine Produkte gefunden",
+    "noProductsSuggestion": "Passen Sie Ihre Suchfilter an.",
+    "clearFilters": "Filter löschen",
+    "prevPage": "Zurück",
+    "nextPage": "Weiter",
+    "paginationLabel": "Seitenauswahl der Suchergebnisse",
+    "paginationNav": "Seite {{currentPage}} von {{totalPages}}",
+    "filtersTitle": "Filter",
+    "resetFilters": "Filter zurücksetzen",
+    "resultsFound": "{{count}} Artikel",
+    "priceRange": {
+      "title": "Preis"
+    }
+  },
+  "beddingSetCard": {
+    "specFabric": "Stoff",
+    "specTC": "Fadendichte",
+    "specWeight": "Gewicht",
+    "specSize": "Größe",
+    "productType": "Art",
+    "specPattern": "Muster",
+    "contactToOrder": "Zur Bestellung Kontakt aufnehmen",
+    "showMore": "Mehr erfahren",
+    "showLess": "Weniger anzeigen"
+  },
+  "product": {
+    "tcUnitFormat": "{{count}} Fäden pro Quadratzoll",
+    "weightUnitFormat": "{{count}} lb pro Dutzend",
+    "per_dozen": "Dutzend"
+  },
+  "deliveryWarrantyPage": {
+    "mainTitle": "Versand- und Gewährleistungsbedingungen",
+    "shippingPolicyTitle": "📦 Versandbedingungen",
+    "domesticShippingTitle": "🚚 Versand innerhalb Thailands",
+    "domesticTimeTitle": "Lieferzeit",
+    "domesticTimeDesc": "Lassen Sie sich die voraussichtliche Lieferzeit für die Artikel, Mengen und den Zielort im Angebot bestätigen.",
+    "domesticServicesTitle": "Versanddienste",
+    "domesticServicesDesc": "Klären Sie vor der Bestellung den Versanddienstleister und die verfügbaren Zahlungsarten.",
+    "domesticFreeShippingTitle": "Kostenloser Versand",
+    "domesticFreeShippingDesc": "Erfragen Sie vor der Zahlung die Versandkosten und ob Ihre Bestellung für einen kostenlosen Versand infrage kommt.",
+    "domesticPackagingTitle": "Verpackung",
+    "domesticPackagingDesc": "Lassen Sie sich eine für Artikel und Zielort geeignete Verpackung bestätigen. Die redaktionellen Bilder zeigen keine tatsächliche Verkaufsverpackung.",
+    "internationalShippingTitle": "✈️ Internationaler Versand",
+    "internationalCountriesTitle": "Lieferländer",
+    "internationalCountriesDesc": "Geben Sie Land, Stadt und Postleitzahl an, damit die Liefermöglichkeiten und Einschränkungen geprüft werden können.",
+    "internationalCompaniesTitle": "Versandunternehmen",
+    "internationalCompaniesDesc": "Lassen Sie Versanddienstleister, Sendungsverfolgung und Zuständigkeit für die Einfuhrformalitäten im Angebot festhalten.",
+    "internationalCostTitle": "Versandkosten",
+    "internationalCostDesc": "Fordern Sie vor der Zahlung eine Aufschlüsselung der Gesamtkosten für Waren, Versand, Steuern und weitere anfallende Gebühren an.",
+    "internationalDocsTitle": "Versanddokumente",
+    "internationalDocsDesc": "Nennen Sie die benötigten Dokumente und Angaben zum Importeur, damit die verfügbaren Unterlagen bestätigt werden können.",
+    "warrantyPolicyTitle": "✅ Gewährleistung und Rückgabe",
+    "returnExchangePolicyTitle": "Umtausch- und Rückgabebedingungen",
+    "returnPeriodTitle": "Frist für Umtausch- oder Rückgabeanfragen",
+    "returnPeriodDesc": "Lassen Sie sich die für Ihre Bestellung geltende Meldefrist im Angebot oder in den schriftlichen Bedingungen bestätigen.",
+    "returnConditionsTitle": "Voraussetzungen für Umtausch und Rückgabe",
+    "returnCondition1": "Dokumentieren Sie den Zustand des Artikels bei Erhalt.",
+    "returnCondition2": "Fragen Sie vor dem Waschen oder Benutzen nach, solange der Sachverhalt geprüft wird.",
+    "returnCondition3": "Bewahren Sie Verpackung, Etiketten und Bestellangaben für die Prüfung auf.",
+    "returnReasonTitle": "Hinweis",
+    "returnReasonDesc": "Melden Sie das Problem mit Bestellreferenz und Fotos, damit die geltenden Bedingungen geprüft werden können.",
+    "returnProcessTitle": "Ablauf von Umtausch und Rückgabe",
+    "returnProcessStep1": "Kontaktieren Sie unser Team, beschreiben Sie das Problem und fügen Sie aussagekräftige Produktfotos bei.",
+    "returnProcessStep2": "Warten Sie die Prüfung durch unser Team und die Mitteilung des Ergebnisses ab.",
+    "returnProcessStep3": "Lassen Sie Prüfergebnis, Zuständigkeit für den Rückversand sowie Art und Zeitpunkt einer Erstattung schriftlich bestätigen.",
+    "careInstructionsTitle": "🧼 Pflegehinweise",
+    "careWashTitle": "Waschen",
+    "careWashDesc": "Verwenden Sie das Waschprogramm und die Temperatur, die auf dem Pflegeetikett angegeben sind.",
+    "careBleachTitle": "Bleichen",
+    "careBleachDesc": "Verwenden Sie Bleichmittel nur, wenn das Pflegeetikett es erlaubt. Mischen Sie keine Chemikalien auf eigene Faust.",
+    "careDryTitle": "Trocknen",
+    "careDryDesc": "Trocknen Sie die Textilien entsprechend dem Pflegeetikett und lagern Sie sie nicht feucht.",
+    "careIronTitle": "Bügeln",
+    "careIronDesc": "Beachten Sie das Bügelsymbol und die für die Materialzusammensetzung geeignete Temperatur.",
+    "moreQuestionsTitle": "📲 Weitere Fragen?",
+    "moreQuestionsDesc": "Besprechen Sie Ihre Bestellung telefonisch unter +66 81 851 9922.",
+    "commitmentText": "🌟 Wir möchten mit sorgfältig ausgewählten Produkten und hilfreichem Service nach dem Kauf zu erholsamem Schlaf beitragen."
+  },
+  "contactPage": {
+    "mainTitle": "Slumba ZEN kontaktieren",
+    "subtitle": "Wir freuen uns auf Ihre Nachricht. Ob Produktfrage, Angebot für Geschäftskunden oder Besuch unseres Showrooms – unser Team hilft Ihnen gerne weiter.",
+    "detailsTitle": "Kontaktdaten und Standort",
+    "legalNameEntity": "Slumba ZEN",
+    "addressLabel": "Adresse",
+    "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Silom District, Bangrak, Bangkok 10500 THAILAND",
+    "structuredAddress": {
+      "streetAddress": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road",
+      "addressLocality": "Bangrak",
+      "addressRegion": "Bangkok",
+      "postalCode": "10500",
+      "addressCountry": "TH"
+    },
+    "phoneWhatsAppLabel": "Telefon / WhatsApp",
+    "phone1": "+66 81 851 9922",
+    "lineLabel": "LINE-ID",
+    "lineId": "kris.bkk",
+    "emailLabel": "E-Mail",
+    "emailValue": "info@slumbazen.com",
+    "hoursLabel": "Geschäftszeiten",
+    "hoursValue": "Montag–Samstag: 8:00–21:00 Uhr; Sonntag: 9:00–18:00 Uhr",
+    "mapTitle": "Hier finden Sie uns",
+    "mapAriaLabel": "Unseren Standort auf Google Maps ansehen",
+    "callLabel": "Anrufen"
+  },
+  "homePage": {
+    "missionQuote": "Bettwäsche und Handtücher für Zuhause und Gastgewerbe",
+    "missionExplanation": "Entdecken Sie Spannbettlaken, Kissenbezüge, Bettbezüge und Handtücher nach Größe und Spezifikation. Vergleichen Sie Katalogartikel und senden Sie SlumbaZEN Ihre Angaben für ein Angebot.",
+    "hero": {
+      "title": "Durchdachte Bettwäsche für einen erholsamen Aufenthalt",
+      "subtitle": "Sorgfältig ausgewählte Textilien für erholsame Schlafzimmer und einladende Gästezimmer. Entdecken Sie den Katalog und fragen Sie nach den Details, die Ihnen wichtig sind.",
+      "ctaButton": "Alle Kollektionen entdecken"
+    },
+    "visualShowcase": {
+      "alt1": "Weiße Bettwäsche, ordentlich auf einem Bett arrangiert",
+      "alt2": "Graue Bettwäsche in einem modernen Schlafzimmer",
+      "alt3": "Nahaufnahme beigefarbener Bettlaken mit sichtbarer Stoffstruktur",
+      "alt4": "Modernes Schlafzimmer mit blauer Bettwäsche im Hotelstil",
+      "alt5": "Elegant gestaltetes Bett mit einer weichen, gemütlichen Tagesdecke",
+      "alt6": "Minimalistisches Schlafzimmer mit weißer und grauer Bettwäsche",
+      "alt7": "Nahaufnahme eines gemütlichen Bettes mit mehreren Textillagen",
+      "alt8": "Dekorative weiße Bettwäsche in einem hellen, luftigen Raum",
+      "alt9": "Nahaufnahme einer feinen Stoffstruktur im Hotelstil",
+      "alt10": "Stilvoll arrangiertes Bett mit verschiedenen weichen Kissen"
+    },
+    "brandStory": {
+      "mainTitle": "Die Kunst der Erholung … bei Ihnen zu Hause",
+      "intro_p1": "Slumba ZEN entstand aus einer einfachen Überzeugung: Erholsamer Schlaf gehört zu einem ausgeglichenen Leben. Wir verbinden „Slumber“, das englische Wort für Schlummer, mit „Zen“ – als Inspiration für einen ruhigen Rückzugsort im eigenen Schlafzimmer.",
+      "intro_p2": "Beginnen Sie mit der gewünschten Größe und Ausführung. Entdecken Sie weiße Bettlaken in uni oder gestreift, Einzelteile und Handtücher und senden Sie uns Ihre konkrete Anfrage.",
+      "quality_title": "Qualität beginnt bei jeder Faser",
+      "quality_intro": "Baumwolle bezeichnet eine Faser; uni und gestreift beschreiben das Erscheinungsbild eines Stoffes. CVC ist eine Kategorie von Mischgeweben. Der genaue Baumwoll- und Polyesteranteil muss daher für jeden Artikel geprüft werden. „Soft-Tex“ ist eine Katalogbezeichnung und gibt keinen Aufschluss über die Faserzusammensetzung. Vergleichen Sie gleichartige Produkte anhand der Lieferantenspezifikation und, sofern verfügbar, eines Stoffmusters.",
+      "quality_point1": "Vergleichen Sie Haptik und Atmungsaktivität anhand eines Stoffmusters.",
+      "quality_point2": "Stimmen Sie die Pflege auf den Stoff und seinen Einsatz ab.",
+      "quality_point3": "Prüfen Sie vor der Bestellung Maße, Nähte und Artikeldetails."
+    },
+    "whyUs": {
+      "mainTitle": "★ Warum Slumba ZEN?",
+      "subTitle": "Sorgfältig ausgewählte Textilien für erholsame Schlafzimmer und einladende Gästezimmer. Entdecken Sie den Katalog und fragen Sie nach den Details, die Ihnen wichtig sind.",
+      "item1": {
+        "title": "1. Baumwolle verstehen",
+        "description": "Baumwolle bezeichnet eine Faser; uni und gestreift beschreiben das Erscheinungsbild eines Stoffes. CVC ist eine Kategorie von Mischgeweben. Der genaue Baumwoll- und Polyesteranteil muss daher für jeden Artikel geprüft werden. „Soft-Tex“ ist eine Katalogbezeichnung und gibt keinen Aufschluss über die Faserzusammensetzung. Vergleichen Sie gleichartige Produkte anhand der Lieferantenspezifikation und, sofern verfügbar, eines Stoffmusters.",
+        "linkText": "Mehr über Baumwolle erfahren",
+        "image": {
+          "title": "Baumwollbettwäsche im Hotelzimmer",
+          "alt": "Weiße Hotelbettwäsche mit matter, baumwollähnlicher Oberfläche, schräg vom Fußende aus gesehen",
+          "description": "Illustrative Hotelzimmerszene mit feiner, matter Bettwäsche, natürlichen Falten und einer eingeschlagenen Bettecke. Lassen Sie sich Faserzusammensetzung und Verarbeitung für das jeweilige Produkt bestätigen."
+        }
+      },
+      "item2": {
+        "title": "2. Tencel™ Lyocell: Weichheit aus moderner Fasertechnologie",
+        "description": "TENCEL™ ist die Marke von Lenzing für Cellulosefasern, darunter Lyocell und Modal. Der Fasername allein sagt nichts über die Mischung, Bindung oder Pflegeanforderungen eines fertigen Stoffes aus. Fragen Sie vor der Auswahl Ihrer Bettwäsche nach der genauen Zusammensetzung und den zugehörigen Produktinformationen. Allgemeine Faserinformationen bestätigen weder die Zusammensetzung noch eine Zertifizierung eines SlumbaZEN-Produkts.",
+        "linkText": "Was ist Tencel™?",
+        "image": {
+          "title": "Fließender Stofffall im Lyocell-Stil im Hotelzimmer",
+          "alt": "Hell bezogenes Hotelbett mit weich fallender Bettwäsche neben einem hellen Fenster",
+          "description": "Illustrative Hotelzimmerszene für den Lyocell-Ratgeber. Der weiche Stofffall belegt weder einen TENCEL™-Faseranteil noch eine Produktzertifizierung."
+        }
+      },
+      "item3": {
+        "title": "3. Soft-Tex und CVC vergleichen",
+        "description": "Baumwolle bezeichnet eine Faser; uni und gestreift beschreiben das Erscheinungsbild eines Stoffes. CVC ist eine Kategorie von Mischgeweben. Der genaue Baumwoll- und Polyesteranteil muss daher für jeden Artikel geprüft werden. „Soft-Tex“ ist eine Katalogbezeichnung und gibt keinen Aufschluss über die Faserzusammensetzung. Vergleichen Sie gleichartige Produkte anhand der Lieferantenspezifikation und, sofern verfügbar, eines Stoffmusters.",
+        "linkText": "Soft-Tex und CVC entdecken",
+        "image": {
+          "title": "Hotelstoffe in uni und gestreift",
+          "alt": "Gefaltetes weißes Bettlaken in uni auf fein gestreifter Bettwäsche in einem warm beleuchteten Hotelzimmer",
+          "description": "Illustrative Hotelzimmerszene zum Vergleich der Stoffvarianten im Katalog. Das Aussehen allein belegt weder die Zusammensetzung von Soft-Tex noch die einer CVC-Mischung."
+        }
+      },
+      "item4": {
+        "title": "4. Nachvollziehbare Qualität und verlässliche Informationen",
+        "description": "Die Fadendichte ergibt sich aus der Anzahl der Kett- und Schussfäden auf einer festgelegten Messstrecke. Zählmethode und Einheit sollten angegeben sein. Unterschiedliche Messgrundlagen lassen sich nicht durch bloßes Ändern einer Zahl vergleichen. Fragen Sie nach der ursprünglichen Lieferantenspezifikation für den gewünschten Artikel.",
+        "linkText": "Stoffqualität verstehen",
+        "image": {
+          "title": "Details der Hotelbettwäsche prüfen",
+          "alt": "Hotelmitarbeiterin prüft neben dem Bett Saum und Nähte eines weißen Kissenbezugs",
+          "description": "Illustrative Hotelzimmerszene zur praktischen Prüfung von Nähten und Verarbeitung. Vergleichen Sie die Stoffqualität anhand der Produktspezifikation und der Zählmethode des Lieferanten."
+        }
+      },
+      "ctaButton": "Alle Stoffinformationen ansehen",
+      "imageCaption": "Illustrative Hotelszene"
+    },
+    "problems": {
+      "mainTitle": "Komfort und Alltagstauglichkeit gemeinsam betrachten",
+      "item1": {
+        "problem": "Raue Stoffe, die sich unangenehm anfühlen",
+        "solution": "Prüfen Sie ein Stoffmuster und die Zusammensetzung des gewünschten Artikels."
+      },
+      "item2": {
+        "problem": "Warme, stickige Nächte mit starkem Schwitzen",
+        "solution": "Betrachten Sie Faserart, Bindung, Stoffgewicht und Raumklima gemeinsam."
+      },
+      "item3": {
+        "problem": "Bettlaken, die verrutschen",
+        "solution": "Messen Sie Breite, Länge und Gesamthöhe der Matratze einschließlich eines vorhandenen Toppers. Vergleichen Sie alle drei Maße mit dem jeweiligen Spannbettlaken. Die aktuellen Katalogangaben nennen Matratzenhöhen von 10 und 12 Zoll; eine allgemeine Passform für 14 Zoll gibt es nicht. Kissenbezüge, Nackenrollenbezüge und Bettbezüge müssen gesondert ausgemessen werden."
+      },
+      "item4": {
+        "problem": "Farben, die schnell verblassen",
+        "solution": "Prüfen Sie vor der Bestellung die tatsächlich verfügbaren Farben und das Pflegeetikett."
+      }
+    },
+    "discoverWorld": {
+      "mainTitle": "Entdecken Sie die Welt von Slumba ZEN",
+      "item1": {
+        "title": "Unsere Stoffarten",
+        "description": "Erfahren Sie mehr über Baumwolle, Tencel™ und weitere Stoffe.",
+        "buttonText": "Stoffinformationen ansehen"
+      },
+      "item2": {
+        "title": "Galerie zur Inspiration",
+        "description": "Entdecken Sie Bettwäschebilder und Katalogdetails.",
+        "buttonText": "Galerie ansehen"
+      },
+      "item3": {
+        "title": "Für Geschäftskunden",
+        "description": "Bettwäsche für die Anforderungen von Hotels und Geschäftspartnern.",
+        "buttonText": "B2B-Anfragen ansehen"
+      },
+      "item4": {
+        "title": "Kontakt",
+        "description": "Nennen Sie uns Ihre Anforderungen und die Artikelreferenzen Ihrer engeren Auswahl.",
+        "buttonText": "Anfrage stellen"
+      }
+    },
+    "consultation": {
+      "title": "Besprechen Sie Ihren Bedarf an Bettwäsche",
+      "description": "Beschreiben Sie Ihren Betrieb und nennen Sie Zimmerzahl, Stückzahlen, Bettmaße, gewünschten Stoff und Lieferort. Wählen Sie unten eine Angebots- oder Musteranfrage. Verfügbarkeit, Mindestmengen, Musterbedingungen und Liefertermin müssen vor einer verbindlichen Zusage bestätigt werden.",
+      "ctaButton1": "Angebot anfragen",
+      "ctaButton2": "Produkte ansehen"
+    }
+  },
+  "collectionsPage": {
+    "mainTitle": "Nach Produktkategorie auswählen",
+    "mainDescription": "Entdecken Sie weiße Bettwäsche, Einzelteile, die Zusammenstellung von Sets und Badtextilien. Wählen Sie eine Kategorie, um Details und Anfragemöglichkeiten zu sehen.",
+    "categoryWhite": {
+      "title": "Weiße Bettlaken",
+      "description": "Zeitlose Eleganz für eine helle, gepflegte und behagliche Atmosphäre.",
+      "buttonText": "Weiße Bettlaken ansehen"
+    },
+    "categoryColors": {
+      "title": "Farben anfragen",
+      "description": "Der aktuelle Katalog führt weiße Produkte. Nennen Sie uns Ihre gewünschte Farbe, Größe und Menge, damit wir eine passende Möglichkeit prüfen können. Mit der Anfrage wird weder die Lagerverfügbarkeit noch eine Farbanfertigung bestätigt.",
+      "buttonText": "Anfrage vorbereiten"
+    },
+    "categorySets": {
+      "title": "Komplette Bettwäsche-Sets",
+      "description": "Wählen Sie die benötigten Teile einzeln aus: Spannbettlaken, Kissenbezüge und bei Bedarf einen separaten Bettbezug. Lassen Sie sich vor der Bestellung alle enthaltenen Teile, ihre Größen und den Gesamtpreis schriftlich bestätigen. Ein Bettbezug enthält keine Bettdecke.",
+      "buttonText": "Details ansehen"
+    },
+    "cta": {
+      "title": "Noch unsicher? Erfahren Sie mehr über unsere Stoffe",
+      "description": "Vergleichen Sie die Eigenschaften der einzelnen Stoffe für eine fundierte Entscheidung.",
+      "button": "Zum Stoffratgeber"
+    }
+  },
+  "materialsPage": {
+    "mainTitle": "Stoffratgeber für Bettwäsche",
+    "mainDescription": "Unterscheiden Sie Faserart, Erscheinungsbild und Fadendichte. Erfahren Sie mehr über Baumwolle, CVC und die Katalogbezeichnung Soft-Tex sowie die Angaben, die Sie vor der Auswahl erfragen sollten.",
+    "qualityVsPrice": {
+      "title": "Stoffe anhand klarer Spezifikationen vergleichen",
+      "p1": "Baumwolle bezeichnet eine Faser; uni und gestreift beschreiben das Erscheinungsbild eines Stoffes. CVC ist eine Kategorie von Mischgeweben. Der genaue Baumwoll- und Polyesteranteil muss daher für jeden Artikel geprüft werden. „Soft-Tex“ ist eine Katalogbezeichnung und gibt keinen Aufschluss über die Faserzusammensetzung. Vergleichen Sie gleichartige Produkte anhand der Lieferantenspezifikation und, sofern verfügbar, eines Stoffmusters.",
+      "p2": "Die Fadendichte ergibt sich aus der Anzahl der Kett- und Schussfäden auf einer festgelegten Messstrecke. Zählmethode und Einheit sollten angegeben sein. Unterschiedliche Messgrundlagen lassen sich nicht durch bloßes Ändern einer Zahl vergleichen. Fragen Sie nach der ursprünglichen Lieferantenspezifikation für den gewünschten Artikel.",
+      "p3": "Fadendichten mit unterschiedlichen Einheiten oder Zählmethoden sollten nicht direkt verglichen werden. Fragen Sie nach der ursprünglichen Lieferantenspezifikation, bevor Sie Schlüsse ziehen.",
+      "p4": "Zertifizierungen müssen durch Unterlagen zum jeweiligen Artikel belegt sein. Allgemeine Faserinformationen sind keine Zertifizierung eines SlumbaZEN-Produkts.",
+      "p5": "Messen Sie Breite, Länge und Gesamthöhe der Matratze einschließlich eines vorhandenen Toppers. Vergleichen Sie alle drei Maße mit dem jeweiligen Spannbettlaken. Die aktuellen Katalogangaben nennen Matratzenhöhen von 10 und 12 Zoll; eine allgemeine Passform für 14 Zoll gibt es nicht. Kissenbezüge, Nackenrollenbezüge und Bettbezüge müssen gesondert ausgemessen werden.",
+      "p6": "Vergleichen Sie den Preis zusammen mit Nutzung, Wäschepflege und Ersatzbedarf über die Zeit."
+    },
+    "cotton": {
+      "title": "Baumwolle – den Stoff verstehen",
+      "intro": "Baumwolle ist eine Naturfaser. Die Eigenschaften des fertigen Stoffes hängen von Faserqualität, Garn, Bindung und Ausrüstung ab. Lassen Sie sich Zusammensetzung und Konstruktion jedes Artikels bestätigen.",
+      "advantagesTitle": "Worauf Sie bei der Auswahl von Baumwolle achten sollten",
+      "advantage1": "Vergleichen Sie die Atmungsaktivität anhand eines Musters des fertigen Stoffes und berücksichtigen Sie Mischung, Webart und Raumbedingungen.",
+      "advantage2": "Prüfen Sie die Faserzusammensetzung, statt sich auf eine Handelsbezeichnung zu verlassen.",
+      "advantage3": "Prüfen Sie die Angaben zum Einlaufen und das Pflegeetikett des Artikels.",
+      "advantage4": "Fühlen Sie ein Muster, um die für Sie angenehme Textur und den passenden Komfort zu wählen.",
+      "cta": "Baumwollartikel ansehen"
+    },
+    "softTex": {
+      "title": "Soft-Tex — Griff und Pflege vergleichen",
+      "description": "Baumwolle bezeichnet eine Faser; uni und gestreift beschreiben das Erscheinungsbild eines Stoffes. CVC ist eine Kategorie von Mischgeweben. Der genaue Baumwoll- und Polyesteranteil muss daher für jeden Artikel geprüft werden. „Soft-Tex“ ist eine Katalogbezeichnung und gibt keinen Aufschluss über die Faserzusammensetzung. Vergleichen Sie gleichartige Produkte anhand der Lieferantenspezifikation und, sofern verfügbar, eines Stoffmusters.",
+      "advantagesTitle": "Was Sie an einem Soft-Tex-Muster prüfen sollten",
+      "advantage1": "Prüfen Sie anhand eines Musters, ob die Weichheit Ihren Wünschen entspricht.",
+      "advantage2": "Fragen Sie nach dem Waschverfahren und dem Bügelbedarf des Artikels.",
+      "advantage3": "Prüfen Sie das Trocknungsverhalten mit Ihrer tatsächlichen Wäschereiausstattung.",
+      "advantage4": "Vergleichen Sie Anschaffungs-, Pflege- und Ersatzkosten gemeinsam."
+    },
+    "cvc": {
+      "title": "CVC – Komfort und Strapazierfähigkeit abwägen",
+      "description": "Baumwolle bezeichnet eine Faser; uni und gestreift beschreiben das Erscheinungsbild eines Stoffes. CVC ist eine Kategorie von Mischgeweben. Der genaue Baumwoll- und Polyesteranteil muss daher für jeden Artikel geprüft werden. „Soft-Tex“ ist eine Katalogbezeichnung und gibt keinen Aufschluss über die Faserzusammensetzung. Vergleichen Sie gleichartige Produkte anhand der Lieferantenspezifikation und, sofern verfügbar, eines Stoffmusters.",
+      "advantagesTitle": "Worauf Sie bei CVC achten sollten:",
+      "advantage1": "Lassen Sie sich die Mischungsanteile des gewählten Artikels bestätigen.",
+      "advantage2": "Vergleichen Sie Knitterverhalten, Waschbarkeit und Trocknung anhand eines Musters.",
+      "advantage3": "Prüfen Sie das Pflegeetikett und vorhandene Angaben zur Farbechtheit.",
+      "advantage4": "Beurteilen Sie die Eignung für häufiges Waschen und das verfügbare Ersatzbudget."
+    },
+    "tencel": {
+      "title": "TENCEL™ Lyocell — Griff und Fall",
+      "description": "TENCEL™ ist die Marke von Lenzing für Cellulosefasern, darunter Lyocell und Modal. Der Fasername allein sagt nichts über die Mischung, Bindung oder Pflegeanforderungen eines fertigen Stoffes aus. Fragen Sie vor der Auswahl Ihrer Bettwäsche nach der genauen Zusammensetzung und den zugehörigen Produktinformationen. Allgemeine Faserinformationen bestätigen weder die Zusammensetzung noch eine Zertifizierung eines SlumbaZEN-Produkts.",
+      "advantage1": "Vergleichen Sie Glätte, Weichheit und Fall anhand eines Musters des fertigen Stoffes.",
+      "advantage2": "Beurteilen Sie Atmungsaktivität und Feuchtekomfort zusammen mit Mischung, Webart und Raumbedingungen.",
+      "advantage3": "Fragen Sie nach Prüfnachweisen, bevor Sie eine antibakterielle Wirkung des fertigen Stoffes voraussetzen.",
+      "advantage4": "Das Hautgefühl ist individuell; prüfen Sie vor der Auswahl ein Muster.",
+      "cta": "TENCEL™ verstehen"
+    },
+    "misconceptions": {
+      "title": "Häufige Irrtümer rund um Bettwäsche",
+      "item1": {
+        "title": "„Höhere Fadendichte = immer besser?“",
+        "content": "Nicht immer. Die Stoffqualität lässt sich nicht allein an der Fadendichte ablesen. Weitere wichtige Faktoren sind:",
+        "point1": "Faserlänge und -qualität spielen eine Rolle; die Bezeichnung langstapelige Baumwolle allein garantiert jedoch keine Qualität des fertigen Stoffes.",
+        "point2": "Die Fadendichte ergibt sich aus der Anzahl der Kett- und Schussfäden auf einer festgelegten Messstrecke. Zählmethode und Einheit sollten angegeben sein. Unterschiedliche Messgrundlagen lassen sich nicht durch bloßes Ändern einer Zahl vergleichen. Fragen Sie nach der ursprünglichen Lieferantenspezifikation für den gewünschten Artikel."
+      },
+      "item2": {
+        "title": "„Ist Tencel dasselbe wie Kunstseide?“",
+        "content": "TENCEL™ ist die Marke von Lenzing für Cellulosefasern, darunter Lyocell und Modal. Der Fasername allein sagt nichts über die Mischung, Bindung oder Pflegeanforderungen eines fertigen Stoffes aus. Fragen Sie vor der Auswahl Ihrer Bettwäsche nach der genauen Zusammensetzung und den zugehörigen Produktinformationen. Allgemeine Faserinformationen bestätigen weder die Zusammensetzung noch eine Zertifizierung eines SlumbaZEN-Produkts."
+      },
+      "item3": {
+        "title": "„Sind weiße Bettlaken besonders fleckempfindlich und schwer zu pflegen?“",
+        "content": "Weiße Stoffe haben auch praktische Vorteile:",
+        "point1": "Auf weißem Stoff sind Verschmutzungen leichter erkennbar. Die Farbe allein garantiert jedoch keine Hygiene; Waschen und Lagerung bleiben entscheidend.",
+        "point2": "Verwenden Sie Bleichmittel nur, wenn Pflegeetikett und Lieferant es erlauben."
+      }
+    },
+    "shopTips": {
+      "title": "✨ Unsere Tipps für die Auswahl Ihrer Bettwäsche ✨",
+      "tip1": {
+        "segment1": "Beurteilen Sie einen Stoff nicht allein nach dem Bild oder der Fadendichte. Bei Unsicherheit können Sie ",
+        "link": "unser Team fragen",
+        "segment2": ", um vor Ihrer Entscheidung mehr über Stoff und Stärke zu erfahren – besonders bei größeren Bestellungen."
+      },
+      "tip2": "Vergleichen Sie Faserqualität und Stoffaufbau und prüfen Sie ein gewaschenes Muster auf Pilling, lose Flusen und Komfort. Fragen Sie nach verfügbaren produktspezifischen Prüfinformationen.",
+      "tip3": "Satinbindung hat häufig eine glatte, leicht glänzende Oberfläche; Perkal fühlt sich oft griffiger an. Vergleichen Sie den fertigen Stoff einschließlich Mischung und Ausrüstung, um den gewünschten Griff zu wählen.",
+      "tip4": "Fragen Sie, wie mehrfädige Garne gezählt werden, da unterschiedliche Methoden verschiedene Zahlen ergeben können. Beurteilen Sie Faserqualität, Webart und Griff zusammen mit der Fadenzahl.",
+      "tip5": "Berücksichtigen Sie die Matratzenhöhe: Wählen Sie ein Spannbettlaken mit passender Steghöhe, damit es sicher sitzt und nicht leicht abrutscht."
+    },
+    "faq": {
+      "title": "Häufig gestellte Fragen (FAQ)",
+      "item1": {
+        "q": "Worin unterscheiden sich Hotelbettlaken von üblichen Bettlaken?",
+        "a": "Für Hotels sind häufiges Waschen, gleichbleibende Maße, Lagerung und das Ersatzbudget wichtig. Prüfen Sie die tatsächlichen Eigenschaften anhand von Mustern und Produktunterlagen."
+      },
+      "item2": {
+        "q": "Welche Baumwolle eignet sich am besten für Hotels?",
+        "a": "Entscheiden Sie anhand der Spezifikation des fertigen Stoffes, eines Musters, des Pflegeetiketts und Ihres Waschverfahrens. Herkunft oder die Bezeichnung „gekämmtes Garn“ allein belegen weder Haltbarkeit noch Pillingbeständigkeit. Fragen Sie vor Leistungsvergleichen nach artikelspezifischen Prüfinformationen."
+      },
+      "item3": {
+        "q": "Gibt es bügelfreie Bettlaken?",
+        "a": "Das Knitterverhalten hängt von Zusammensetzung, Bindung und Ausrüstung ab, nicht allein vom Fasernamen. Fragen Sie nach den Pflegehinweisen für den konkreten Artikel."
+      },
+      "item4": {
+        "q": "Wie pflege ich unterschiedliche Bettlakenstoffe?",
+        "a": "Häufig eignen sich kaltes oder warmes Wasser bis 40 °C, eine niedrige Schleuderdrehzahl, Trocknen im Schatten oder bei niedriger Trocknertemperatur. Chlorbleiche ist bei farbigen Stoffen zu vermeiden. Maßgeblich sind jedoch die Pflegehinweise auf dem jeweiligen Etikett; fragen Sie uns bei Unklarheiten."
+      }
+    }
+  },
+  "whatIsTencelPage": {
+    "mainTitle": "TENCEL™ verstehen",
+    "mainDescription": "TENCEL™ ist die Marke von Lenzing für Cellulosefasern, darunter Lyocell und Modal. Der Fasername allein sagt nichts über die Mischung, Bindung oder Pflegeanforderungen eines fertigen Stoffes aus. Fragen Sie vor der Auswahl Ihrer Bettwäsche nach der genauen Zusammensetzung und den zugehörigen Produktinformationen. Allgemeine Faserinformationen bestätigen weder die Zusammensetzung noch eine Zertifizierung eines SlumbaZEN-Produkts.",
+    "introSection": {
+      "title": "Was ist Tencel™ und was zeichnet es aus?"
+    },
+    "whatIsIt": {
+      "intro": "Tencel™ ist der Markenname für Lyocell- und Modalfasern des österreichischen Unternehmens Lenzing AG. Herkunft und Herstellung dieser Fasern lassen sich wie folgt einordnen:",
+      "point1": "Es handelt sich um Cellulosefasern aus Holzzellstoff. Prüfen Sie die genaue Faserart und die Herstellerunterlagen.",
+      "point2": "Lenzing beschreibt die Herstellung von TENCEL™ Lyocell als geschlossenen Kreislauf. Diese Faserinformation belegt weder Herkunft noch Zertifizierung jedes fertigen Produkts.",
+      "point3": "Zusammensetzung, Bindung und Ausrüstung beeinflussen den fertigen Stoff. Prüfen Sie deshalb die Angaben zum jeweiligen Artikel."
+    },
+    "featuresTitle": "Eigenschaften von Tencel™-Stoffen im Überblick",
+    "features": {
+      "item1": {
+        "title": "Oberflächengefühl und Fall",
+        "description": "Fühlen Sie ein Muster des fertigen Stoffes, um Glätte, Weichheit und Fall zu beurteilen. Vergleichen Sie das Gefühl auf Ihrer Haut vor der Auswahl."
+      },
+      "item2": {
+        "title": "Atmungsaktivität und Komfort",
+        "description": "Cellulosefasern nehmen Feuchtigkeit auf. Der Komfort im Gebrauch hängt zugleich von Zusammensetzung, Bindung und Raumklima ab."
+      },
+      "item3": {
+        "title": "Pflege und Hygiene",
+        "description": "Setzen Sie ohne artikelspezifische Prüfungen keine antibakterielle oder milbenabweisende Wirkung voraus. Beachten Sie das Pflegeetikett für Wäsche und Lagerung."
+      },
+      "item4": {
+        "title": "Hautkomfort anhand eines Musters beurteilen",
+        "description": "Das Hautgefühl unterscheidet sich je nach Person und Stoff. Prüfen Sie ein Muster und lassen Sie sich die Zusammensetzung bestätigen."
+      },
+      "item5": {
+        "title": "Farben und Pflege des fertigen Stoffes",
+        "description": "Prüfen Sie die tatsächlich verfügbaren Farben, Waschhinweise und Angaben zur Farbechtheit des fertigen Artikels, statt diese aus dem Fasernamen abzuleiten."
+      }
+    },
+    "care": {
+      "title": "Tencel™-Stoffe richtig pflegen",
+      "intro": "Beachten Sie für eine schonende Pflege Ihres Tencel™-Stoffes folgende Punkte:",
+      "item1": "Waschen Sie mit dem laut Pflegeetikett zulässigen Programm und der angegebenen Temperatur. Vermeiden Sie unnötige Reibung.",
+      "item2": "Verwenden Sie ein für den Stoff geeignetes Waschmittel. Bleichen Sie nur, wenn das Etikett es erlaubt.",
+      "item3": "Trocknen Sie entsprechend dem Etikett im Trockner oder auf der Leine und lassen Sie den Stoff vor dem Einlagern vollständig trocknen.",
+      "item4": "Klären Sie Bügeltemperatur und Vorgehen. Eine Einstellung eignet sich nicht automatisch für jede Fasermischung."
+    }
+  },
+  "hotelsPage": {
+    "mainTitle": "Bettwäsche für Hotels und Geschäftspartner",
+    "mainDescription": "Beschreiben Sie Ihren Betrieb und nennen Sie Zimmerzahl, Stückzahlen, Bettmaße, gewünschten Stoff und Lieferort. Wählen Sie unten eine Angebots- oder Musteranfrage. Verfügbarkeit, Mindestmengen, Musterbedingungen und Liefertermin müssen vor einer verbindlichen Zusage bestätigt werden.",
+    "whyChooseUs": {
+      "title": "Bettwäsche für Ihren Beherbergungsbetrieb planen",
+      "slideshowAlt": "Bildinspiration für Geschäftskunden – Szenen aus stilvollen Hotels",
+      "card1": {
+        "title": "Nutzung und Wäschepflege",
+        "content": "Beschreiben Sie den Einsatzzweck und Ihre Wäschereiausstattung, um geeignete Stoffe und Pflegeanforderungen zu vergleichen."
+      },
+      "card2": {
+        "title": "✓ Stoffvarianten vergleichen",
+        "content": "Baumwolle bezeichnet eine Faser; uni und gestreift beschreiben das Erscheinungsbild eines Stoffes. CVC ist eine Kategorie von Mischgeweben. Der genaue Baumwoll- und Polyesteranteil muss daher für jeden Artikel geprüft werden. „Soft-Tex“ ist eine Katalogbezeichnung und gibt keinen Aufschluss über die Faserzusammensetzung. Vergleichen Sie gleichartige Produkte anhand der Lieferantenspezifikation und, sofern verfügbar, eines Stoffmusters.",
+        "link": "Alle Stoffarten ansehen"
+      },
+      "card3": {
+        "title": "Ein detailliertes Angebot",
+        "content": "Lassen Sie sich vor der Zahlung SKU, Menge, Preiseinheit, Versand und anfallende Steuern bestätigen."
+      },
+      "card4": {
+        "title": "Projektmaße und Anforderungen",
+        "content": "Nennen Sie Ihre Anforderungen an Größe, Farbe oder Stickerei, damit die Machbarkeit geprüft werden kann. Eine Anfrage bestätigt weder eine Leistung noch eine Fertigungsmöglichkeit."
+      },
+      "card5": {
+        "title": "✓ Beratung",
+        "content": "Beschreiben Sie Ihren Betrieb und nennen Sie Zimmerzahl, Stückzahlen, Bettmaße, gewünschten Stoff und Lieferort. Wählen Sie unten eine Angebots- oder Musteranfrage. Verfügbarkeit, Mindestmengen, Musterbedingungen und Liefertermin müssen vor einer verbindlichen Zusage bestätigt werden."
+      },
+      "card6": {
+        "title": "Stoffmuster anfragen",
+        "content": "Erfragen Sie vor dem Versand die Verfügbarkeit, Kosten und Bedingungen für Muster. Muster sind nicht automatisch kostenlos.",
+        "button": "Muster für Geschäftskunden anfragen"
+      }
+    },
+    "expertAdvice": {
+      "title": "Die passende Wäsche für Ihren Betrieb auswählen",
+      "header1": "Hoteltyp / Einsatzbereich",
+      "header2": "Ausgangspunkt für die Auswahl",
+      "header3": "Begründung",
+      "row1": {
+        "useCase": "Boutiquehotels / kleine Hotels",
+        "recommendation": "Mit Baumwolle oder CVC beginnen und Muster vergleichen",
+        "reason": "Vergleichen Sie bei einem kleineren Zimmerbestand die Muster mit Ihrer Raumgestaltung und klären Sie, wie einzelne Ersatzteile bestellt werden können."
+      },
+      "row2": {
+        "useCase": "Strandhotels / Resorts",
+        "recommendation": "Stoffgefühl und Anforderungen an die Trocknung vergleichen",
+        "reason": "Besprechen Sie Ihr tatsächliches Wasch- und Trocknungsverfahren mit dem Lieferanten und testen Sie ein Muster unter diesen Bedingungen, bevor Sie sich für einen Stoff entscheiden."
+      },
+      "row3": {
+        "useCase": "Stadthotels mit 3–4 Sternen",
+        "recommendation": "Stoffe in uni und gestreift im verfügbaren Budget vergleichen",
+        "reason": "Listen Sie Bettgrößen und Teile pro Zimmer auf. Vergleichen Sie anschließend vollständige Angebote mit denselben Mengen und Verkaufseinheiten."
+      },
+      "row4": {
+        "useCase": "Luxushotels mit 5 Sternen / VIP-Zimmer",
+        "recommendation": "Haptik, Bindung und Pflege anhand von Mustern vergleichen",
+        "reason": "Prüfen Sie ein Stoffmuster auf Oberfläche, Griff und Verarbeitung. Klären Sie, ob die Pflegeanforderungen zu Ihrem Waschverfahren passen."
+      },
+      "row5": {
+        "useCase": "Serviced Apartments / gehobene Gemeinschaftsunterkünfte",
+        "recommendation": "Häufiges Waschen und Ersatzkosten berücksichtigen",
+        "reason": "Bestätigen Sie Artikelreferenzen für Nachkäufe, Maße und Verpackungsmengen, damit Ersatzkäufe zur vorhandenen Wäsche passen."
+      }
+    },
+    "cta": {
+      "title": "Anfragen für Hotels und Geschäftskunden",
+      "description": "Beschreiben Sie Ihren Betrieb und nennen Sie Zimmerzahl, Stückzahlen, Bettmaße, gewünschten Stoff und Lieferort. Wählen Sie unten eine Angebots- oder Musteranfrage. Verfügbarkeit, Mindestmengen, Musterbedingungen und Liefertermin müssen vor einer verbindlichen Zusage bestätigt werden.",
+      "button1": "Angebot für Geschäftskunden anfragen",
+      "button2": "Telefonische Beratung: 081-851-9922"
+    }
+  },
+  "whiteSheetsPage": {
+    "mainTitle": "Weiße Bettlaken: zeitlose Eleganz",
+    "mainDescription": "Entdecken Sie weiße Spannbettlaken und Bettlaken mit den angegebenen Maßen, Materialien und Katalogpreisen. Messen Sie Ihre Matratze einschließlich Topper, bevor Sie einen Artikel in die engere Auswahl nehmen.",
+    "featuredTitle": "Weiße Bettlaken für Ihr Schlafzimmer",
+    "benefitsTitle": "Was spricht für weiße Bettlaken?",
+    "benefit1": "Zeitloser Klassiker: Weiß lässt sich mit vielen Einrichtungsstilen kombinieren und bleibt unabhängig von Farbtrends.",
+    "benefit2": "Hell und frisch: Weiße Bettlaken verleihen dem Raum eine klare, luftige Atmosphäre, die zum Entspannen einlädt.",
+    "benefit3": "Schlichte Eleganz: Weiße Bettwäsche ist in vielen Hotels zu finden und kann eine ruhige, gepflegte Raumwirkung unterstützen.",
+    "benefit4": "Leicht zu kombinieren: Weiß passt zu vielen Farben bei Bettwäsche, Kissenbezügen und Dekoration und eröffnet zahlreiche Gestaltungsmöglichkeiten.",
+    "viewAllInGallery": "Alle weißen Bettlaken in der Galerie ansehen",
+    "ctaTitle": "Finden Sie passende weiße Bettwäsche bei Slumba ZEN",
+    "ctaButtonContact": "Lassen Sie sich beraten",
+    "ctaButtonCollections": "Alle Kollektionen ansehen"
+  },
+  "premiumColorsPage": {
+    "mainTitle": "Farben anfragen",
+    "mainDescription": "Der aktuelle Katalog führt weiße Produkte. Nennen Sie uns Ihre gewünschte Farbe, Größe und Menge, damit wir eine passende Möglichkeit prüfen können. Mit der Anfrage wird weder die Lagerverfügbarkeit noch eine Farbanfertigung bestätigt.",
+    "featuredTitle": "Farbideen für Ihr Schlafzimmer",
+    "benefitsTitle": "Gestalten Sie Ihr Schlafzimmer mit ausgewählten Farbtönen",
+    "benefit1": "Eine eigene Atmosphäre schaffen: Farben prägen die Raumwirkung. Wählen Sie einen Farbton, der zu Ihrem persönlichen Stil passt.",
+    "benefit2": "Tiefe und Akzente setzen: Dunkle Farben können einen Raum gemütlich und geborgen wirken lassen, helle Töne eher offen und luftig.",
+    "benefit3": "Vielseitig gestalten: Stimmen Sie farbige Bettlaken auf Vorhänge, Teppiche oder andere Dekorationen ab und entdecken Sie neue Kombinationen.",
+    "benefit4": "Persönlichen Geschmack ausdrücken: Wählen Sie einen Farbton, mit dem Sie sich in Ihrem Rückzugsort wohlfühlen.",
+    "viewAllInGallery": "Katalog entdecken",
+    "ctaTitle": "Finden Sie einen Farbton, der zu Ihrem Stil passt",
+    "ctaButtonContact": "Weitere Farbtöne anfragen",
+    "ctaButtonCollections": "Alle Kollektionen ansehen"
+  },
+  "beddingSetsPage": {
+    "mainTitle": "Stellen Sie Ihr Bettwäsche-Set zusammen",
+    "mainDescription": "Wählen Sie zunächst ein passendes Bettlaken und anschließend die benötigten Kissenbezüge und den Bettbezug. Lassen Sie jede Stückzahl im Angebot aufführen.",
+    "featuredTitle": "Ideen für Ihr Bettwäsche-Set",
+    "benefitsTitle": "Stellen Sie Ihr Bettwäsche-Set zusammen",
+    "benefit1": "Geben Sie die Stückzahl jedes Teils an, bevor Sie den Preis bestätigen.",
+    "benefit2": "Prüfen Sie bei jedem Teil, ob Stoff, Farbe und Muster zusammenpassen.",
+    "benefit3": "Vergleichen Sie den Gesamtpreis für die bestätigten Bestandteile. Ein automatischer Rabatt oder eine Gewährleistungszusage ist damit nicht verbunden.",
+    "componentsTitle": "Teile auswählen und den Angebotsumfang bestätigen",
+    "component1": "Spannbettlaken – Größe und Steghöhe wählen",
+    "component2": "Kissenbezüge – Maße und Stückzahl bestätigen",
+    "component4": "Bettbezug – bei Bedarf separat anfragen; eine Bettdecke ist nicht enthalten",
+    "viewAllInGallery": "Alle Bettwäsche-Sets in der Galerie ansehen",
+    "ctaTitle": "Finden Sie Ihr passendes Bettwäsche-Set",
+    "ctaDescription": "Wählen Sie die benötigten Teile einzeln aus: Spannbettlaken, Kissenbezüge und bei Bedarf einen separaten Bettbezug. Lassen Sie sich vor der Bestellung alle enthaltenen Teile, ihre Größen und den Gesamtpreis schriftlich bestätigen. Ein Bettbezug enthält keine Bettdecke.",
+    "ctaButtonContact": "Lassen Sie sich beraten",
+    "ctaButtonCollections": "Alle Kollektionen ansehen"
+  },
+  "sizesPage": {
+    "mainTitle": "Größenratgeber für Bettwäsche",
+    "mainDescription": "Vergleichen Sie die Größenangaben mit Ihrem Bett. Unser Ratgeber zeigt gebräuchliche Katalogmaße in Thailand und erklärt, welche Maße Sie für eine passende Auswahl prüfen sollten.",
+    "standardSizesTitle": "Bettwäschegrößen im Überblick",
+    "sizeTable": {
+      "header1": "Art",
+      "header2": "Größe",
+      "header3": "Maße (Zoll/cm)",
+      "header4": "Details",
+      "footerNote": "Messen Sie Breite, Länge und Gesamthöhe der Matratze einschließlich eines vorhandenen Toppers. Vergleichen Sie alle drei Maße mit dem jeweiligen Spannbettlaken. Die aktuellen Katalogangaben nennen Matratzenhöhen von 10 und 12 Zoll; eine allgemeine Passform für 14 Zoll gibt es nicht. Kissenbezüge, Nackenrollenbezüge und Bettbezüge müssen gesondert ausgemessen werden.",
+      "row1": {
+        "category": "Spannbettlaken",
+        "size": "3,5 ft",
+        "dimensions": "42 Zoll breit; Matratzenhöhe 10 Zoll",
+        "details": "Länge des gewählten Artikels bestätigen lassen"
+      },
+      "row2": {
+        "category": "Spannbettlaken",
+        "size": "5 ft",
+        "dimensions": "60 Zoll breit; Matratzenhöhe 10 Zoll",
+        "details": "Beim Messen der Höhe einen vorhandenen Topper einbeziehen"
+      },
+      "row3": {
+        "category": "Spannbettlaken",
+        "size": "6 ft",
+        "dimensions": "72 Zoll breit; Matratzenhöhe 12 Zoll",
+        "details": "Keine allgemeine Passform für 14 Zoll"
+      },
+      "row4": {
+        "category": "Kissenbezug",
+        "size": "Standard",
+        "dimensions": "20 × 30 Zoll",
+        "details": "Verschlussart und Kissenmaße bestätigen lassen"
+      },
+      "row5": {
+        "category": "Bettlaken",
+        "size": "3,5 ft",
+        "dimensions": "72 × 110 Zoll",
+        "details": "Stoffmaße, keine Matratzenmaße"
+      },
+      "row6": {
+        "category": "Nackenrollenbezug",
+        "size": "Je nach SKU",
+        "dimensions": "14 × 44 / 27 × 40 Zoll",
+        "details": "Klären, ob flach gemessen oder der Umfang angegeben ist; kein Durchmesser"
+      },
+      "row7": {
+        "category": "Bettbezug",
+        "size": "3,5 ft",
+        "dimensions": "70 × 90 Zoll",
+        "details": "Keine Bettdecke automatisch enthalten"
+      },
+      "row8": {
+        "category": "Bettlaken",
+        "size": "5 ft",
+        "dimensions": "90 × 110 Zoll",
+        "details": "Zugabe zum Einschlagen unter die Matratze berücksichtigen"
+      },
+      "row9": {
+        "category": "Bettbezug",
+        "size": "5 ft",
+        "dimensions": "90 × 90 Zoll",
+        "details": "Mit der tatsächlich verwendeten Bettdecke abgleichen"
+      },
+      "row10": {
+        "category": "Bettbezug",
+        "size": "6 ft",
+        "dimensions": "100 × 90 Zoll",
+        "details": "Zuordnung von Breite und Länge bestätigen lassen"
+      },
+      "row11": {
+        "category": "Bettlaken",
+        "size": "6 ft",
+        "dimensions": "110 × 110 Zoll",
+        "details": "Stoffmaße, keine Matratzenmaße"
+      },
+      "row12": {
+        "category": "Badetuch",
+        "size": "Je nach Variante",
+        "dimensions": "27 × 54 / 30 × 60 Zoll",
+        "details": "Vor der Bestellung Gewicht pro Dutzend und Preiseinheit bestätigen lassen"
+      }
+    },
+    "mattressDepth": {
+      "title": "Warum ist die Matratzenhöhe wichtig?",
+      "p1": "Für ein passend sitzendes Spannbettlaken müssen Sie die Höhe Ihrer Matratze sorgfältig messen.",
+      "p2": "Messen Sie Breite, Länge und Gesamthöhe der Matratze einschließlich eines vorhandenen Toppers. Vergleichen Sie alle drei Maße mit dem jeweiligen Spannbettlaken. Die aktuellen Katalogangaben nennen Matratzenhöhen von 10 und 12 Zoll; eine allgemeine Passform für 14 Zoll gibt es nicht. Kissenbezüge, Nackenrollenbezüge und Bettbezüge müssen gesondert ausgemessen werden.",
+      "example": "Beispiel: Für eine 12 Zoll hohe Matratze eignet sich kein Laken, das nur für 10 Zoll Höhe angegeben ist."
+    },
+    "customSizes": {
+      "title": "Benötigen Sie eine Sondergröße?",
+      "description": "Senden Sie Breite, Länge und Höhe, damit passende Möglichkeiten geprüft werden können. Eine Anfrage bestätigt keine Sonderanfertigung.",
+      "ctaButton": "Sondergröße anfragen"
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Bettwäsche und Handtücher für Zuhause und Gastgewerbe",
+      "description": "Entdecken Sie Spannbettlaken, Kissenbezüge, Bettbezüge und Handtücher nach Größe und Spezifikation. Vergleichen Sie Katalogartikel und senden Sie SlumbaZEN Ihre Angaben für ein Angebot.",
+      "keywords": "Bettwäsche und Handtücher für Zuhause und Gastgewerbe"
+    },
+    "collections": {
+      "title": "Bettwäsche nach Produktart auswählen",
+      "description": "Entdecken Sie weiße Bettlaken, wählen Sie Einzelteile für ein Bettwäsche-Set oder sehen Sie sich Handtücher für Gästezimmer an. Bereiten Sie Ihre Anfrage mit unseren Maß- und Stoffratgebern vor.",
+      "keywords": "Bettwäsche nach Produktart auswählen"
+    },
+    "materials": {
+      "title": "Baumwolle, CVC und Stoffratgeber für Bettwäsche",
+      "description": "Unterscheiden Sie Faserart, Erscheinungsbild und Fadendichte. Erfahren Sie mehr über Baumwolle, CVC und die Katalogbezeichnung Soft-Tex sowie die Angaben, die Sie vor der Auswahl erfragen sollten.",
+      "keywords": "Baumwolle, CVC und Stoffratgeber für Bettwäsche"
+    },
+    "hotels": {
+      "title": "Bettwäsche und Handtücher für Hotels anfragen",
+      "description": "Nennen Sie Zimmerzahl, Bettgrößen, Wäscheartikel, Stückzahlen und Lieferort. Wählen Sie eine Angebots- oder Musteranfrage und senden Sie Ihre Anforderungen an SlumbaZEN.",
+      "keywords": "Bettwäsche und Handtücher für Hotels anfragen"
+    },
+    "gallery": {
+      "title": "Katalog für Bettwäsche und Handtücher",
+      "description": "Suchen Sie nach SKU, Material oder Maßen, filtern Sie den Katalog und vergleichen Sie bis zu drei Artikel. Bereiten Sie eine detaillierte Produktanfrage an SlumbaZEN vor.",
+      "keywords": "Katalog für Bettwäsche und Handtücher"
+    },
+    "sizes": {
+      "title": "Matratze messen und Bettwäschegrößen vergleichen",
+      "description": "Messen Sie Breite, Länge und Höhe einschließlich Topper. Prüfen Sie je SKU die Steghöhen von 10 oder 12 Zoll sowie die Maße von Kissen-, Nackenrollen- und Bettbezügen.",
+      "keywords": "Matratze messen und Bettwäschegrößen vergleichen"
+    },
+    "whatIsTencel": {
+      "title": "TENCEL™ und fertige Bettwäsche verstehen",
+      "description": "Erfahren Sie mehr über die Faserbezeichnung TENCEL™ und den Unterschied zwischen allgemeinen Faserinformationen und dem fertigen Produkt. Prüfen Sie vor der Bestellung Zusammensetzung und Pflegeetikett.",
+      "keywords": "TENCEL™ und fertige Bettwäsche verstehen"
+    },
+    "deliveryWarranty": {
+      "title": "Versand, Rückgabe und Pflege Ihrer Bestellung",
+      "description": "Erfahren Sie, welche Angaben Sie vor der Zahlung bestätigen lassen sollten: Versandkosten, Lieferprognose und Rückgabebedingungen. Bewahren Sie die Unterlagen für Bestellanfragen auf.",
+      "keywords": "Versand, Rückgabe und Pflege Ihrer Bestellung"
+    },
+    "contact": {
+      "title": "SlumbaZEN für ein Produktangebot kontaktieren",
+      "description": "Besprechen Sie Bettlaken und Handtücher mit den benötigten SKUs, Maßen und Stückzahlen. Finden Sie Telefonnummer und Standort und vereinbaren Sie einen Besuch vor Ihrer Anreise.",
+      "keywords": "SlumbaZEN für ein Produktangebot kontaktieren"
+    },
+    "whiteSheets": {
+      "title": "Weiße Bettlaken in uni und gestreift",
+      "description": "Entdecken Sie weiße Spannbettlaken und Bettlaken mit den angegebenen Maßen, Materialien und Katalogpreisen. Messen Sie Ihre Matratze einschließlich Topper, bevor Sie einen Artikel in die engere Auswahl nehmen.",
+      "keywords": "Weiße Bettlaken in uni und gestreift"
+    },
+    "premiumColors": {
+      "title": "Farben für Bettwäsche anfragen",
+      "description": "Der aktuelle Katalog führt weiße Produkte. Nennen Sie SlumbaZEN den gewünschten Farbton, die Maße und Stückzahlen, damit passende Möglichkeiten vor einem Angebot geprüft werden können.",
+      "keywords": "Farben für Bettwäsche anfragen"
+    },
+    "beddingSets": {
+      "title": "Bettlaken, Kissenbezüge und Bettbezüge kombinieren",
+      "description": "Wählen Sie die benötigten Bettwäscheteile einzeln aus. Stimmen Sie jede Größe ab und lassen Sie sich Artikelumfang, Stückzahlen und Gesamtpreis im Angebot bestätigen.",
+      "keywords": "Bettlaken, Kissenbezüge und Bettbezüge kombinieren"
+    },
+    "towels": {
+      "title": "Hotelbadetücher und Badematten",
+      "description": "Vergleichen Sie Maße und Gewichtsangaben von Badetüchern und Badematten und klären Sie die Gewichtseinheit. Lesen Sie Hinweise zur ersten Wäsche und zur Pflege im Hotelbetrieb.",
+      "keywords": "Hotelbadetücher und Badematten"
+    },
+    "blog": {
+      "title": "Praktische Ratgeber für Bettlaken und Hotelhandtücher",
+      "description": "Lesen Sie Pflegetipps für Bettlaken, erfahren Sie mehr über Baumwolle und Fadendichte und wählen Sie Handtücher für Gästezimmer aus. Links führen zu passenden Ratgebern und Katalogartikeln.",
+      "keywords": "Praktische Ratgeber für Bettlaken und Hotelhandtücher"
+    },
+    "beddingFinder": {
+      "title": "Bettlaken nach Ihren Matratzenmaßen finden",
+      "description": "Geben Sie Matratzenbreite, Gesamthöhe und Länge ein und wählen Sie anschließend Material und Erscheinungsbild. Übernehmen Sie Ihre Maße in eine Anfrage zur Prüfung durch den Shop.",
+      "keywords": "Bettlaken nach Ihren Matratzenmaßen finden"
+    },
+    "sheetCare": {
+      "title": "So pflegen Sie Ihre Bettlaken",
+      "description": "Beginnen Sie mit dem Pflegeetikett, sortieren Sie die Wäsche und wählen Sie Waschmittel und Temperatur passend aus. Lassen Sie alles vor der Lagerung vollständig trocknen. Erfahren Sie, was vor dem Kauf zu klären ist.",
+      "keywords": "So pflegen Sie Ihre Bettlaken",
+      "headings": [
+        "Wäsche sortieren und Pflegeetikett lesen",
+        "Waschmittel und Temperatur auswählen",
+        "Vor der Lagerung vollständig trocknen"
+      ]
+    },
+    "cottonFabrics": {
+      "title": "Baumwolle, Bindung und Fadendichte",
+      "description": "Unterscheiden Sie Faser und Bindung und vergleichen Sie Einheiten und Zählmethoden der Fadendichte. Berücksichtigen Sie bei der Bettwäscheauswahl auch Maße, Pflegeanforderungen und Muster.",
+      "keywords": "Baumwolle, Bindung und Fadendichte",
+      "headings": [
+        "Faser und Bindung beschreiben unterschiedliche Dinge",
+        "Einheiten und Zählmethoden der Fadendichte vergleichen",
+        "Maße, Pflege und Muster prüfen"
+      ]
+    },
+    "hospitalityTowels": {
+      "title": "Handtücher für Gästezimmer auswählen",
+      "description": "Wählen Sie nach Maßen, Verwendungszweck und Wäschereikapazität. Verstehen Sie Pfund pro Dutzend und GSM und stellen Sie die Angaben für ein Handtuchangebot zusammen.",
+      "keywords": "Handtücher für Gästezimmer auswählen",
+      "headings": [
+        "Mit Größe und Verwendungszweck beginnen",
+        "Pfund pro Dutzend und GSM verstehen",
+        "Angaben für Ihr Angebot vorbereiten"
+      ]
+    }
+  },
+  "towelsPage": {
+    "mainTitle": "Hotelhandtücher",
+    "mainDescription": "Vergleichen Sie Maße und Gewichtsangaben von Badetüchern und Badematten und klären Sie die Gewichtseinheit. Lesen Sie Hinweise zur ersten Wäsche und zur Pflege im Hotelbetrieb.",
+    "suitability": "Eignung",
+    "bathTowel": {
+      "name": "Hotelbadetuch",
+      "description": "Wählen Sie Badetücher nach Maßen, Gewicht, Schlingenkonstruktion und Waschverfahren aus. Lassen Sie sich vor der Bestellung Zusammensetzung und Gewicht des konkreten Artikels bestätigen.",
+      "techTip": "Tipp: Stimmen Sie das Handtuchgewicht auf die Wäschereikapazität Ihres Hotels ab.",
+      "variant1_name": "Standardgewicht",
+      "variant1_spec": "Größe 27″ x 54″, 12 lb – Gewichtsgrundlage und Maße vor der Bestellung bestätigen lassen",
+      "variant1_suitability": "Mittelklassehotels mit häufigem Gästewechsel",
+      "variant2_name": "Mittlere Fülle",
+      "variant2_spec": "Größe 27″ x 54″, 14 lb – Gewichtsgrundlage und Maße vor der Bestellung bestätigen lassen",
+      "variant2_suitability": "Hotels, die Wert auf einen besonders angenehmen Griff legen",
+      "variant3_name": "Großes Komfortformat",
+      "variant3_spec": "Größe 30″ x 60″, 16 lb – Gewichtsgrundlage und Maße vor der Bestellung bestätigen lassen",
+      "variant3_suitability": "Hotels mit internationalen Gästen",
+      "variant4_name": "Besonders füllige Ausführung",
+      "variant4_spec": "Größe 30″ x 60″, 18 lb – Gewichtsgrundlage und Maße vor der Bestellung bestätigen lassen",
+      "variant4_suitability": "Fülle und vorhandene Trocknungskapazität gemeinsam abwägen"
+    },
+    "bathMat": {
+      "name": "Hotelbadematte",
+      "description": "Badematten nehmen nach dem Baden Wasser auf und sollten getrennt von Handtüchern gewaschen werden. Gehen Sie ohne entsprechende Nachweise nicht davon aus, dass eine Baumwollmatte rutschfest ist.",
+      "techTip": "Tipp: Waschen Sie Badematten aus Hygienegründen getrennt von Handtüchern.",
+      "variant1_name": "Jacquard-Badematte mit Willkommensmotiv",
+      "variant1_spec": "Größe 18″ x 28″, 8 lb – Gewichtsgrundlage und Maße vor der Bestellung bestätigen lassen",
+      "variant1_suitability": "Für verschiedene Hotelkategorien"
+    },
+    "firstWash": {
+      "title": "Erste Wäsche und Nutzung von Hotelhandtüchern",
+      "intro": "Beachten Sie diese Hinweise, um Hotelhandtücher für den ersten Einsatz vorzubereiten und schonend zu pflegen:",
+      "step1_title": "1. Vor dem ersten Gebrauch waschen",
+      "step1_reason": "Waschen Sie die Handtücher vor dem ersten Gebrauch nach Pflegeetikett, um lose Flusen sowie Herstellungs- oder Lagerungsrückstände zu entfernen.",
+      "step1_practice_item1": "Verwenden Sie die laut Pflegeetikett und Lieferant zulässige Temperatur.",
+      "step1_practice_item2": "Verzichten Sie bei der ersten Wäsche auf Weichspüler, da er sich auf die Fasern legen und die Saugfähigkeit mindern kann.",
+      "step1_practice_item3": "Dosieren Sie Waschmittel entsprechend Wasserbedingungen und Beladung. Mischen Sie niemals Essig mit Bleichmittel.",
+      "step2_title": "2. Getrennt von anderen Textilien waschen",
+      "step2_item1": "Waschen Sie Handtücher getrennt von Kleidung, Bettlaken und Teilen mit Reißverschlüssen oder Knöpfen, um Reibung und Flusenbildung zu begrenzen.",
+      "step2_item2": "Waschen Sie weiße Handtücher nicht mit dunklen Textilien, um Verfärbungen zu vermeiden.",
+      "step3_title": "3. Aggressive Bleich- und Waschmittel vermeiden",
+      "step3_item1": "Wählen Sie ein geeignetes mildes Waschmittel, gegebenenfalls ohne Enzyme oder mit geringer Schaumbildung, das die Baumwollfasern schont.",
+      "step3_item2": "Verwenden Sie Bleichmittel nur, wenn Pflegeetikett und Lieferant es erlauben.",
+      "step4_title": "4. Richtig trocknen",
+      "step4_item1": "Verwenden Sie die Trocknungsart und Temperatur, die das Pflegeetikett dieses Artikels und der Lieferant erlauben.",
+      "step4_item2": "Falls für Ihren Trockner und die Textilien geeignet, können Trocknerbälle die Fasern auflockern und ein Verklumpen verringern.",
+      "step5_title": "5. Dauerhafte Pflege",
+      "step5_item1": "Planen Sie die Wäsche entsprechend der Nutzung und dem Hygieneverfahren Ihres Betriebs.",
+      "step5_item2": "Vermeiden Sie langes Trocknen in feuchten, schlecht belüfteten Bereichen oder in starker direkter Sonne, da dies die Fasern belasten oder Farben ausbleichen kann.",
+      "step6_title": "6. Waschmaschine nicht überladen",
+      "step6_item1": "Füllen Sie die Maschine nicht mit zu vielen Handtüchern. Überladung erschwert gründliches Spülen. Waschmittelrückstände können Handtücher steif und weniger saugfähig machen. Kleinere, passende Beladungen unterstützen ein besseres Waschergebnis.",
+      "step7_title": "7. Flecken prüfen und vorbehandeln",
+      "step7_item1": "Prüfen Sie die Handtücher vor dem Waschen auf Flecken, etwa durch Make-up oder Öl. Behandeln Sie diese mit einem geeigneten Fleckenmittel vor. Wasch- und insbesondere Trocknungshitze kann manche Flecken dauerhaft fixieren.",
+      "step8_title": "8. Richtig falten und lagern",
+      "step8_item1": "Falten Sie die Handtücher zeitnah, sobald sie vollständig trocken sind, und lagern Sie sie in einem trockenen, gut belüfteten Wäscheschrank. Vermeiden Sie Plastiktüten, in denen sich Feuchtigkeit und Schimmel bilden können.",
+      "step9_title": "9. Handtuchbestand abwechselnd einsetzen",
+      "step9_item1": "Setzen Sie den Handtuchbestand in Hotels und anderen stark genutzten Betrieben regelmäßig im Wechsel ein. So verteilt sich die Abnutzung gleichmäßiger, statt wenige Handtücher besonders stark zu beanspruchen.",
+      "step10_title": "10. Steife oder muffige Handtücher auffrischen",
+      "step10_item1": "Prüfen Sie bei steifen oder muffigen Handtüchern Waschmitteldosierung, Spülleistung und Trocknung. Fragen Sie den Lieferanten vor dem Einsatz spezieller Chemikalien oder Behandlungsprogramme.",
+      "conclusion": "Eine geeignete erste Wäsche hilft, Rückstände zu entfernen, und bereitet Handtücher auf den Gebrauch vor. Folgen Sie dem Pflegeetikett und beurteilen Sie die Saugfähigkeit nach dem Waschen und Trocknen."
+    },
+    "careInstructions": {
+      "title": "Pflegehinweise für Handtücher",
+      "tip1": {
+        "title": "Bei der auf dem Pflegeetikett angegebenen Temperatur waschen",
+        "explanation": "Trennen Sie Farben und Textilarten. Stimmen Sie die Waschmitteldosierung auf Maschine und Wasserbedingungen ab."
+      },
+      "tip2": {
+        "title": "Bleichmittel und optische Aufheller vermeiden, sofern nicht ausdrücklich zugelassen",
+        "explanation": "Aggressive Chemikalien können Baumwollfasern und Ausrüstung beeinträchtigen. Wählen Sie ein geeignetes mildes Waschmittel und setzen Sie Bleichmittel oder optische Aufheller nur nach Pflegeetikett und Lieferantenangaben ein."
+      },
+      "tip3": {
+        "title": "Nach dem Pflegeetikett des Artikels trocknen",
+        "explanation": "Prüfen Sie, welche Trocknungsart und Temperatur erlaubt sind. Trocknen Sie Handtücher vor dem Einlagern vollständig und klären Sie die Eignung mit dem Lieferanten, bevor Sie einen Hotelwäscherei-Zyklus verwenden."
+      },
+      "tip4": {
+        "title": "Keinen Weichspüler verwenden – er kann die Saugfähigkeit mindern",
+        "explanation": "Weichspüler kann sich auf die Fasern legen und die Saugfähigkeit verringern. Beachten Sie Herstellerhinweise und mischen Sie keine Chemikalien auf eigene Faust."
+      },
+      "tip5": {
+        "title": "Zustand prüfen und Ersatz planen",
+        "explanation": "Beurteilen Sie dauerhafte Flecken, Verschleiß, Schäden und das Verhalten bei der Wäschepflege. Es gibt kein einheitliches Austauschintervall für jedes Hotel."
+      }
+    }
+  },
+  "contactOrder": {
+    "title": "Produktanfrage",
+    "productName": "Produktname",
+    "productId": "Produkt-ID",
+    "price": "Preis",
+    "specsTitle": "Spezifikationen",
+    "fabric": "Stoff",
+    "density": "Fadendichte",
+    "weight": "Gewicht",
+    "size": "Größe",
+    "productImage": "Produktbild",
+    "noImage": "Kein Bild verfügbar"
+  },
+  "blogPage": {
+    "mainTitle": "Ratgeber",
+    "mainDescription": "Tipps, Hintergrundwissen und Anregungen rund um erholsamen Schlaf und die Pflege von Hotelbettwäsche.",
+    "category": "Bettwäschepflege",
+    "comingSoon": "Artikel folgt in Kürze",
+    "post1": {
+      "title": "Hotelbettlaken zu Hause waschen und weich halten",
+      "summary": "Eine Schritt-für-Schritt-Anleitung für Slumba ZEN-Kunden zur Bettlakenpflege. Erklärt Wassertemperatur, Waschmittelauswahl und Trocknung für einen angenehmen Griff von Baumwollbettwäsche.",
+      "keywords": "Hotelbettlaken waschen, Bettlaken weich halten, Bettwäsche pflegen, SlumbaZEN Pflegehinweise"
+    },
+    "post2": {
+      "title": "Baumwollstoffe für Hotelbettwäsche in Thailand verstehen",
+      "summary": "Ein Ratgeber zu Baumwollstoffen, Fadendichte und Bindungen. Zeigt, welche Eigenschaften und Produktangaben Sie bei der Auswahl von Bettwäsche vergleichen sollten.",
+      "keywords": "Baumwollarten für Hotels, Baumwolle für Bettlaken, thailändische und ägyptische Baumwolle, Fadendichte erklärt"
+    },
+    "post3": {
+      "title": "Checkliste: Handtücher für Airbnb und Boutiquehotels auswählen",
+      "summary": "Ein praktischer Ratgeber für Gastgeber zur Handtuchauswahl. Behandelt Haltbarkeit, Saugfähigkeit und den Eindruck beim Gast sowie Fragen für eine fundierte Kaufentscheidung.",
+      "keywords": "Handtücher für Airbnb, gewerbliche Handtücher, strapazierfähige Baumwollhandtücher, Hotelbedarf Thailand"
+    }
+  },
+  "productImageNotes": {
+    "FS-S35-ST370P-001": "Artikelreferenz FS-S35-ST370P-001. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-S35-ST370S-002": "Artikelreferenz FS-S35-ST370S-002. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-S35-C260S-003": "Artikelreferenz FS-S35-C260S-003. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-S35-C230P-004": "Artikelreferenz FS-S35-C230P-004. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-S35-C260P-005": "Artikelreferenz FS-S35-C260P-005. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-S35-C260S-006": "Artikelreferenz FS-S35-C260S-006. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-S35-C310P-007": "Artikelreferenz FS-S35-C310P-007. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-S35-C310S-008": "Artikelreferenz FS-S35-C310S-008. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-S35-CVC50-195P-009": "Artikelreferenz FS-S35-CVC50-195P-009. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-S35-CVC60-260S-010": "Artikelreferenz FS-S35-CVC60-260S-010. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-Q50-ST370P-011": "Artikelreferenz FS-Q50-ST370P-011. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-Q50-ST370S-012": "Artikelreferenz FS-Q50-ST370S-012. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-Q50-C260S-013": "Artikelreferenz FS-Q50-C260S-013. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-Q50-C230P-014": "Artikelreferenz FS-Q50-C230P-014. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-Q50-C260P-015": "Artikelreferenz FS-Q50-C260P-015. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-Q50-C260S-016": "Artikelreferenz FS-Q50-C260S-016. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-Q50-C310P-017": "Artikelreferenz FS-Q50-C310P-017. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-Q50-C310S-018": "Artikelreferenz FS-Q50-C310S-018. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-Q50-CVC50-195P-019": "Artikelreferenz FS-Q50-CVC50-195P-019. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-Q50-CVC60-260S-020": "Artikelreferenz FS-Q50-CVC60-260S-020. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-K60-ST370P-021": "Artikelreferenz FS-K60-ST370P-021. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-K60-ST370S-022": "Artikelreferenz FS-K60-ST370S-022. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-K60-C260S-023": "Artikelreferenz FS-K60-C260S-023. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-K60-C230P-024": "Artikelreferenz FS-K60-C230P-024. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-K60-C260P-025": "Artikelreferenz FS-K60-C260P-025. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-K60-C260S-026": "Artikelreferenz FS-K60-C260S-026. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-K60-C310P-027": "Artikelreferenz FS-K60-C310P-027. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-K60-C310S-028": "Artikelreferenz FS-K60-C310S-028. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-K60-CVC50-195P-029": "Artikelreferenz FS-K60-CVC50-195P-029. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FS-K60-CVC60-260S-030": "Artikelreferenz FS-K60-CVC60-260S-030. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-S35-ST370P-031": "Artikelreferenz FL-S35-ST370P-031. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-K60-CVC60-260S-090": "Artikelreferenz DC-K60-CVC60-260S-090. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "PC-STD-ST370P-091": "Artikelreferenz PC-STD-ST370P-091. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "PC-STD-ST370S-092": "Artikelreferenz PC-STD-ST370S-092. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "PC-STD-C260S-093": "Artikelreferenz PC-STD-C260S-093. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "PC-STD-C230P-094": "Artikelreferenz PC-STD-C230P-094. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "PC-STD-C260P-095": "Artikelreferenz PC-STD-C260P-095. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "PC-STD-C260S-096": "Artikelreferenz PC-STD-C260S-096. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "PC-STD-C310P-097": "Artikelreferenz PC-STD-C310P-097. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "PC-STD-C310S-098": "Artikelreferenz PC-STD-C310S-098. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "PC-STD-CVC50-195P-099": "Artikelreferenz PC-STD-CVC50-195P-099. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "PC-STD-CVC60-260S-100": "Artikelreferenz PC-STD-CVC60-260S-100. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-S35-ST370S-101": "Artikelreferenz FL-S35-ST370S-101. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-S35-C260S-102": "Artikelreferenz FL-S35-C260S-102. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-S35-C230P-103": "Artikelreferenz FL-S35-C230P-103. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-S35-C260P-104": "Artikelreferenz FL-S35-C260P-104. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-S35-C260S-105": "Artikelreferenz FL-S35-C260S-105. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-S35-C310P-106": "Artikelreferenz FL-S35-C310P-106. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-S35-C310S-107": "Artikelreferenz FL-S35-C310S-107. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-S35-CVC50P-108": "Artikelreferenz FL-S35-CVC50P-108. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-S35-CVC60S-109": "Artikelreferenz FL-S35-CVC60S-109. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-Q50-ST370P-110": "Artikelreferenz FL-Q50-ST370P-110. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-Q50-ST370S-111": "Artikelreferenz FL-Q50-ST370S-111. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-Q50-C260S-112": "Artikelreferenz FL-Q50-C260S-112. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-Q50-C230P-113": "Artikelreferenz FL-Q50-C230P-113. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-Q50-C260P-114": "Artikelreferenz FL-Q50-C260P-114. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-Q50-C260S-115": "Artikelreferenz FL-Q50-C260S-115. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-Q50-C310P-116": "Artikelreferenz FL-Q50-C310P-116. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-Q50-C310S-117": "Artikelreferenz FL-Q50-C310S-117. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-Q50-CVC50P-118": "Artikelreferenz FL-Q50-CVC50P-118. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-Q50-CVC60S-119": "Artikelreferenz FL-Q50-CVC60S-119. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-K60-ST370P-120": "Artikelreferenz FL-K60-ST370P-120. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-K60-ST370S-121": "Artikelreferenz FL-K60-ST370S-121. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-K60-C260S-122": "Artikelreferenz FL-K60-C260S-122. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-K60-C230P-123": "Artikelreferenz FL-K60-C230P-123. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-K60-C260P-124": "Artikelreferenz FL-K60-C260P-124. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-K60-C260S-125": "Artikelreferenz FL-K60-C260S-125. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-K60-C310P-126": "Artikelreferenz FL-K60-C310P-126. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-K60-C310S-127": "Artikelreferenz FL-K60-C310S-127. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-K60-CVC50P-128": "Artikelreferenz FL-K60-CVC50P-128. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "FL-K60-CVC60S-129": "Artikelreferenz FL-K60-CVC60S-129. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-S35-ST370P-130": "Artikelreferenz DC-S35-ST370P-130. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-S35-ST370S-131": "Artikelreferenz DC-S35-ST370S-131. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-S35-C260S-132": "Artikelreferenz DC-S35-C260S-132. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-S35-C230P-133": "Artikelreferenz DC-S35-C230P-133. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-S35-C260P-134": "Artikelreferenz DC-S35-C260P-134. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-S35-C260S-135": "Artikelreferenz DC-S35-C260S-135. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-S35-C310P-136": "Artikelreferenz DC-S35-C310P-136. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-S35-C310S-137": "Artikelreferenz DC-S35-C310S-137. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-S35-CVC50P-138": "Artikelreferenz DC-S35-CVC50P-138. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-S35-CVC60S-139": "Artikelreferenz DC-S35-CVC60S-139. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-Q50-ST370P-140": "Artikelreferenz DC-Q50-ST370P-140. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-Q50-ST370S-141": "Artikelreferenz DC-Q50-ST370S-141. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-Q50-C260S-142": "Artikelreferenz DC-Q50-C260S-142. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-Q50-C230P-143": "Artikelreferenz DC-Q50-C230P-143. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-Q50-C260P-144": "Artikelreferenz DC-Q50-C260P-144. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-Q50-C260S-145": "Artikelreferenz DC-Q50-C260S-145. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-Q50-C310P-146": "Artikelreferenz DC-Q50-C310P-146. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-Q50-C310S-147": "Artikelreferenz DC-Q50-C310S-147. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-Q50-CVC50P-148": "Artikelreferenz DC-Q50-CVC50P-148. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-Q50-CVC60S-149": "Artikelreferenz DC-Q50-CVC60S-149. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-K60-ST370P-150": "Artikelreferenz DC-K60-ST370P-150. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-K60-ST370S-151": "Artikelreferenz DC-K60-ST370S-151. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-K60-C260S-152": "Artikelreferenz DC-K60-C260S-152. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-K60-C230P-153": "Artikelreferenz DC-K60-C230P-153. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-K60-C260P-154": "Artikelreferenz DC-K60-C260P-154. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-K60-C260S-155": "Artikelreferenz DC-K60-C260S-155. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-K60-C310P-156": "Artikelreferenz DC-K60-C310P-156. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-K60-C310S-157": "Artikelreferenz DC-K60-C310S-157. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "DC-K60-CVC50P-158": "Artikelreferenz DC-K60-CVC50P-158. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "TWL-STD-12LBS-WHT-01": "Artikelreferenz TWL-STD-12LBS-WHT-01. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "TWL-MED-14LBS-WHT-02": "Artikelreferenz TWL-MED-14LBS-WHT-02. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "TWL-LRG-16LBS-WHT-03": "Artikelreferenz TWL-LRG-16LBS-WHT-03. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "TWL-LUX-18LBS-WHT-04": "Artikelreferenz TWL-LUX-18LBS-WHT-04. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "BC-C100-406S-01": "Artikelreferenz BC-C100-406S-01. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation.",
+    "BC-CAD-500S-02": "Artikelreferenz BC-CAD-500S-02. Messen Sie vor der Größenwahl die tatsächlich verwendete Matratze, das Kissen oder die Bettdecke. Regionale Bettgrößenbezeichnungen können abweichen. Vergleichen Sie Material, Muster, Maße und weitere Angaben in der Artikelspezifikation."
+  },
+  "selectionGuide": {
+    "fitTitle": "Passt dieses Spannbettlaken auf Ihre Matratze?",
+    "fitIntro": "Messen Sie vor dem Vergleich eines Lakens alle drei Maße einschließlich eines vorhandenen Toppers.",
+    "width": "Breite",
+    "length": "Länge",
+    "depth": "Höhe einschließlich Topper",
+    "fitNote": "Die Angaben 3,5, 5 und 6 ft bezeichnen die Breite. Prüfen Sie Länge und Gesamthöhe gesondert.",
+    "fitAction": "Bettlaken nach Ihren Maßen finden",
+    "diagram": "Abbildung mit den Messpositionen für Breite, Länge und Höhe einer Matratze",
+    "setTitle": "Stellen Sie Ihr Bettwäsche-Set zusammen",
+    "setIntro": "Wählen Sie zunächst ein passendes Bettlaken und anschließend die benötigten Kissenbezüge und den Bettbezug. Lassen Sie jede Stückzahl im Angebot aufführen.",
+    "sheet": "Spannbettlaken auswählen",
+    "pillow": "Kissenbezüge auswählen",
+    "duvet": "Bettbezug auswählen",
+    "sheetNote": "Mit den Matratzenmaßen und der Gesamthöhe einschließlich Topper abgleichen.",
+    "pillowNote": "Messen Sie jedes Kissen und nennen Sie die benötigte Anzahl an Bezügen.",
+    "duvetNote": "Mit Ihrer Bettdecke abgleichen. Bettbezug und Bettdecke sind separate Artikel.",
+    "browse": "Varianten ansehen",
+    "setAction": "Teile und Stückzahlen mitteilen",
+    "setNote": "Die Strichzeichnungen veranschaulichen die einzelnen Produktarten. Lieferumfang und Preise müssen durch ein Angebot bestätigt werden.",
+    "towelTitle": "Handtücher passend zur Nutzung auswählen",
+    "towelIntro": "Vergleichen Sie die Maße im ausgebreiteten Zustand, das angegebene Gewicht und die Pflegeanforderungen. Prüfen Sie anschließend ein tatsächliches Muster.",
+    "texture": "Frottierschlingen und Säume im Detail",
+    "textureNote": "Illustrative Frottierstruktur, kein Foto einer bestimmten SKU. Prüfen Sie vor der Auswahl ein tatsächliches Muster.",
+    "towelAction": "Badetücher und Badematten vergleichen",
+    "careAction": "Ratgeber zur ersten Wäsche lesen",
+    "steps": "Bettwäscheteile auswählen"
+  },
+  "_site": {
+    "copy": {
+      "nav": [
+        "Startseite",
+        "Kollektionen",
+        "Shop",
+        "Materialien",
+        "Größen",
+        "Hotels & Geschäftskunden",
+        "Kontakt"
+      ],
+      "titles": [
+        "Erholung, mit Bedacht gestaltet",
+        "Wählen Sie Ihre Bettwäsche",
+        "Bettwäschekatalog",
+        "Weiße Bettlaken",
+        "Farben anfragen",
+        "Stellen Sie Ihr Bettwäsche-Set zusammen",
+        "Handtücher für das Gastgewerbe",
+        "Ein praktischer Stoffratgeber",
+        "TENCEL™ verstehen",
+        "Messen für eine bessere Passform",
+        "Anfragen für Hotels und Geschäftskunden",
+        "Versand, Rückgabe & Pflege",
+        "Sprechen Sie mit SlumbaZEN",
+        "Das Wäschejournal"
+      ],
+      "intro": "Sorgfältig ausgewählte Textilien für erholsame Schlafzimmer und einladende Gästezimmer. Entdecken Sie den Katalog und fragen Sie nach den Details, die Ihnen wichtig sind.",
+      "shop": "Katalog entdecken",
+      "enquire": "Anfrage vorbereiten",
+      "copy": "Anfragedetails kopieren",
+      "copied": "Kopiert",
+      "email": "E-Mail-Anfrage öffnen",
+      "request": "Art der Anfrage",
+      "quote": "Angebot",
+      "sample": "Musteranfrage",
+      "quantity": "Menge",
+      "requirements": "Größen, Stückzahlen, gewünschtes Material, Lieferort und Termin",
+      "availability": "Die hinterlegten Katalogpreise werden in THB angezeigt. Lassen Sie sich vor der Bestellung den aktuellen Preis, die Verkaufseinheit, Verfügbarkeit und endgültigen Spezifikationen bestätigen.",
+      "representative": "Gemeinsam verwendetes Katalogfoto; lassen Sie sich vor der Bestellung den genauen Artikel und die Ausführung bestätigen.",
+      "illustration": "Illustratives redaktionelles Foto",
+      "all": "Alle",
+      "filter": "Produkte filtern",
+      "reset": "Zurücksetzen",
+      "results": "Artikel",
+      "empty": "Keine passenden Artikel. Versuchen Sie einen anderen Filter.",
+      "type": "Produktart",
+      "material": "Material",
+      "size": "Größe",
+      "color": "Farbe",
+      "white": "Weiß",
+      "plain": "Uni",
+      "striped": "Gestreift",
+      "price": "Preis (THB)",
+      "details": "Details ansehen",
+      "back": "Zurück zum Katalog",
+      "next": "Weiter",
+      "previous": "Zurück",
+      "homeText": "Beginnen Sie mit der gewünschten Größe und Ausführung. Entdecken Sie weiße Bettlaken in uni oder gestreift, Einzelteile und Handtücher und senden Sie uns Ihre konkrete Anfrage.",
+      "colorText": "Der aktuelle Katalog führt weiße Produkte. Nennen Sie uns Ihre gewünschte Farbe, Größe und Menge, damit wir eine passende Möglichkeit prüfen können. Mit der Anfrage wird weder die Lagerverfügbarkeit noch eine Farbanfertigung bestätigt.",
+      "setText": "Wählen Sie die benötigten Teile einzeln aus: Spannbettlaken, Kissenbezüge und bei Bedarf einen separaten Bettbezug. Lassen Sie sich vor der Bestellung alle enthaltenen Teile, ihre Größen und den Gesamtpreis schriftlich bestätigen. Ein Bettbezug enthält keine Bettdecke.",
+      "towelText": "Vergleichen Sie die Handtuchmaße mit dem Verwendungszweck und Ihrem Waschverfahren. Das Gewicht in Pfund pro Dutzend bezeichnet das gemeinsame Gewicht von zwölf Handtüchern und ist keine GSM-Angabe. Lassen Sie Gewichtsgrundlage, Menge, Preiseinheit und Maße für den konkreten Artikel bestätigen.",
+      "fabricText": "Baumwolle bezeichnet eine Faser; uni und gestreift beschreiben das Erscheinungsbild eines Stoffes. CVC ist eine Kategorie von Mischgeweben. Der genaue Baumwoll- und Polyesteranteil muss daher für jeden Artikel geprüft werden. „Soft-Tex“ ist eine Katalogbezeichnung und gibt keinen Aufschluss über die Faserzusammensetzung. Vergleichen Sie gleichartige Produkte anhand der Lieferantenspezifikation und, sofern verfügbar, eines Stoffmusters.",
+      "threadText": "Die Fadendichte ergibt sich aus der Anzahl der Kett- und Schussfäden auf einer festgelegten Messstrecke. Zählmethode und Einheit sollten angegeben sein. Unterschiedliche Messgrundlagen lassen sich nicht durch bloßes Ändern einer Zahl vergleichen. Fragen Sie nach der ursprünglichen Lieferantenspezifikation für den gewünschten Artikel.",
+      "tencelText": "TENCEL™ ist die Marke von Lenzing für Cellulosefasern, darunter Lyocell und Modal. Der Fasername allein sagt nichts über die Mischung, Bindung oder Pflegeanforderungen eines fertigen Stoffes aus. Fragen Sie vor der Auswahl Ihrer Bettwäsche nach der genauen Zusammensetzung und den zugehörigen Produktinformationen. Allgemeine Faserinformationen bestätigen weder die Zusammensetzung noch eine Zertifizierung eines SlumbaZEN-Produkts.",
+      "sizesText": "Messen Sie Breite, Länge und Gesamthöhe der Matratze einschließlich eines vorhandenen Toppers. Vergleichen Sie alle drei Maße mit dem jeweiligen Spannbettlaken. Die aktuellen Katalogangaben nennen Matratzenhöhen von 10 und 12 Zoll; eine allgemeine Passform für 14 Zoll gibt es nicht. Kissenbezüge, Nackenrollenbezüge und Bettbezüge müssen gesondert ausgemessen werden.",
+      "width": "Breite",
+      "length": "Länge",
+      "depth": "Matratzenhöhe",
+      "b2bText": "Beschreiben Sie Ihren Betrieb und nennen Sie Zimmerzahl, Stückzahlen, Bettmaße, gewünschten Stoff und Lieferort. Wählen Sie unten eine Angebots- oder Musteranfrage. Verfügbarkeit, Mindestmengen, Musterbedingungen und Liefertermin müssen vor einer verbindlichen Zusage bestätigt werden.",
+      "policyText": "Fordern Sie vor der Zahlung ein detailliertes Angebot an, das Versandkosten, mögliche Voraussetzungen für kostenlosen Versand, voraussichtlichen Liefertermin, Bedingungen für Sonderartikel und geltende Gewährleistung bestätigt. Lassen Sie bei Rückgaben Voraussetzungen, Zuständigkeit für den Rückversand sowie Art und Zeitpunkt einer Erstattung schriftlich bestätigen. Bewahren Sie das Angebot auf. Kontaktieren Sie uns mit Bestellreferenz und Fotos, wenn ein Artikel beschädigt ankommt.",
+      "contactText": "Nutzen Sie die folgenden Kontaktdaten, um ein Produkt oder Angebot zu besprechen. Bitte stimmen Sie Besuche und Abholungen vor Ihrer Anreise ab.",
+      "address": "919/1 JTC Building, B1-BB038, Silom 19, Silom Road, Bangrak, Bangkok 10500, Thailand",
+      "map": "Diese Adresse auf Google Maps suchen",
+      "phone": "Anrufen",
+      "articles": [
+        "So pflegen Sie Ihre Bettlaken",
+        "Baumwolle, Bindung und Fadendichte",
+        "Handtücher für Gästezimmer auswählen"
+      ],
+      "care": [
+        "Beginnen Sie mit dem Pflegeetikett. Trennen Sie Weißes von Buntwäsche und Bettlaken von Teilen mit Reißverschlüssen oder Haken, die am Stoff hängen bleiben können. Behandeln Sie Flecken zeitnah mit einem für das Textil geeigneten Verfahren. Mischen Sie keine Reinigungschemikalien.",
+        "Dosieren Sie Waschmittel passend zu Beladung und örtlichen Wasserbedingungen. Lassen Sie ausreichend Platz zum Spülen. Richten Sie Temperatur, Bleichen und Trocknung nach dem Etikett, statt dieselben Regeln auf alle Stoffe anzuwenden.",
+        "Lassen Sie die Wäsche vor dem Falten vollständig trocknen und lagern Sie sie sauber und trocken. Setzen Sie Wäsche im Wechsel ein und prüfen Sie Säume und Gummizüge. Fragen Sie bei Ihrer Anfrage nach den Pflegehinweisen für das konkrete Produkt."
+      ],
+      "cotton": [
+        "Faserbezeichnung und Bindung beschreiben unterschiedliche Dinge. Baumwolle bezeichnet die Faser; die Bindung beschreibt, wie sich die Garne kreuzen. Ein Streifenmuster allein belegt weder Zusammensetzung noch Fadendichte.",
+        "Vergleichen Sie Lieferantenspezifikationen mit derselben Messmethode. Die Fadendichte setzt sich aus der Anzahl der Kett- und Schussfäden auf einer festgelegten Messstrecke zusammen. Die angegebene Einheit und die Zählweise bei gezwirnten Garnen sind entscheidend. Eine höhere Zahl allein garantiert keine bessere Qualität.",
+        "Betrachten Sie Komfort, Pflege und Passform gemeinsam. Fragen Sie nach genauer Mischung, Bindung, Maßen und Pflegeetikett und prüfen Sie, sofern verfügbar, ein geeignetes Muster. Kontrollieren Sie Kissenbezüge und Bettlaken beim Zusammenstellen eines Sets gesondert."
+      ],
+      "towels": [
+        "Beginnen Sie mit dem Verwendungszweck: Händetrocknen, Baden und häufiger Gästewechsel stellen unterschiedliche Anforderungen an Maße und Handhabung. Stimmen Sie Handtücher auf Regale, Wäschereiausstattung und Trocknungskapazität ab.",
+        "Pfund pro Dutzend ist eine Gewichtsangabe für eine Gruppe von zwölf Handtüchern. GSM bezeichnet die Masse pro Quadratmeter. Für eine Umrechnung benötigen Sie die Maße jedes Handtuchs und eine einheitliche Gewichtsgrundlage. Vergleichen Sie die Zahlen nicht direkt.",
+        "Nennen Sie für ein Angebot Maße, Stückzahl, Verwendungszweck und Lieferort. Fragen Sie, ob der Preis pro Stück oder pro Dutzend gilt, und lassen Sie die Pflegehinweise bestätigen. Testen Sie Wasch- und Trocknungsverhalten nach Möglichkeit mit einem geeigneten Muster."
+      ],
+      "published": "Veröffentlicht",
+      "notFound": "Seite nicht gefunden",
+      "sendNote": "Kopieren und prüfen Sie die Angaben und rufen Sie uns anschließend an, um Ihre Anfrage zu besprechen. Das Öffnen einer Kontaktfunktion löst keine Bestellung aus."
+    },
+    "materialComparison": [
+      "Materialbezeichnungen vergleichen",
+      "Was die Bezeichnung aussagt",
+      "Eine Faserbezeichnung; lassen Sie sich die Zusammensetzung des fertigen Produkts bestätigen.",
+      "Eine Kategorie von Baumwoll-Polyester-Mischungen; lassen Sie sich die genauen Anteile bestätigen.",
+      "Eine Katalogbezeichnung; die Zusammensetzung muss gesondert bestätigt werden.",
+      "Eine Marke für Lyocell- und Modalfasern; lassen Sie sich die genaue Faserart und Mischung bestätigen."
+    ],
+    "delivery": [
+      "Anfrage senden",
+      "Ihr Name",
+      "E-Mail-Adresse für unsere Antwort",
+      "Anfrage senden",
+      "Wird gesendet …",
+      "Ihre Anfrage ist eingegangen. Dies ist keine Bestellbestätigung. Verfügbarkeit, Preis und Liefertermin müssen noch bestätigt werden.",
+      "Der Eingang konnte nicht bestätigt werden. Ihre Angaben sind weiterhin vorhanden. Versuchen Sie es erneut oder kopieren Sie die Nachricht und kontaktieren Sie uns.",
+      "Wir verwenden Ihre Kontaktdaten und Anforderungen, um auf diese Anfrage zu antworten. Die Nachricht wird über unseren Website-Host Netlify verarbeitet und gespeichert. Bitte geben Sie keine sensiblen Informationen an.",
+      "Tragen Sie vor dem Senden oben die Stückzahlen ein.",
+      "Zurück zu SlumbaZEN",
+      "Weiter stöbern"
+    ],
+    "photography": {
+      "short": "Illustrative Raumgestaltung",
+      "detail": "Illustrative Raumgestaltung, kein Foto dieser konkreten SKU. Vergleichen Sie anhand der angegebenen Spezifikationen."
+    },
+    "shopping": {
+      "finder": "Passende Bettwäsche finden",
+      "finderIntro": "Beginnen Sie mit den bekannten Maßen. Vergleichen Sie Katalogvarianten und lassen Sie die übrigen Spezifikationen vor der Bestellung bestätigen.",
+      "width": "Nennbreite der Matratze",
+      "depth": "Höhe von Matratze + Topper (cm)",
+      "family": "Materialgruppe",
+      "finish": "Erscheinungsbild",
+      "any": "Beliebig",
+      "show": "Varianten finden",
+      "match": "Katalogvarianten",
+      "matchNote": "Dies ist eine Vorauswahl; die Passform ist noch nicht bestätigt. Matratzenlänge, Fertigmaße und Fertigungstoleranzen müssen noch geklärt werden.",
+      "noMatch": "Keine Katalogvariante entspricht dieser Auswahl. Passen Sie die Angaben an oder nennen Sie Ihre Maße in einer Anfrage.",
+      "compare": "Vergleichen",
+      "selected": "Ausgewählt",
+      "remove": "Entfernen",
+      "clear": "Alle löschen",
+      "compareTitle": "Ihr Vergleich",
+      "compareIntro": "Vergleichen Sie bis zu drei Produkte anhand derselben Katalogangaben. Fehlende Spezifikationen bleiben unbestätigt.",
+      "limit": "Sie können bis zu drei Produkte vergleichen. Entfernen Sie eines, um ein anderes hinzuzufügen.",
+      "close": "Schließen",
+      "quoteSelected": "Anfrage für diese Artikel vorbereiten",
+      "recentClear": "Zuletzt angesehene Artikel löschen",
+      "sessionNote": "Ihre Auswahl bleibt für diese Sitzung in diesem Browser-Tab gespeichert. Sie können sie jederzeit löschen.",
+      "property": "Art des Betriebs",
+      "rooms": "Anzahl der Zimmer",
+      "destination": "Lieferort",
+      "timing": "Gewünschter Liefertermin",
+      "dimensions": "Benötigte Maße / Spezifikationen",
+      "optional": "Optional",
+      "hotel": "Hotel",
+      "resort": "Resort",
+      "apartment": "Serviced Apartment",
+      "home": "Privathaushalt",
+      "other": "Sonstiges",
+      "choose": "Auswählen",
+      "search": "Katalog durchsuchen",
+      "searchPlaceholder": "SKU oder Produktname",
+      "clearDraft": "Anfrageentwurf löschen",
+      "draftNote": "Prüfen oder kopieren Sie Ihre Nachricht und senden Sie Ihre Anfrage anschließend über das folgende Formular. Eine Anfrage löst keine Bestellung aus.",
+      "selection": "Ausgewählte Produkte",
+      "quantityError": "Geben Sie eine ganze Zahl zwischen 1 und 1.000.000 ein.",
+      "copyError": "Kopieren war nicht möglich. Markieren und kopieren Sie die folgende Nachricht.",
+      "heroKicker": "Komfort mit leisen Tönen",
+      "heroTitle": "Raum für erholsame Momente.",
+      "heroIntro": "Sorgfältig ausgewählte Bettwäsche für Ihr Schlafzimmer und die Räume, in denen Sie Gäste willkommen heißen. Entdecken Sie die Details, auf die es Ihnen bei der Auswahl ankommt.",
+      "heroShop": "Kollektion entdecken",
+      "heroHotel": "Für Hotels & Gastgewerbe",
+      "heroAlt": "Illustratives Schlafzimmer mit elfenbeinfarbener Bettwäsche im sanften Morgenlicht",
+      "finderAlt": "Illustrative Darstellung gefalteter Bettwäschemuster und eines Maßbands",
+      "widthMatch": "Die Katalogbreite entspricht Ihrer Auswahl",
+      "depthMatch": "Die angegebene Matratzenhöhe deckt Ihr eingegebenes Maß ab",
+      "category": "Produktart",
+      "viewAll": "Alle Treffer ansehen",
+      "confirmed": "Details prüfen",
+      "prepare": "Ihre Anfrage vorbereiten",
+      "emptyCompare": "Wählen Sie Produkte aus dem Katalog, um einen Vergleich zu beginnen.",
+      "fitNote": "Messen Sie Breite, Länge und Höhe einschließlich eines vorhandenen Toppers. Regionale Bettgrößenbezeichnungen allein bestätigen keine Passform.",
+      "finderLength": "Matratzenlänge (cm)",
+      "finderLengthNote": "Diese Länge wird in Ihre Anfrage übernommen. Lassen Sie vor der Bestellung eines ausgewählten Artikels die tatsächliche Lakenlänge bestätigen.",
+      "comparisonScroll": "Seitlich scrollen, um die anderen Produkte anzusehen."
+    },
+    "spec": {
+      "specs": "Produktspezifikationen",
+      "recommendation": "Hinweis zu diesem Artikel",
+      "width": "Breite",
+      "length": "Länge",
+      "nominal": "Nennbreite der Matratze",
+      "fit": "Angegebene Matratzenhöhe",
+      "size": "Im Katalog angegebene Maße",
+      "thread": "Fadendichte",
+      "threadPending": "Fragen Sie vor der Bestellung nach der Fadendichte pro Quadratzoll und der Zählmethode des Lieferanten.",
+      "weight": "Angegebenes Gewicht",
+      "weightPending": "Lassen Sie vor der Bestellung bestätigen, ob dieses Gewicht pro Dutzend (12 Handtücher) oder für eine andere Einheit gilt. Es handelt sich nicht um GSM.",
+      "confirm": "Bitte bestätigen lassen",
+      "inch": "Zoll",
+      "cm": "cm",
+      "lb": "lb",
+      "care": "Pflegeanforderungen",
+      "careText": "Beachten Sie das Pflegeetikett des jeweiligen Artikels zu Waschverfahren, Temperatur und Trocknung. Prüfen Sie die Eignung, bevor Sie ihn in einem Hotelwäschereisystem einsetzen.",
+      "contents": "Lieferumfang und Verkaufsmenge",
+      "pack": "Diese Seite beschreibt eine Produktart. Lassen Sie sich die Menge je Verkaufspackung und alle enthaltenen Teile im Angebot bestätigen.",
+      "questions": "Fragen vor der Auswahl",
+      "qSize": "Welche Größe hat dieser Artikel?",
+      "qCount": "Sind die Grundlagen der Fadendichte oder des Handtuchgewichts bestätigt?",
+      "qSet": "Was ist enthalten und wie bestelle ich?",
+      "pillow": "Prüfen Sie vor der Auswahl Verschlussart und Kissenmaße.",
+      "bolster": "Klären Sie, ob sich die Maße auf den flach liegenden Stoff oder den Umfang beziehen. Behandeln Sie sie nicht als Durchmesser.",
+      "related": "Ähnliche Artikel vergleichen",
+      "viewImage": "Foto vergrößern",
+      "close": "Foto schließen",
+      "guide": "Auf dieser Seite",
+      "top": "Nach oben",
+      "recent": "Zuletzt angesehen"
+    },
+    "catalogue": {
+      "price": "Katalogpreis",
+      "salesUnit": "Verkaufseinheit",
+      "salesPending": "Lassen Sie bestätigen, ob der Preis pro Stück, Packung oder Dutzend gilt.",
+      "note": "Zu bestätigende Details",
+      "pillowNote": "Der Katalog nennt 20 × 30 × 6 Zoll. Klären Sie vor dem Abgleich mit Ihrem Kissen, was das Maß von 6 Zoll bezeichnet.",
+      "fittedNote": "Die Nenngröße bezeichnet die Matratzenbreite. Messen Sie Matratzenlänge und Gesamthöhe einschließlich Topper und lassen Sie anschließend die Fertigmaße des Lakens bestätigen.",
+      "countBasis": "Die Fadendichten stammen aus dem Katalog; die Angabe pro Quadratzoll wurde vom Inhaber bestätigt. Fragen Sie beim Artikelvergleich nach der Zählmethode des Lieferanten."
+    },
+    "productLabels": {
+      "Fitted Sheet": "Spannbettlaken",
+      "Flat Sheet": "Bettlaken",
+      "Duvet Cover": "Bettbezug",
+      "Pillow Case": "Kissenbezug",
+      "Bolster Case": "Nackenrollenbezug",
+      "Bedding Set": "Bettwäsche-Set",
+      "Towel": "Handtuch",
+      "Soft-Tex": "Soft-Tex",
+      "Cotton": "Baumwolle",
+      "Cotton towel": "Baumwollhandtuch",
+      "CVC blend": "CVC-Mischgewebe",
+      "Plain": "Uni",
+      "Striped": "Gestreift",
+      "White": "Weiß",
+      "Standard Pillowcase": "Standard-Kissenbezug",
+      "3.5 ft (10\" depth)": "3,5 ft (Matratzenhöhe 10 Zoll)",
+      "5 ft (10\" depth)": "5 ft (Matratzenhöhe 10 Zoll)",
+      "6 ft (12\" depth)": "6 ft (Matratzenhöhe 12 Zoll)"
+    },
+    "productUnits": {
+      "for": "für",
+      "ft": "ft",
+      "inch": "Zoll",
+      "depth": "Matratzenhöhe"
+    },
+    "productTemplates": {
+      "description": "{{type}}, {{size}}, {{pattern}}, aus der Materialgruppe {{material}}. Artikelreferenz {{sku}}.",
+      "meta": "{{type}} {{size}} · {{material}} · {{pattern}}. Spezifikationen ansehen und ein Angebot für {{sku}} anfragen.",
+      "reference": "Geben Sie in Ihrer Anfrage die Artikelreferenz {{sku}} an.",
+      "tips": {
+        "fittedSheet": "Messen Sie Breite, Länge und Gesamthöhe der Matratze einschließlich Topper. Lassen Sie sich die Passform von uns bestätigen.",
+        "flatSheet": "Vergleichen Sie die Stoffmaße mit Ihrer Matratze und berücksichtigen Sie eine Zugabe zum Einschlagen unter die Matratze.",
+        "duvetCover": "Gleichen Sie den Bezug mit Ihrer tatsächlichen Bettdecke ab und fragen Sie nach dem Verschluss. Die Bettdecke ist nicht enthalten.",
+        "pillowCase": "Prüfen Sie die Kissenmaße und fragen Sie, was das dritte Maß im Katalog bezeichnet.",
+        "bolsterCase": "Klären Sie, ob die Maße flach gemessen sind oder den Umfang bezeichnen. Behandeln Sie sie nicht als Durchmesser.",
+        "towel": "Lassen Sie sich Gewicht pro Dutzend und Verkaufseinheit bestätigen. Pfund pro Dutzend ist keine GSM-Angabe."
+      }
+    },
+    "ui": {
+      "routeLoading": "Seite wird geladen …",
+      "routeError": "Diese Seite konnte nicht geladen werden. Bitte versuchen Sie es erneut.",
+      "retry": "Erneut versuchen",
+      "toolsError": "Die Seitenfunktionen konnten nicht geladen werden. Bitte laden Sie die Seite neu.",
+      "pagination": "Seitenauswahl der Suchergebnisse",
+      "footer": [
+        "Kontaktstelle in Bangkok · Jewelry Trade Center",
+        "In Google Maps öffnen",
+        "Über WhatsApp kontaktieren"
+      ],
+      "attributes": [
+        "Bindung und Erscheinungsbild",
+        "Uni und gestreift beschreiben das sichtbare Erscheinungsbild. Sie belegen keine Perkal- oder Satinbindung. Fragen Sie nach der Konstruktion dieses konkreten Artikels.",
+        "Eigenschaften vergleichen"
+      ],
+      "originalGallery": [
+        "Ursprüngliche Bildergalerie entdecken",
+        "Referenzbilder von der ursprünglichen Website. Lassen Sie sich vor der Bestellung den tatsächlichen Artikel und die Ausführung bestätigen."
+      ],
+      "heroCaption": "Illustrative Raumgestaltung",
+      "contact": {
+        "eyebrow": "Komfort beginnt mit einem Gespräch",
+        "heroAlt": "Warmes Tageslicht auf einem elfenbeinfarbenen Bett und Stoffmustern auf einem Holztisch",
+        "detailAlt": "Gefaltete Bettwäsche und ein Maßband auf einem Holztisch",
+        "detailTitle": "Sprechen wir über Größe, Stoff und den täglichen Einsatz",
+        "detailText": "Nennen Sie uns Ihre Matratzenmaße, Stückzahlen und den Verwendungszweck oder die Produktcodes Ihrer engeren Auswahl. So können wir die Details prüfen und ein passendes Angebot vorbereiten.",
+        "caption": "Illustrative Raumgestaltung"
+      },
+      "hospitality": {
+        "title": "Durchdachte Räume für Ihre Gäste",
+        "intro": "Redaktionelle Bilder als Anregung zur Auswahl von Bettwäsche und Badtextilien für Gästeunterkünfte. Die Szenen sind illustrativ und zeigen weder benannte Hotelprojekte noch eine bestimmte Produkt-SKU.",
+        "items": [
+          {
+            "title": "Ein Gästezimmer, bereit für die Ankunft",
+            "alt": "Warm gestaltetes Hotelzimmer mit weiß bezogenem Bett und natürlichem Fensterlicht",
+            "description": "Betrachten Sie, wie Textilstruktur, Farbe und Proportionen im Raum wirken."
+          },
+          {
+            "title": "Das Bett vorbereiten",
+            "alt": "Hände einer Hotelmitarbeiterin schlagen ein weißes Bettlaken unter die Matratze ein",
+            "description": "Wählen Sie Wäsche mit Blick auf die Bettmaße und die tatsächlichen Arbeitsabläufe beim Bettenmachen."
+          },
+          {
+            "title": "Badtextilien im Einsatz",
+            "alt": "Weiße, gefaltete Handtücher auf einem Waschtisch aus Stein in einem Hotelbad",
+            "description": "Stimmen Sie Maße und Stückzahlen auf die Nutzung durch Gäste und Ihre Waschzyklen ab."
+          }
+        ]
+      }
+    }
+  }
+}

@@ -111,7 +111,7 @@ const WhiteSheetsPage: React.FC = () => {
                     {t('whiteSheetsPage.ctaTitle')}
                   </h2>
                   <div className="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6 mt-10">
-                    <Button to={`${langPrefix}/contact?subject=InquiryWhiteBedding`} variant="secondary" size="large">
+                    <Button to={`${langPrefix}/contact/?subject=InquiryWhiteBedding`} variant="secondary" size="large">
                       {t('whiteSheetsPage.ctaButtonContact')}
                     </Button>
                     <Button to={`${langPrefix}/collections`} variant="outline" size="large" className="!border-white !text-white hover:!bg-white hover:!text-brand-dark">

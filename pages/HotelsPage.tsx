@@ -190,7 +190,7 @@ export default function HotelsPage() {
     { titleKey: "hotelsPage.whyChooseUs.card3.title", contentKey: "hotelsPage.whyChooseUs.card3.content" },
     { titleKey: "hotelsPage.whyChooseUs.card4.title", contentKey: "hotelsPage.whyChooseUs.card4.content" },
     { titleKey: "hotelsPage.whyChooseUs.card5.title", contentKey: "hotelsPage.whyChooseUs.card5.content" },
-    { titleKey: "hotelsPage.whyChooseUs.card6.title", contentKey: "hotelsPage.whyChooseUs.card6.content", buttonTo: "/contact?subject=RequestSamplesB2B", buttonKey: "hotelsPage.whyChooseUs.card6.button" },
+    { titleKey: "hotelsPage.whyChooseUs.card6.title", contentKey: "hotelsPage.whyChooseUs.card6.content", buttonTo: "/contact/?subject=RequestSamplesB2B", buttonKey: "hotelsPage.whyChooseUs.card6.button" },
   ];
 
   const serviceJsonLd = {
@@ -322,7 +322,7 @@ export default function HotelsPage() {
                   {t('hotelsPage.cta.description')}
                 </p>
                 <div className="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6 rtl:space-x-reverse">
-                  <Button to={`${langPrefix}/contact?subject=B2BInquiry`} variant="secondary" size="large">
+                  <Button to={`${langPrefix}/contact/?subject=B2BInquiry`} variant="secondary" size="large">
                     {t('hotelsPage.cta.button1')}
                   </Button>
                   <Button to="tel:+66818519922" variant="outline" size="large" className="!border-white !text-white hover:!bg-white hover:!text-brand-dark">

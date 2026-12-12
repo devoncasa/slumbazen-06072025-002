@@ -114,7 +114,7 @@ const CollectionsPage: React.FC = () => {
           </header>
 
           <section id="shop-by-category" aria-labelledby="shop-by-category-heading">
-            <h2 id="shop-by-category-heading" className="sr-only">Shop by Category</h2>
+            <h2 id="shop-by-category-heading" className="sr-only">{t('collectionsPage.mainTitle')}</h2>
             <div className="stitched-category-grid">
               {categories.map((category, index) => (
                 <CategoryCard key={category.titleKey} first={index === 0} {...category} />

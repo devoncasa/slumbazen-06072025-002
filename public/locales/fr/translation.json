@@ -1197,7 +1197,8 @@
       "Nous utilisons vos coordonnées et vos besoins pour répondre à cette demande. Le message est traité et conservé par notre hébergeur Netlify. Évitez toute information sensible.",
       "Renseignez correctement les quantités ci-dessus avant l’envoi.",
       "Retour à SlumbaZEN",
-      "Continuer la visite"
+      "Continuer la visite",
+      "Votre demande est trop longue. Raccourcissez votre message ou répartissez-le en plusieurs demandes avant l’envoi."
     ],
     "photography": {
       "short": "Mise en scène illustrative",

@@ -193,7 +193,7 @@
   },
   "contactPage": {
     "mainTitle": "Hubungi Slumba ZEN",
-    "subtitle": "Kami siap membantu Anda, baik untuk pertanyaan produk, permintaan penawaran B2B, maupun rencana kunjungan ke ruang pamer kami.",
+    "subtitle": "Hubungi kami melalui kontak di bawah untuk pertanyaan produk atau penawaran bagi usaha Anda. Konfirmasikan jadwal kunjungan dan pengambilan barang sebelum datang.",
     "detailsTitle": "Informasi Kontak dan Lokasi",
     "legalNameEntity": "Slumba ZEN",
     "addressLabel": "Alamat",
@@ -1202,7 +1202,8 @@
       "Kami menggunakan informasi kontak dan kebutuhan yang Anda berikan untuk menjawab pertanyaan ini. Pesan diproses dan disimpan melalui penyedia hosting situs kami, Netlify. Hindari menyertakan informasi sensitif.",
       "Lengkapi jumlah di atas sebelum mengirim.",
       "Kembali ke SlumbaZEN",
-      "Lanjutkan menjelajah"
+      "Lanjutkan menjelajah",
+      "Pesan ini terlalu panjang. Ringkas kebutuhan Anda atau bagi menjadi beberapa pesan sebelum mengirimkannya."
     ],
     "photography": {
       "short": "Ilustrasi penataan",

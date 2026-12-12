@@ -193,7 +193,7 @@
   },
   "contactPage": {
     "mainTitle": "Contact Slumba ZEN",
-    "subtitle": "We'd love to hear from you. Whether you have a question about our products, need a B2B quote, or want to visit our showroom, our team is ready to help.",
+    "subtitle": "Ask us about products or a business quotation. Please confirm visit and collection arrangements before travelling.",
     "detailsTitle": "Contact Information and Location",
     "legalNameEntity": "Slumba ZEN",
     "addressLabel": "Address",
@@ -897,8 +897,8 @@
         "explanation": "Separate colors and textile types. Match detergent dosage to the machine and water conditions."
       },
       "tip2": {
-        "title": "Avoid bleach or optical brighteners",
-        "explanation": "Harsh chemicals like bleach and optical brighteners can damage the cotton fibers, reducing the towel's lifespan and softness. For long-term durability and guest safety, we recommend using a mild, bleach-free detergent."
+        "title": "Use bleach only if the care label allows it",
+        "explanation": "Follow the care label and the supplier’s instructions for the selected item. Confirm any bleaching or optical-brightening treatment before use, including the product, dosage and laundry process."
       },
       "tip3": {
         "title": "Dry according to the item’s care label",

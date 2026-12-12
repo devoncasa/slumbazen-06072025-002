@@ -784,9 +784,9 @@
       "keywords": "Chọn ga, vỏ gối và vỏ chăn thành bộ"
     },
     "towels": {
-      "title": "Khăn tắm và thảm khăn khách sạn",
-      "description": "So sánh kích thước khăn tắm và thảm khăn phòng tắm, trọng lượng và cơ sở tính cần xác nhận. Xem hướng dẫn giặt lần đầu và chăm sóc cho phòng khách.",
-      "keywords": "Khăn tắm và thảm khăn khách sạn"
+      "title": "Khăn tắm và thảm chân khách sạn",
+      "description": "So sánh kích thước khăn tắm và thảm chân khách sạn, cùng trọng lượng và đơn vị tính cần xác nhận. Xem hướng dẫn giặt lần đầu và bảo quản đồ vải dùng trong phòng nghỉ.",
+      "keywords": "Khăn tắm và thảm chân khách sạn"
     },
     "blog": {
       "title": "Cẩm nang chăn ga và khăn cho cơ sở lưu trú",
@@ -831,7 +831,7 @@
   },
   "towelsPage": {
     "mainTitle": "Khăn dùng cho khách sạn",
-    "mainDescription": "So sánh kích thước khăn tắm và thảm khăn phòng tắm, trọng lượng và cơ sở tính cần xác nhận. Xem hướng dẫn giặt lần đầu và chăm sóc cho phòng khách.",
+    "mainDescription": "So sánh kích thước khăn tắm và thảm chân khách sạn, cùng trọng lượng và đơn vị tính cần xác nhận. Xem hướng dẫn giặt lần đầu và bảo quản đồ vải dùng trong phòng nghỉ.",
     "suitability": "Gợi ý sử dụng",
     "bathTowel": {
       "name": "Khăn tắm khách sạn",
@@ -851,10 +851,10 @@
       "variant4_suitability": "Cân đối độ dày với công suất làm khô"
     },
     "bathMat": {
-      "name": "Thảm khăn phòng tắm khách sạn",
-      "description": "Thảm khăn thấm nước sau khi tắm và nên được giặt riêng. Không mặc định thảm cotton có tính chống trượt khi chưa có thông tin hỗ trợ.",
-      "techTip": "Gợi ý: giặt thảm khăn riêng với khăn tắm.",
-      "variant1_name": "Thảm khăn dệt Jacquard",
+      "name": "Thảm chân phòng tắm khách sạn",
+      "description": "Thảm chân giúp thấm nước sau khi tắm và nên được giặt riêng với khăn tắm. Không mặc định thảm cotton có khả năng chống trượt khi chưa có thông tin xác nhận.",
+      "techTip": "Gợi ý: giặt thảm chân riêng với khăn tắm.",
+      "variant1_name": "Thảm chân dệt jacquard",
       "variant1_spec": "18 × 28 inch, 8 lb. Xác nhận cơ sở trọng lượng và kích thước trước khi mua.",
       "variant1_suitability": "Chọn theo nhu cầu cơ sở lưu trú"
     },
@@ -1080,7 +1080,7 @@
     "towelIntro": "So sánh số đo khi trải ra, trọng lượng và yêu cầu giặt sấy rồi xem mẫu thực tế.",
     "texture": "Cận cảnh vòng sợi và đường viền",
     "textureNote": "Ảnh minh họa bề mặt khăn, chưa phải ảnh một mã hàng cụ thể. Xem mẫu thực tế trước khi chọn.",
-    "towelAction": "So sánh khăn tắm và thảm khăn",
+    "towelAction": "So sánh khăn tắm và thảm chân",
     "careAction": "Đọc hướng dẫn giặt lần đầu",
     "steps": "Chọn từng món đồ giường"
   },
@@ -1305,7 +1305,8 @@
       "Chúng tôi dùng thông tin liên hệ và nhu cầu bạn cung cấp để trả lời yêu cầu này. Nội dung được xử lý và lưu qua Netlify, đơn vị lưu trữ website. Vui lòng không cung cấp thông tin nhạy cảm.",
       "Điền đúng số lượng bên trên trước khi gửi.",
       "Về SlumbaZEN",
-      "Tiếp tục xem sản phẩm"
+      "Tiếp tục xem sản phẩm",
+      "Yêu cầu này quá dài. Vui lòng rút gọn nội dung hoặc chia thành nhiều yêu cầu trước khi gửi."
     ],
     "photography": {
       "short": "Ảnh minh họa không gian",

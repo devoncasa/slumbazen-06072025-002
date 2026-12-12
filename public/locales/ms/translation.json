@@ -193,7 +193,7 @@
   },
   "contactPage": {
     "mainTitle": "Hubungi Slumba ZEN",
-    "subtitle": "Hubungi kami jika anda mempunyai soalan tentang produk, memerlukan sebut harga B2B atau ingin melawat bilik pameran. Pasukan kami sedia membantu.",
+    "subtitle": "Hubungi kami melalui maklumat di bawah untuk pertanyaan produk atau sebut harga perniagaan. Sila sahkan urusan lawatan dan pengambilan barang sebelum datang.",
     "detailsTitle": "Maklumat hubungan dan lokasi",
     "legalNameEntity": "Slumba ZEN",
     "addressLabel": "Alamat",
@@ -1202,7 +1202,8 @@
       "Kami menggunakan maklumat hubungan dan keperluan yang anda berikan untuk menjawab pertanyaan ini. Mesej diproses dan disimpan melalui penyedia hos laman web kami, Netlify. Elakkan menyertakan maklumat sensitif.",
       "Lengkapkan kuantiti di atas sebelum menghantar.",
       "Kembali ke SlumbaZEN",
-      "Teruskan melihat produk"
+      "Teruskan melihat produk",
+      "Pertanyaan ini terlalu panjang. Ringkaskan keperluan anda atau bahagikan kepada beberapa pertanyaan sebelum menghantar."
     ],
     "photography": {
       "short": "Ilustrasi penggayaan",

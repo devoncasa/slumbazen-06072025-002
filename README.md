@@ -395,3 +395,18 @@ Catalogue pages use `/LANG/gallery/page/2/` through `/12/`, each with the correc
 `/api/enquiry` uses a strongly consistent Netlify Blobs receipt claim to prevent automatic duplicate forwards. The client retains the same reference across retries in the tab. An ambiguous upstream response remains unconfirmed rather than forwarding again. A confirmed receipt requires an accepted form response. Netlify Forms remains the receiving system. Preview requests cannot submit production enquiries. The receipt store retains only a digest, state and timestamp, with hourly cleanup after seven days; names/email/messages stay in the existing Forms workflow. The receiving/notification policy still requires owner-approved retention details. Roll back by reverting the relevant Git change and rebuilding through CI.
 
 Run `npm run check` for generated pages, interactions, pagination and server retry tests. Export approved public chat records using `npm run export:chat -- /absolute/path/to/kris-portfolio-chatbot`, after committing the storefront release. This updates only `service/slumbazen-catalogue.json` in the shared backend checkout; review, test and release that repository separately. No API credential is added to the storefront. Supplier facts remain unconfirmed unless supported by current owner/supplier records; a historical draft quotation is not a universal catalogue policy.
+
+## Enquiry resilience audit, 13 December 2026
+
+The client keeps a non-personal signature hash and receipt in memory as well as
+optional session storage, so blocked storage cannot create a fresh reference on
+a same-document retry. The original 24-hour creation time is retained. With
+storage unavailable, a reload cannot preserve this in-memory fallback. The
+native no-JavaScript Netlify Forms fallback does not use receiver-side UUID
+deduplication. Lead confirmation is also guarded in memory.
+
+Browser and server share `shared/enquiryLimits.mjs`: 16,000 message characters
+and 65,536 encoded body bytes. An oversized request stays in the form with
+localized correction guidance; it is not dispatched. No production lead is
+submitted by the regression fixtures. Revert this change through Git and CI
+to roll back; no new environment variables are required.

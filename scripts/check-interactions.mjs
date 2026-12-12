@@ -58,6 +58,8 @@ assert.equal(findBedding({...baseFit,width:'65'}).length,0);
 for(const lang of ['th','en','zh','ar','hi','nl','fr','lo','vi','de','ja','ko','id','ms','es','zh-hant']){assert.equal(Object.keys(shoppingCopy[lang]).length,Object.keys(shoppingCopy.en).length);assert.equal(deliveryWords[lang].length,deliveryWords.en.length);}
 await mount('/en/bedding-finder/','en');await change(document.querySelector('.finder-fields select'),'60');await change(document.querySelector('.finder-fields input'),'25');await act(async()=>document.querySelector('.bedding-finder form').dispatchEvent(new dom.window.Event('submit',{bubbles:true,cancelable:true})));assert(document.querySelector('.finder-results').textContent.includes('not confirmed fits'));assert(document.querySelector('.finder-results .product-card'));
 await mount('/en/gallery/','en');await change(document.querySelector('input[type="search"]'),'PC-STD-ST370P-091');assert.equal(document.querySelectorAll('.product-card').length,1);assert(window.location.search.includes('q=PC-STD-ST370P-091'));assert.equal(document.head.querySelector('meta[name="robots"]').content,'noindex, follow');
+await mount('/en/gallery/page/2/?q=cotton','en');await click(document.querySelector('.filters button'));assert.equal(window.location.pathname,'/en/gallery/');assert.equal(window.location.search,'');assert.equal(document.querySelector('.pagination span').textContent,'1 / 12');
+await mount('/en/gallery/','en');
 await change(document.querySelector('input[type="search"]'),'');const choices=[...document.querySelectorAll('.compare-toggle')];for(const e of choices.slice(0,3))await click(e);assert(choices[3].disabled);assert.equal(JSON.parse(sessionStorage.getItem('slumbazen-compare')).length,3);await click(document.querySelector('.comparison-dock button'));assert(document.querySelector('.comparison-dialog').open);assert(document.querySelector('.comparison-dialog').textContent.includes('threads per square inch'));const selectedIds=JSON.parse(sessionStorage.getItem('slumbazen-compare'));await click(document.querySelector('.comparison-dialog a.button'));assert(window.location.pathname==='/en/hotels/');assert.equal(document.querySelectorAll('.quote-items input').length,3);await change(document.querySelector('.quote-items input'),'24');assert(document.querySelector('.enquiry-preview').value.includes('Quantity: 24'));for(const id of selectedIds)assert(document.querySelector('.enquiry-preview').value.includes(id));await change(document.querySelector('.quote-items input'),'0');assert(document.querySelector('.inquiry-delivery button').disabled);await change(document.querySelector('.quote-items input'),'24');
 await click(document.querySelector('.comparison-dock button.secondary'));assert.equal(document.querySelector('.comparison-dock'),null);assert.deepEqual(JSON.parse(sessionStorage.getItem('slumbazen-compare')),[]);
 // A failed HTTP response and an unprocessed static form must never show success.
@@ -73,6 +75,38 @@ window.slumbazenTrackLead=()=>{throw Error('analytics blocked')};
 await deliverInquiry({language:'en'},async(_url,options)=>Response.json({received:true,submission_id:new URLSearchParams(options?.body).get('submission_id')}));
 delete window.slumbazenTrackLead;
 await deliverInquiry({language:'en'},async(_url,options)=>Response.json({received:true,submission_id:new URLSearchParams(options?.body).get('submission_id')}));
+// Actual browser delivery helper + actual server receiver, with no network or leads.
+const {receiveEnquiry}=await import('../server/enquiry.mjs');
+const storageDescriptor=Object.getOwnPropertyDescriptor(globalThis,'sessionStorage');
+const safeStorage=sessionStorage;const recordedReceipts=new Map();let forwarded=0,clientLeadCount=0;
+window.slumbazenTrackLead=()=>clientLeadCount++;
+const testStore={get:async key=>recordedReceipts.get(key)||null,setJSON:async(key,value,options={})=>{if(options.onlyIfNew&&recordedReceipts.has(key))return {modified:false};recordedReceipts.set(key,value);return {modified:true,etag:'fixture'}}};
+let loseResponse=true;const retryIds=[];
+const localReceiver=async(_url,options)=>{retryIds.push(new URLSearchParams(options.body).get('submission_id'));const response=await receiveEnquiry(new Request('https://www.slumbazen.com/api/enquiry',{method:'POST',headers:{...options.headers,origin:'https://www.slumbazen.com'},body:options.body}),{store:testStore,forward:async()=>{forwarded++;return new Response('accepted')}});if(loseResponse){loseResponse=false;throw Error('accepted response lost')}return response};
+const retryFields={'form-name':'slumbazen-enquiry',name:'Fixture',email:'fixture@example.invalid',language:'fr',message:'Blocked storage retry fixture'};
+try{
+ Object.defineProperty(globalThis,'sessionStorage',{configurable:true,value:{getItem(){return null},setItem(){throw Error('quota denied')}}});
+ await assert.rejects(()=>deliverInquiry(retryFields,localReceiver));
+ await deliverInquiry(retryFields,localReceiver);await deliverInquiry(retryFields,localReceiver);
+ assert.equal(new Set(retryIds).size,1);assert.equal(forwarded,1);assert.equal(clientLeadCount,1);
+ Object.defineProperty(globalThis,'sessionStorage',{configurable:true,get(){throw Error('SecurityError: storage denied')}});
+ await deliverInquiry({...retryFields,message:'Getter denied fixture'},localReceiver);assert.equal(forwarded,2);assert.equal(clientLeadCount,2);
+ await deliverInquiry({...retryFields,message:'Independent signature fixture'},localReceiver);assert.equal(forwarded,3);assert.equal(new Set(retryIds).size,3);
+}finally{Object.defineProperty(globalThis,'sessionStorage',storageDescriptor);delete window.slumbazenTrackLead}
+const fixedNow=Date.now;let clock=fixedNow();Date.now=()=>clock;
+try{
+ const expiryFields={...retryFields,message:'Fixed receipt lifetime fixture'};const ids=[];
+ const accept=async(_url,options)=>{const id=new URLSearchParams(options.body).get('submission_id');ids.push(id);return Response.json({received:true,submission_id:id})};
+ await deliverInquiry(expiryFields,accept);
+ const receiptKey=[...Array(safeStorage.length)].map((_,i)=>safeStorage.key(i)).find(key=>key.startsWith('slumbazen-receipt-')&&JSON.parse(safeStorage.getItem(key)).id===ids[0]);
+ const created=JSON.parse(safeStorage.getItem(receiptKey)).created;
+ clock+=23*3600000;await deliverInquiry(expiryFields,accept);assert.equal(JSON.parse(safeStorage.getItem(receiptKey)).created,created);assert.equal(ids[0],ids[1]);
+ clock+=2*3600000;await deliverInquiry(expiryFields,accept);assert.notEqual(ids[1],ids[2]);
+}finally{Date.now=fixedNow}
+let oversizedRequests=0;const neverRequest=async()=>{oversizedRequests++;throw Error('must not dispatch')};
+await assert.rejects(()=>deliverInquiry({...retryFields,message:'ก'.repeat(10000)},neverRequest),{name:'Error',message:'Enquiry exceeds delivery limits'});
+await assert.rejects(()=>deliverInquiry({...retryFields,message:'a'.repeat(16001)},neverRequest));assert.equal(oversizedRequests,0);
+
 // Customer flow regressions: URL restoration, corrupt drafts and deliberate clearing.
 for(const malformed of ['null','[]','42','"old"','{broken']){
  sessionStorage.setItem('slumbazen-enquiry',malformed);
@@ -119,4 +153,4 @@ dom.reconfigure({url:'https://slumbazen.netlify.app/th/#/ar/hotels'});await load
 await build({entryPoints:['index.tsx'],outfile:'.interaction-bootstrap.mjs',bundle:true,platform:'node',format:'esm',packages:'external',loader:{'.css':'empty'}});
 const entryErrors=[];const previousError=console.error;console.error=(...args)=>entryErrors.push(args.map(String).join(' '));try{await act(async()=>{await import('../.interaction-bootstrap.mjs');await new Promise(r=>setTimeout(r,60))});}finally{console.error=previousError;}
 assert.equal(window.location.pathname,'/ar/hotels');assert.equal(window.location.hash,'');assert.equal(document.documentElement.lang,'ar');assert.equal(document.documentElement.dir,'rtl');assert(entryRoot.querySelector('main h1'));assert.deepEqual(entryErrors,[]);
-console.log(JSON.stringify({simulatedDOM:true,legacyHashStartup:true,clientRoutes,hydratedRoutes,finderVerifiedDimensions:true,comparisonLimitAndClear:true,quoteCarryover:true,search:true,deliveryFailureAndSuccess:true,clientMetadataParity:true,sampleIntent:true,draftQuantityAndRequirements:true,asyncLanguageSwitchAndRTL:true,queryPreserved:true,copyPayload:true,dimensions:true,dialogComponentOpenClose:true,lazyDialogImage:true,quantityValidation:true,recentlyViewed:true,menuEscape:true}));
+console.log(JSON.stringify({simulatedDOM:true,legacyHashStartup:true,clientRoutes,hydratedRoutes,finderVerifiedDimensions:true,comparisonLimitAndClear:true,quoteCarryover:true,search:true,deliveryFailureAndSuccess:true,clientMetadataParity:true,blockedStorageRetryDeduplicated:true,fixedReceiptExpiry:true,unicodePayloadPreflight:true,catalogueResetPageOne:true,sampleIntent:true,draftQuantityAndRequirements:true,asyncLanguageSwitchAndRTL:true,queryPreserved:true,copyPayload:true,dimensions:true,dialogComponentOpenClose:true,lazyDialogImage:true,quantityValidation:true,recentlyViewed:true,menuEscape:true}));

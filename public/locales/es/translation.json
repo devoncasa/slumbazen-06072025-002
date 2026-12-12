@@ -193,7 +193,7 @@
   },
   "contactPage": {
     "mainTitle": "Contacte con Slumba ZEN",
-    "subtitle": "Estamos a su disposición. Si tiene preguntas sobre nuestros productos, necesita un presupuesto B2B o desea visitar nuestra sala de exposición, nuestro equipo puede atenderle.",
+    "subtitle": "Consúltenos sobre productos o solicite un presupuesto para su negocio a través de los datos de contacto que aparecen a continuación. Confirme las visitas y recogidas antes de desplazarse.",
     "detailsTitle": "Datos de contacto y ubicación",
     "legalNameEntity": "Slumba ZEN",
     "addressLabel": "Dirección",
@@ -1202,7 +1202,8 @@
       "Utilizamos los datos de contacto y los requisitos que facilita para responder a esta consulta. El mensaje se procesa y almacena a través del proveedor de alojamiento de nuestro sitio web, Netlify. Evite incluir información sensible.",
       "Complete las cantidades anteriores antes de enviar.",
       "Volver a SlumbaZEN",
-      "Seguir explorando"
+      "Seguir explorando",
+      "Su consulta es demasiado larga. Resuma sus necesidades o divida la consulta en varios mensajes antes de enviarla."
     ],
     "photography": {
       "short": "Ambientación ilustrativa",

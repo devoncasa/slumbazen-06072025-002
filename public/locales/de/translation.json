@@ -193,7 +193,7 @@
   },
   "contactPage": {
     "mainTitle": "Slumba ZEN kontaktieren",
-    "subtitle": "Wir freuen uns auf Ihre Nachricht. Ob Produktfrage, Angebot für Geschäftskunden oder Besuch unseres Showrooms – unser Team hilft Ihnen gerne weiter.",
+    "subtitle": "Fragen zu Produkten oder einem Angebot für Ihr Unternehmen? Kontaktieren Sie uns über die unten angegebenen Wege. Bitte stimmen Sie Besuche und Abholungen vor Ihrer Anreise mit uns ab.",
     "detailsTitle": "Kontaktdaten und Standort",
     "legalNameEntity": "Slumba ZEN",
     "addressLabel": "Adresse",
@@ -1202,7 +1202,8 @@
       "Wir verwenden Ihre Kontaktdaten und Anforderungen, um auf diese Anfrage zu antworten. Die Nachricht wird über unseren Website-Host Netlify verarbeitet und gespeichert. Bitte geben Sie keine sensiblen Informationen an.",
       "Tragen Sie vor dem Senden oben die Stückzahlen ein.",
       "Zurück zu SlumbaZEN",
-      "Weiter stöbern"
+      "Weiter stöbern",
+      "Ihre Anfrage ist zu lang. Kürzen Sie Ihre Angaben oder teilen Sie die Anfrage vor dem Senden in mehrere Nachrichten auf."
     ],
     "photography": {
       "short": "Illustrative Raumgestaltung",

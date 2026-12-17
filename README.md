@@ -410,3 +410,25 @@ and 65,536 encoded body bytes. An oversized request stays in the form with
 localized correction guidance; it is not dispatched. No production lead is
 submitted by the regression fixtures. Revert this change through Git and CI
 to roll back; no new environment variables are required.
+
+## Follow-up audit, 17 December 2026
+
+Legacy hash URLs preserve outer enquiry parameters when migrated to language
+paths. Destination query values take precedence, repeated outer values remain,
+and section fragments survive. Normalized paths must retain an approved
+language prefix, preventing scheme-relative redirects through dot segments.
+Both entrypoints use `shared/legacyLocation.mjs`.
+
+The enquiry receiver reads at most the allowed encoded body plus the first
+over-limit chunk, then cancels the reader before any receipt operation. The
+65,536-byte and 16,000-character limits remain. Optional invalid room counts
+are linked to the existing localized error. The function uses Netlify's
+documented `ip` plus `domain` aggregation with the existing 8/60-second limit;
+check deployed configuration before asserting enforcement.
+
+The Thai homepage prioritizes the two measured Sarabun 400 font subsets from
+the Vite manifest, following the high-priority responsive image. Other routes
+keep their existing font selection. This is a measured-root-cause experiment;
+production PageSpeed results determine its effect. Vite is pinned to patched
+6.4.6 for GHSA-p4f5-76q4-ffq7. Roll back this revision with a reviewed Git revert
+and CI rebuild. No new environment variables or services are required.

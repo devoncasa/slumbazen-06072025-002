@@ -3,13 +3,33 @@ import {createHash} from 'node:crypto';
 const languages=new Set('th en zh zh-hant ar hi nl fr lo vi de ja ko id ms es'.split(' '));
 const headers={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'};
 const json=(data,status=200)=>Response.json(data,{status,headers});
+async function boundedBody(req){
+ const declared=req.headers.get('content-length');
+ if(declared&&/^\d+$/.test(declared)&&Number(declared)>enquiryLimits.bodyBytes){
+  try{await req.body?.cancel()}catch{}
+  return null;
+ }
+ if(!req.body)return '';
+ const reader=req.body.getReader();const chunks=[];let size=0;
+ try{
+  while(true){
+   const {value,done}=await reader.read();if(done)break;
+   size+=value.byteLength;
+   if(size>enquiryLimits.bodyBytes){try{await reader.cancel()}catch{}return null}
+   chunks.push(value);
+  }
+ }finally{reader.releaseLock()}
+ const bytes=new Uint8Array(size);let offset=0;
+ for(const chunk of chunks){bytes.set(chunk,offset);offset+=chunk.byteLength}
+ return new TextDecoder().decode(bytes);
+}
 export async function receiveEnquiry(req,{store,forward,production=true,now=Date.now}){
  if(req.method==='GET')return json({service:'slumbazen-enquiry',ready:production});
  if(req.method!=='POST')return json({error:'method'},405);
  if(!production)return json({error:'preview_read_only'},503);
  if(!['https://www.slumbazen.com','https://slumbazen.com'].includes(req.headers.get('origin')))return json({error:'origin'},403);
  if(!req.headers.get('content-type')?.startsWith('application/x-www-form-urlencoded'))return json({error:'content_type'},415);
- const raw=await req.text();if(Buffer.byteLength(raw)>enquiryLimits.bodyBytes)return json({error:'too_large'},413);
+ const raw=await boundedBody(req);if(raw===null)return json({error:'too_large'},413);
  const form=new URLSearchParams(raw);
  const fields=Object.fromEntries(form);
  if(fields['bot-field'])return json({error:'invalid_submission'},400);

@@ -1,4 +1,5 @@
 import {loadRoute} from './routeResources';
+import {legacyDestination} from './shared/legacyLocation.mjs';
 import {setLanguageFont} from './fonts';
 import {browserPreferredLanguage} from './localization';
 import {loadLocale,localeDictionary} from './localeResources';
@@ -7,9 +8,9 @@ import './refinement.css';
 import React from 'react';
 import {createRoot,hydrateRoot} from 'react-dom/client';
 import App from './App';
-const migratedHash=/^#\/(zh-hant|th|en|zh|ar|hi|nl|fr|lo|vi|de|ja|ko|id|ms|es)(?:\/|$)/.test(window.location.hash);
+const migratedHash=legacyDestination(window.location.hash,window.location.search);
 if (migratedHash) {
- window.history.replaceState(null,'',window.location.hash.slice(1));
+ window.history.replaceState(null,'',migratedHash);
 }
 if(window.location.pathname==='/'){window.history.replaceState(null,'','/'+browserPreferredLanguage('/')+'/'+window.location.search+window.location.hash)}
 const initialLocale=window.location.pathname.split('/')[1]||'th';

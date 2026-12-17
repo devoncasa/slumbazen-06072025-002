@@ -8,6 +8,13 @@ const temporary=fs.mkdtempSync(path.join(os.tmpdir(),'slumbazen-preview-'));
 try{
  fs.mkdirSync(path.join(temporary,'dist'));
  fs.copyFileSync('index.html',path.join(temporary,'dist/index.html'));
+ // The renderer resolves critical fonts and inline CSS from the real build.
+ // Keep this isolated indexing fixture faithful to those required inputs.
+ const manifest=JSON.parse(fs.readFileSync('dist/.vite/manifest.json','utf8'));
+ fs.mkdirSync(path.join(temporary,'dist/.vite'),{recursive:true});
+ fs.copyFileSync('dist/.vite/manifest.json',path.join(temporary,'dist/.vite/manifest.json'));
+ const needed=[...(manifest['index.html']?.css||[]),...['thai','latin'].map(subset=>manifest[`node_modules/@fontsource/sarabun/files/sarabun-${subset}-400-normal.woff2`].file)];
+ for(const file of needed){const destination=path.join(temporary,'dist',file);fs.mkdirSync(path.dirname(destination),{recursive:true});fs.copyFileSync(path.join('dist',file),destination)}
  const result=spawnSync(process.execPath,[path.resolve('.prerender.mjs')],{cwd:temporary,env:{...process.env,CONTEXT:'deploy-preview'},encoding:'utf8'});
  assert.equal(result.status,0,result.stderr);
  const files=[];function walk(dir){for(const file of fs.readdirSync(dir,{withFileTypes:true})){const dest=path.join(dir,file.name);if(file.isDirectory())walk(dest);else if(file.name.endsWith('.html'))files.push(dest);}}walk(path.join(temporary,'dist'));

@@ -111,6 +111,17 @@ const homeTemplate = template.replace(/<link rel="stylesheet"[^>]*href="\/([^"]+
 );
 const routes=[...paths,...cataloguePagePaths,...articleSlugs.map(s=>'blog/'+s),...products.map(p=>'product/'+p.id.toLowerCase())];
 const escape=(s:string)=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+function criticalFontPreloads(lang:string,route:string){
+ if(lang!=='th'||route!=='')return '';
+ // Prior measurement identified these two swap-loaded faces as CLS sources.
+ // Limit priority to the measured route and keep responsive image priority first.
+ return ['thai','latin'].map(subset=>{
+  const key=`node_modules/@fontsource/sarabun/files/sarabun-${subset}-400-normal.woff2`;
+  const file=manifest[key]?.file;
+  if(!file||!fs.existsSync(path.join('dist',file)))throw new Error(`Missing critical font: ${key}`);
+  return `<link rel="preload" as="font" type="font/woff2" href="/${escape(file)}" crossorigin="anonymous">`;
+ }).join('');
+}
 const map=[];
 const preview=!!process.env.CONTEXT&&process.env.CONTEXT!=='production';
 const robotsMeta=preview?'<meta name="robots" content="noindex, nofollow">':'';
@@ -136,7 +147,7 @@ for(const lang of languages){await loadLocale(lang);for(const route of routes){
    Number(b.includes('fetchPriority="high"')) - Number(a.includes('fetchPriority="high"'))
  ).join('');
  const html=(route === '' ? homeTemplate : template)
-   .replace(/(<meta name="viewport"[^>]*>)/, `$1${preloads}`)
+   .replace(/(<meta name="viewport"[^>]*>)/, `$1${preloads}${criticalFontPreloads(lang,route)}`)
    .replace(/<title>.*?<\/title>/,'').replace('<html lang="en">',`<html lang="${languageTag(lang)}" dir="${lang==='ar'?'rtl':'ltr'}">`)
    .replace('</head>',meta+analytics+'</head>').replace('<div id="root"></div>',`<div id="root" data-prerendered="true">${body}</div>`);
  const dest=path.join('dist',url,'index.html');fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,html);
